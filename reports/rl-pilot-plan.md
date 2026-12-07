@@ -1,5 +1,7 @@
 # Run the initial Inkling execution-efficiency RL pilot — $10 budget
 
+This archived partial-credit plan was superseded by the [binary-reward pilot and native preflight](../inkling-audit/action-distillation/rl-pilot/binary-report.md).
+
 **Status:** Paused during setup. The first replay audit stopped because the renderer required PyTorch on the CPU worker. No Tinker sampling, grading or optimizer updates ran. The temporary DigitalOcean worker was deleted and its removal was verified. The code below the research tree is preliminary.
 
 ## 1. Objective
