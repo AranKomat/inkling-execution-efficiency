@@ -1,0 +1,48 @@
+{
+  "atlas_initial": {
+    "gpt": {
+      "rows": 10,
+      "delivered": 10,
+      "status_counts": {
+        "failed": 9,
+        "ok": 1
+      },
+      "recorded_solver_usd": 2.2843009,
+      "recorded_judge_usd": 3.0821226,
+      "scores_present": 1
+    },
+    "inkling": {
+      "rows": 10,
+      "delivered": 8,
+      "status_counts": {
+        "failed": 7,
+        "ok": 1,
+        "no workbook": 2
+      },
+      "recorded_solver_usd": 2.1701464,
+      "recorded_judge_usd": 2.2598627000000002,
+      "scores_present": 1
+    }
+  },
+  "atlas_terra_regrade": {
+    "workbooks": 7,
+    "judge": "openai/gpt-6.1-terra",
+    "statuses": {
+      "complete": 7
+    },
+    "mean_reward": 0.41254285714285716,
+    "recorded_judge_usd": 1.625986425
+  },
+  "mba_hard_archive": {
+    "rows": 21,
+    "status_counts": {
+      "ok": 19,
+      "dependency diagnostic": 1,
+      "failed": 1
+    },
+    "submitted": 21,
+    "scored_rows": 20,
+    "mean_answer_fraction_among_scored_rows": 0.5943726812009944,
+    "distinct_task_ids": 21
+  }
+}

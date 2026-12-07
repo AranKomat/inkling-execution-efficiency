@@ -1,0 +1,140 @@
+{
+  "states": 94,
+  "repositories": 18,
+  "splits": {
+    "development": 69,
+    "held-out": 25
+  },
+  "categories": {
+    "development": {
+      "necessary-sequential": 10,
+      "heterogeneous-retrieval": 10,
+      "same-file-consolidation": 12,
+      "multi-file-edit": 10,
+      "independent-retrieval": 4,
+      "mixed-implementation-retrieval": 15,
+      "command-composition": 6,
+      "appropriate-completion": 2
+    },
+    "held-out": {
+      "necessary-sequential": 3,
+      "heterogeneous-retrieval": 7,
+      "independent-retrieval": 1,
+      "multi-file-edit": 3,
+      "same-file-consolidation": 2,
+      "appropriate-completion": 2,
+      "mixed-implementation-retrieval": 4,
+      "command-composition": 3
+    }
+  },
+  "sources": [
+    [
+      "boltons",
+      "https://github.com/mahmoud/boltons.git",
+      "d31d821d56c8f7756af9c30a864077f2e5855321",
+      "BSD-3-Clause"
+    ],
+    [
+      "cachetools",
+      "https://github.com/tkem/cachetools.git",
+      "e1d6511a04d61a819c61691965b5bbdc7511418c",
+      "MIT"
+    ],
+    [
+      "click",
+      "https://github.com/pallets/click.git",
+      "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+      "BSD-3-Clause"
+    ],
+    [
+      "colorama",
+      "https://github.com/tartley/colorama.git",
+      "841634ed2a0da5d5ac2d867db533da8131266cb2",
+      "BSD-3-Clause"
+    ],
+    [
+      "dotenv",
+      "https://github.com/theskumar/python-dotenv.git",
+      "4fbc6ff07215367ece731006855e732d1405992c",
+      "BSD-3-Clause"
+    ],
+    [
+      "humanize",
+      "https://github.com/python-humanize/humanize.git",
+      "8faaddc54607624e0acf3bce59f85b400969db24",
+      "MIT"
+    ],
+    [
+      "iniconfig",
+      "https://github.com/pytest-dev/iniconfig.git",
+      "9ca67e309af254ff7b6ff0622fb4b1cd9d227551",
+      "MIT"
+    ],
+    [
+      "itsdangerous",
+      "https://github.com/pallets/itsdangerous.git",
+      "672971d66a2ef9f85151e53283113f33d642dabd",
+      "BSD-3-Clause"
+    ],
+    [
+      "markupsafe",
+      "https://github.com/pallets/markupsafe.git",
+      "4e111271b1494995708a9e878a10829b5e10c7ba",
+      "BSD-3-Clause"
+    ],
+    [
+      "more-itertools",
+      "https://github.com/more-itertools/more-itertools.git",
+      "2fcba76555fe5dec0ccccc6b30e6dda584b288d2",
+      "MIT"
+    ],
+    [
+      "p-limit",
+      "https://github.com/sindresorhus/p-limit.git",
+      "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+      "MIT"
+    ],
+    [
+      "packaging",
+      "https://github.com/pypa/packaging.git",
+      "1eb66ee0a5259a2f6ffb23735bf9a6757abc1e7b",
+      "Apache-2.0 OR BSD-2-Clause"
+    ],
+    [
+      "pathspec",
+      "https://github.com/cpburnz/python-pathspec.git",
+      "b0779bb4571909780f71a5377e00d60d737cb24c",
+      "MPL-2.0"
+    ],
+    [
+      "platformdirs",
+      "https://github.com/tox-dev/platformdirs.git",
+      "cdf863d5db9f4952c84c12e1aafaa639ffef9de9",
+      "MIT"
+    ],
+    [
+      "pluggy",
+      "https://github.com/pytest-dev/pluggy.git",
+      "2812c0c25701604a52158dd5e278ad3b21bbf1dd",
+      "MIT"
+    ],
+    [
+      "prettytable",
+      "https://github.com/prettytable/prettytable.git",
+      "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+      "BSD-3-Clause"
+    ],
+    [
+      "tabulate",
+      "https://github.com/astanin/python-tabulate.git",
+      "268615a5c27dc40e5c22454c07b44d5c50410da0",
+      "MIT"
+    ],
+    [
+      "tomli-w",
+      "https://github.com/hukkin/tomli-w.git",
+      "1210bb6f5708a4dc084cc3deb4a3a3e3939f4d6d",
+      "MIT"
+    ]
+  ]
+}

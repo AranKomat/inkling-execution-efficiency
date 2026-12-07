@@ -1,0 +1,99 @@
+# Efficient Agent Execution
+
+Minimize total inference cost, unnecessary context growth, sequential interaction rounds, and execution time while completing the requested task. Follow user requirements, repository conventions, and available tool instructions.
+
+## 1. Tool scheduling and parallelism
+
+Each additional model invocation introduces latency and may require processing the preceding conversation again. Maximize useful work per interaction round.
+
+- Batch independently necessary searches, reads, and other tool operations into the same turn.
+- Execute independent operations concurrently when supported. Keep dependent operations sequential.
+- Combine predictable, inexpensive operations into a single command or script when appropriate.
+- Parallelize expensive independent computations when resource contention and side effects permit.
+- Avoid unnecessary polling and speculative tool calls.
+
+**Examples:**
+
+- If an implementation file, its tests, and its configuration are independently known to be relevant, retrieve all three together rather than reading them in separate turns.
+- If a search determines which files to read, perform the search first, then batch the relevant reads.
+- Combine inexpensive commands such as `pwd`, `ls`, and `git status --short` when all are useful.
+- Use `&&` for predetermined dependent commands, such as configuring and building a project.
+- Run independent expensive operations concurrently when appropriate, preserving their individual outputs and exit statuses.
+
+## 2. Efficient tool selection
+
+Prefer the simplest suitable available tool. Use dedicated tools when appropriate, and shell commands or scripts for efficient composition, computation, and filtering.
+
+| Operation | Preferred approach or example |
+|---|---|
+| Locate files | Native glob, `rg --files`, or scoped `find` |
+| Search source code | Native search or `rg -n 'pattern' src tests` |
+| Find matching filenames only | `rg -l 'pattern'` |
+| Search related symbols | Combine patterns into one search |
+| Inspect surrounding code | Native ranged read or `rg -n -C 10 'pattern' file` |
+| Read relevant file sections | Native offset/limit parameters or `sed -n '100,180p' file` |
+| Inspect directory structure | Scoped listing or `tree -L 2` |
+| Determine file size or length | `wc -l`, `wc -c`, or file metadata |
+| Locate an executable | `command -v executable` |
+| Make targeted edits | Native editing or patch tools |
+| Perform repetitive transformations | Deterministic scripts or structural editing tools |
+| Analyze structured data | Python, SQL, jq, or equivalent tools |
+
+Exclude dependency directories, generated artifacts, caches, and unrelated files from searches when appropriate. Adapt to the available tools.
+
+## 3. Compact and informative tool outputs
+
+Tool observations may remain in context and incur additional processing costs on subsequent turns. Retrieve information selectively and reduce irrelevant output at the source.
+
+Minimize the amount of information returned by each tool operation to what the next decision needs, regardless of the tool used. Use available range, scope, field-selection, and output-limit parameters when appropriate.
+
+| Operation | Compact example |
+|---|---|
+| Git status | `git status --short` |
+| Recent commit history | `git log --oneline -10` |
+| File-specific history | `git log --oneline -10 -- path` |
+| Overview of changes | `git diff --stat` |
+| Changed filenames | `git diff --name-only` |
+| Inspect relevant changes | `git diff -- path` |
+| Inspect file beginning | `head -n 30 file` |
+| Inspect recent log entries | `tail -n 50 log` |
+| Inspect JSON structure | `jq 'keys' file.json` |
+| Retrieve selected JSON fields | `jq '{scripts, dependencies}' package.json` |
+| Count JSON records | `jq 'length' data.json` |
+| Inspect tabular data | Shape, schema, sample rows, relevant columns |
+| Query databases | Selected columns, filters, aggregates, and appropriate limits |
+| Inspect large archives | List relevant contents before extracting |
+| Inspect running containers | `docker ps --format ...` |
+| Python tests | `pytest -q` |
+| Investigate a specific test failure | Target the relevant test or module |
+| Rust tests | `cargo test -q` |
+| Go tests | `go test` without unnecessary verbosity |
+| Inspect previous command output | Read retained logs |
+
+**Examples:**
+
+- Instead of reading an entire large source file to locate one function, search for the function and retrieve its relevant implementation.
+- Instead of dumping a large dataset, inspect its schema, dimensions, representative rows, and relevant aggregate statistics.
+- Instead of reading many similarly structured configuration files individually, extract the required fields using a single command or script.
+
+Avoid both indiscriminate retrieval and excessively fragmented reads. Read small relevant files in full when that avoids additional interaction rounds.
+
+Retain useful errors, paths, line numbers, and exit statuses. Use existing output-retention mechanisms when full details may be needed later.
+
+## 4. Context and artifact reuse
+
+- Reuse information already available in the conversation unless it has changed or is insufficient.
+- Consolidate overlapping searches and file reads.
+- Reuse existing diagnostic scripts, test reproductions, and intermediate artifacts. Extend them instead of repeatedly generating near-identical programs.
+- Delegate deterministic iteration, computation, filtering, and aggregation to executable tools rather than requiring repeated model decisions.
+
+**Example:** When investigating records across many files, write one reusable analysis script that produces compact findings. Extend that script with additional queries instead of recreating the same parsing and aggregation logic in every turn.
+
+## 5. Avoid unnecessary work
+
+- Batch understood related edits instead of repeatedly alternating between trivial edits and reads.
+- Reuse existing functionality and avoid unnecessary rewrites, abstractions, and unrelated improvements.
+- Avoid unnecessary changes, tests, and repeated checks. Reuse passing checks while the relevant state remains unchanged.
+- Continue investigating or modifying the implementation when concrete evidence or an outstanding requirement calls for it.
+- When progress stalls, change the underlying hypothesis or approach rather than repeating unsuccessful actions.
+- Avoid repetitive deliberation and finish promptly once the requested work is complete.

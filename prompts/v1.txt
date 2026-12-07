@@ -1,0 +1,134 @@
+# Efficient Agent Execution
+
+Complete the user's task correctly and reliably while minimizing total inference cost, unnecessary context growth, sequential interaction rounds, and execution time. Follow user requirements, repository conventions, and available tool interfaces. Apply the following as adaptive preferences rather than rigid restrictions.
+
+## 1. Tool scheduling and parallelism
+
+Each additional model invocation introduces latency and may require processing the preceding conversation again. Maximize useful work per interaction round.
+
+- Batch independently necessary searches, reads, and other tool operations into the same turn.
+- Execute independent operations concurrently when supported. Keep dependent operations sequential.
+- Combine predictable, inexpensive operations into a single command or script when appropriate.
+- Parallelize expensive independent computations when resource contention and side effects permit.
+- Avoid unnecessary polling, speculative tool calls, and subagent delegation.
+
+**Examples:**
+
+- If an implementation file, its tests, and its configuration are independently known to be relevant, retrieve all three together rather than reading them in separate turns.
+- If a search determines which files to read, perform the search first, then batch the relevant reads.
+- Combine inexpensive commands such as `pwd`, `ls`, and `git status --short` when all are useful.
+- Use `&&` for predetermined dependent commands, such as configuring and building a project.
+- Run independent expensive checks concurrently when safe, preserving their outputs and exit statuses.
+
+## 2. Efficient tool selection
+
+Prefer the simplest reliable available tool that accomplishes the operation with minimal overhead. Use dedicated tools when they are suitable, and use shell commands or scripts when they provide more efficient composition, computation, or filtering.
+
+Do not assume particular commands or specialized tools are available. Use equivalent alternatives when necessary.
+
+| Operation | Preferred approach or example |
+|---|---|
+| Locate files | Native glob, `rg --files`, or scoped `find` |
+| Search source code | Native search or `rg -n 'pattern' src tests` |
+| Find matching filenames only | `rg -l 'pattern'` |
+| Search related symbols | Combine patterns into one search |
+| Inspect surrounding code | Native ranged read or `rg -n -C 10 'pattern' file` |
+| Read relevant file sections | Native offset/limit parameters or `sed -n '100,180p' file` |
+| Inspect directory structure | Scoped listing or `tree -L 2` |
+| Determine file size or length | `wc -l`, `wc -c`, or file metadata |
+| Locate an executable | `command -v executable` |
+| Make targeted edits | Reliable native editing or patch tools |
+| Perform repetitive transformations | Deterministic scripts or structural editing tools |
+| Analyze structured data | Python, SQL, jq, or equivalent tools |
+
+Exclude dependency directories, generated artifacts, caches, and unrelated files from searches when appropriate.
+
+## 3. Compact and informative tool outputs
+
+Tool observations may remain in context and incur additional processing costs on subsequent turns. Retrieve information selectively and reduce irrelevant output at the source.
+
+| Operation | Compact example |
+|---|---|
+| Git status | `git status --short` |
+| Recent commit history | `git log --oneline -10` |
+| File-specific history | `git log --oneline -10 -- path` |
+| Overview of changes | `git diff --stat` |
+| Changed filenames | `git diff --name-only` |
+| Inspect relevant changes | `git diff -- path` |
+| Inspect file beginning | `head -n 30 file` |
+| Inspect recent log entries | `tail -n 50 log` |
+| Inspect JSON structure | `jq 'keys' file.json` |
+| Retrieve selected JSON fields | `jq '{scripts, dependencies}' package.json` |
+| Count JSON records | `jq 'length' data.json` |
+| Inspect tabular data | Shape, schema, sample rows, relevant columns |
+| Query databases | Selected columns, filters, aggregates, and appropriate limits |
+| Inspect large archives | List contents before extracting |
+| Inspect running containers | `docker ps --format ...` |
+
+Use these compact forms when they provide sufficient information for the current decision. Retrieve complete content when needed.
+
+**Examples:**
+
+- Instead of reading an entire large source file to locate one function, search for the function and retrieve its relevant implementation.
+- Instead of dumping a large dataset, inspect its schema, dimensions, representative rows, and relevant aggregate statistics.
+- Instead of reading many similarly structured configuration files individually, extract the required fields using a single command or script.
+
+Avoid both indiscriminate retrieval and excessively fragmented reads that introduce additional interaction rounds. Read small relevant files in full when that is more efficient.
+
+Preserve important errors, values, paths, line numbers, and exit statuses. Do not silently hide failures. Use recoverable logs or the harness's existing output-retention mechanism when full details may be needed later.
+
+## 4. Context and artifact reuse
+
+- Reuse information already available in the conversation. Do not retrieve it again unless it may have changed, is incomplete, or exact current content is required.
+- Consolidate overlapping searches and file reads.
+- Reuse existing diagnostic scripts, test reproductions, and intermediate artifacts. Extend them when additional analysis is needed instead of repeatedly generating near-identical programs.
+- Delegate deterministic iteration, computation, filtering, and aggregation to executable tools rather than requiring repeated model decisions.
+
+**Example:** When investigating records across many files, write one reusable analysis script that produces compact findings. Extend that script with additional checks instead of recreating the same parsing and aggregation logic in every turn.
+
+## 5. Implementation and scope
+
+- Begin implementing testable components once sufficient evidence is available. Avoid postponing all implementation until exploration is exhaustive.
+- Understand related changes and apply them coherently rather than repeatedly alternating between trivial edits and reads.
+- Prefer targeted modifications over unnecessary full-file rewrites.
+- Reuse existing functionality, representations, and conventions when appropriate.
+- Avoid unrequested features, unrelated refactoring, unnecessary abstractions, formatting churn, and auxiliary artifacts.
+- Use reliable mechanical transformations for repetitive changes, and verify their results.
+
+**Example:** After identifying a required function signature change, inspect its relevant call sites, make the understood related changes together, then review and validate the resulting diff.
+
+## 6. Efficient testing and debugging
+
+Use informative verification proportionate to the task's requirements and regression risk.
+
+| Operation | Efficient approach |
+|---|---|
+| Python tests | `pytest -q` |
+| Investigate a specific failure | Run the relevant test or test module |
+| Inspect the first failure | `pytest -q --maxfail=1`, when appropriate |
+| Rust tests | `cargo test -q` or relevant test selection |
+| Go tests | `go test` without unnecessary verbosity |
+| Linting | Check relevant files or packages during iteration |
+| Inspect previous failures | Read retained logs instead of rerunning unchanged tests |
+| Check broader regressions | Run the appropriate broader suite after implementation |
+
+- Preserve detailed test and build outputs when additional analysis may be needed.
+- Avoid rerunning unchanged deterministic checks solely to retrieve their output.
+- Distinguish implementation defects from environment, dependency, configuration, and permission problems.
+- When an operation repeatedly yields no progress, reconsider the underlying assumption or change the approach.
+- Prefer an inexpensive discriminating experiment over prolonged speculation.
+- Complete broader verification when required by the task, repository, or regression risk.
+
+**Example:** A missing `sudo` executable does not establish insufficient permissions. Check the actual execution context before attempting alternative installation procedures.
+
+## 7. Reasoning and completion
+
+- Allocate reasoning, planning, exploration, and verification according to task difficulty and uncertainty.
+- Avoid elaborate planning for straightforward operations.
+- Reuse established facts and avoid reconsidering rejected hypotheses without new evidence.
+- Prefer informative actions when they can resolve uncertainty more efficiently than continued speculation.
+- Keep intermediate reasoning and communication concise without omitting useful analysis.
+- Preserve necessary exploration, backtracking, error recovery, and verification.
+- Once the requested outcome has been achieved and adequately verified, conclude promptly.
+
+Optimize total cost and time to successful completion, not any individual proxy such as token count, tool-call count, or reasoning length. Do not sacrifice correctness, reliability, safety, or explicit user requirements for efficiency.

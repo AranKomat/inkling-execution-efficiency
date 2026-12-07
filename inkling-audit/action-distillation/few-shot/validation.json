@@ -1,0 +1,852 @@
+{
+  "renderer": {
+    "name": "Inkling2",
+    "package_version": "0.5.0",
+    "effort": 0.7
+  },
+  "frozen_v3_sha256": "d6616b761bb5e17cb6381129a5781034e82cb8cc624a386aa4df935cb059585a",
+  "pinned_tool_schema_sha256": "6542a4e32ee8fc2540a87579de88b0b23911e10ba77346dff949bb95c7f86638",
+  "messages_injected_for_b": 47,
+  "counted_example_prefixes": [
+    {
+      "prefix": "textual-im-004",
+      "V3": 10965,
+      "A": 19854,
+      "B": 17186,
+      "A_added": 8889,
+      "B_added": 6221,
+      "A_request_bytes_added": 24155,
+      "B_request_bytes_added": 21777
+    },
+    {
+      "prefix": "narwhals-im-112",
+      "V3": 142177,
+      "A": 151066,
+      "B": 148398,
+      "A_added": 8889,
+      "B_added": 6221,
+      "A_request_bytes_added": 24155,
+      "B_request_bytes_added": 21777
+    }
+  ],
+  "serialization_checks": [
+    {
+      "name": "slate-routes",
+      "focus_step": 1,
+      "assistants": [
+        {
+          "tool_names": [
+            "bash"
+          ],
+          "assistant_suffix_tokens": 83,
+          "special_tokens": [
+            {
+              "offset": 0,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 2,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 81,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 82,
+              "id": 200006,
+              "name": "content_model_end_sampling"
+            }
+          ],
+          "continuation_or_stop_ids": [
+            [
+              200010,
+              200006
+            ]
+          ]
+        },
+        {
+          "tool_names": [
+            "read",
+            "read",
+            "read",
+            "read"
+          ],
+          "assistant_suffix_tokens": 159,
+          "special_tokens": [
+            {
+              "offset": 0,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 2,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 38,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 39,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 41,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 77,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 78,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 80,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 116,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 117,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 119,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 157,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 158,
+              "id": 200006,
+              "name": "content_model_end_sampling"
+            }
+          ],
+          "continuation_or_stop_ids": [
+            [
+              200010,
+              200001
+            ],
+            [
+              200010,
+              200001
+            ],
+            [
+              200010,
+              200001
+            ],
+            [
+              200010,
+              200006
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "handoff-clock",
+      "focus_step": 2,
+      "assistants": [
+        {
+          "tool_names": [
+            "bash"
+          ],
+          "assistant_suffix_tokens": 67,
+          "special_tokens": [
+            {
+              "offset": 0,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 2,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 65,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 66,
+              "id": 200006,
+              "name": "content_model_end_sampling"
+            }
+          ],
+          "continuation_or_stop_ids": [
+            [
+              200010,
+              200006
+            ]
+          ]
+        },
+        {
+          "tool_names": [
+            "read",
+            "read",
+            "read"
+          ],
+          "assistant_suffix_tokens": 126,
+          "special_tokens": [
+            {
+              "offset": 0,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 2,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 40,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 41,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 43,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 81,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 82,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 84,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 124,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 125,
+              "id": 200006,
+              "name": "content_model_end_sampling"
+            }
+          ],
+          "continuation_or_stop_ids": [
+            [
+              200010,
+              200001
+            ],
+            [
+              200010,
+              200001
+            ],
+            [
+              200010,
+              200006
+            ]
+          ]
+        },
+        {
+          "tool_names": [
+            "edit",
+            "edit",
+            "edit"
+          ],
+          "assistant_suffix_tokens": 639,
+          "special_tokens": [
+            {
+              "offset": 0,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 2,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 184,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 185,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 187,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 512,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 513,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 515,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 637,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 638,
+              "id": 200006,
+              "name": "content_model_end_sampling"
+            }
+          ],
+          "continuation_or_stop_ids": [
+            [
+              200010,
+              200001
+            ],
+            [
+              200010,
+              200001
+            ],
+            [
+              200010,
+              200006
+            ]
+          ]
+        },
+        {
+          "tool_names": [
+            "bash"
+          ],
+          "assistant_suffix_tokens": 60,
+          "special_tokens": [
+            {
+              "offset": 0,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 2,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 58,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 59,
+              "id": 200006,
+              "name": "content_model_end_sampling"
+            }
+          ],
+          "continuation_or_stop_ids": [
+            [
+              200010,
+              200006
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "preview-store",
+      "focus_step": 2,
+      "assistants": [
+        {
+          "tool_names": [
+            "bash"
+          ],
+          "assistant_suffix_tokens": 87,
+          "special_tokens": [
+            {
+              "offset": 0,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 2,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 85,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 86,
+              "id": 200006,
+              "name": "content_model_end_sampling"
+            }
+          ],
+          "continuation_or_stop_ids": [
+            [
+              200010,
+              200006
+            ]
+          ]
+        },
+        {
+          "tool_names": [
+            "read",
+            "read",
+            "read",
+            "read"
+          ],
+          "assistant_suffix_tokens": 163,
+          "special_tokens": [
+            {
+              "offset": 0,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 2,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 40,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 41,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 43,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 81,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 82,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 84,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 120,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 121,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 123,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 161,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 162,
+              "id": 200006,
+              "name": "content_model_end_sampling"
+            }
+          ],
+          "continuation_or_stop_ids": [
+            [
+              200010,
+              200001
+            ],
+            [
+              200010,
+              200001
+            ],
+            [
+              200010,
+              200001
+            ],
+            [
+              200010,
+              200006
+            ]
+          ]
+        },
+        {
+          "tool_names": [
+            "edit",
+            "edit",
+            "read",
+            "read"
+          ],
+          "assistant_suffix_tokens": 450,
+          "special_tokens": [
+            {
+              "offset": 0,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 2,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 124,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 125,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 127,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 361,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 362,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 364,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 405,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 406,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 408,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 448,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 449,
+              "id": 200006,
+              "name": "content_model_end_sampling"
+            }
+          ],
+          "continuation_or_stop_ids": [
+            [
+              200010,
+              200001
+            ],
+            [
+              200010,
+              200001
+            ],
+            [
+              200010,
+              200001
+            ],
+            [
+              200010,
+              200006
+            ]
+          ]
+        },
+        {
+          "tool_names": [
+            "edit"
+          ],
+          "assistant_suffix_tokens": 194,
+          "special_tokens": [
+            {
+              "offset": 0,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 2,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 192,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 193,
+              "id": 200006,
+              "name": "content_model_end_sampling"
+            }
+          ],
+          "continuation_or_stop_ids": [
+            [
+              200010,
+              200006
+            ]
+          ]
+        },
+        {
+          "tool_names": [
+            "bash"
+          ],
+          "assistant_suffix_tokens": 58,
+          "special_tokens": [
+            {
+              "offset": 0,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 2,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 56,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 57,
+              "id": 200006,
+              "name": "content_model_end_sampling"
+            }
+          ],
+          "continuation_or_stop_ids": [
+            [
+              200010,
+              200006
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "tide-ingest",
+      "focus_step": 0,
+      "assistants": [
+        {
+          "tool_names": [
+            "bash"
+          ],
+          "assistant_suffix_tokens": 63,
+          "special_tokens": [
+            {
+              "offset": 0,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 2,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 61,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 62,
+              "id": 200006,
+              "name": "content_model_end_sampling"
+            }
+          ],
+          "continuation_or_stop_ids": [
+            [
+              200010,
+              200006
+            ]
+          ]
+        },
+        {
+          "tool_names": [
+            "read"
+          ],
+          "assistant_suffix_tokens": 48,
+          "special_tokens": [
+            {
+              "offset": 0,
+              "id": 200001,
+              "name": "message_model"
+            },
+            {
+              "offset": 2,
+              "id": 200049,
+              "name": "content_invoke_tool_json"
+            },
+            {
+              "offset": 46,
+              "id": 200010,
+              "name": "end_message"
+            },
+            {
+              "offset": 47,
+              "id": 200006,
+              "name": "content_model_end_sampling"
+            }
+          ],
+          "continuation_or_stop_ids": [
+            [
+              200010,
+              200006
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "dependency_checks": [
+    {
+      "name": "slate-routes",
+      "focus_read_paths": [
+        "routes/cli.py",
+        "routes/export.py",
+        "routes/loader.py",
+        "tests/test_cli.py"
+      ],
+      "focus_search_paths": [],
+      "focus_write_paths": [],
+      "unique_edit_anchors": {},
+      "simulated_focus_orders": 24,
+      "same_worktree_and_read_inputs_for_all_focus_orders": true,
+      "integrated_check_early_exit": null,
+      "integrated_check_post_edit_exit": null,
+      "test_exit_when_one_edit_is_omitted": {}
+    },
+    {
+      "name": "handoff-clock",
+      "focus_read_paths": [],
+      "focus_search_paths": [],
+      "focus_write_paths": [
+        "handoff/__init__.py",
+        "handoff/cli.py",
+        "handoff/clock.py"
+      ],
+      "unique_edit_anchors": {
+        "handoff/clock.py": true,
+        "handoff/cli.py": true,
+        "handoff/__init__.py": true
+      },
+      "simulated_focus_orders": 6,
+      "same_worktree_and_read_inputs_for_all_focus_orders": true,
+      "integrated_check_early_exit": 1,
+      "integrated_check_post_edit_exit": 0,
+      "test_exit_when_one_edit_is_omitted": {
+        "handoff/__init__.py": 1,
+        "handoff/cli.py": 1,
+        "handoff/clock.py": 1
+      }
+    },
+    {
+      "name": "preview-store",
+      "focus_read_paths": [
+        "migrations/014_preview_keys.sql",
+        "preview_store/backends/catalog.py"
+      ],
+      "focus_search_paths": [],
+      "focus_write_paths": [
+        "preview_store/memory.py",
+        "preview_store/store.py"
+      ],
+      "unique_edit_anchors": {
+        "preview_store/store.py": true,
+        "preview_store/memory.py": true
+      },
+      "simulated_focus_orders": 24,
+      "same_worktree_and_read_inputs_for_all_focus_orders": true,
+      "integrated_check_early_exit": 1,
+      "integrated_check_post_edit_exit": 0,
+      "test_exit_when_one_edit_is_omitted": {
+        "preview_store/backends/catalog.py": 1,
+        "preview_store/memory.py": 1,
+        "preview_store/store.py": 1
+      },
+      "initial_search_paths_all_read_in_next_batch": [
+        "deploy/storage.toml",
+        "preview_store/memory.py",
+        "preview_store/store.py",
+        "tests/test_counts.py"
+      ],
+      "new_targets_resolved_by_registry": [
+        "migrations/014_preview_keys.sql",
+        "preview_store/backends/catalog.py"
+      ]
+    },
+    {
+      "name": "tide-ingest",
+      "focus_read_paths": [],
+      "focus_search_paths": [],
+      "focus_write_paths": [],
+      "unique_edit_anchors": {},
+      "simulated_focus_orders": 1,
+      "same_worktree_and_read_inputs_for_all_focus_orders": true,
+      "integrated_check_early_exit": null,
+      "integrated_check_post_edit_exit": null,
+      "test_exit_when_one_edit_is_omitted": {},
+      "production_driver_from_replay_search": "tide_ingest/drivers/stream_import.py",
+      "production_driver_from_counterfactual_search": "tide_ingest/drivers/fixture_import.py"
+    }
+  ]
+}

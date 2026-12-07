@@ -1,0 +1,9 @@
+{
+  "prompts/v1.txt": "5309257bbe3c81c7fb5df51fc2fd606f02a196976474844209aab04c1f820e1b",
+  "prompts/v2.txt": "2e6e46fa3690859567f6d98efacdcf5bb3a57f786c080819d190486205d0ce14",
+  "prompts/v3.txt": "d6616b761bb5e17cb6381129a5781034e82cb8cc624a386aa4df935cb059585a",
+  "prompts/v3.1.txt": "9cc371bc26aae87e143a4c40938c80764b3d4fcf5e7d3de9b3932f53427d2d30",
+  "inkling-audit/action-distillation/few-shot/variant-a-appendix.txt": "b31a455a4f6d85fec1027720272a78985f432b1fcc677355d5b348a384f9d5f9",
+  "inkling-audit/action-distillation/few-shot/variant-b-native.json": "38ca73bfd6ce3834104daa4639ae613ce4114dce2c29050a2abb37faea2153ff",
+  "inkling-audit/action-distillation/few-shot/tool-schemas.json": "8e1bcf15de961e19de7fef61dc958ad0981ea5db24b39c2fec05e8252e73e6bb"
+}

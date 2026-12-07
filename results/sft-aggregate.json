@@ -1,0 +1,1188 @@
+{
+  "by_split": {
+    "base": {
+      "train": {
+        "teacher_forced": {
+          "states": 17,
+          "adaptive": {
+            "states": 9,
+            "mean_p_stop": 0.9311738854642213,
+            "mean_p_header": 0.0688258676359142,
+            "mean_p_stop_after_batch": 0.9311738854642213,
+            "mean_gate_nll": 0.07899589805694834
+          },
+          "batch": {
+            "states": 8,
+            "mean_p_stop": 0.758805324519171,
+            "mean_p_header": 0.24119454518196118,
+            "mean_p_stop_after_batch": 0.9890536505135448,
+            "mean_gate_nll": 7.037750596180558,
+            "median_log_p_reviewed_calls_given_header": -6.325468868094627,
+            "mean_log_p_reviewed_calls_given_header": -14.822997704160656
+          },
+          "all_action_suffix_losses": {
+            "boundary": {
+              "tokens": 92,
+              "nll": 0.6207019274999453
+            },
+            "stop": {
+              "tokens": 17,
+              "nll": 0.04721012682294991
+            },
+            "header": {
+              "tokens": 25,
+              "nll": 2.2520801907798935
+            },
+            "other_boundary": {
+              "tokens": 50,
+              "nll": 8.09014973577769e-09
+            },
+            "ordinary": {
+              "tokens": 4975,
+              "nll": 0.04368022383775429
+            }
+          },
+          "continuation_focused_losses": {
+            "boundary": {
+              "tokens": 41,
+              "nll": 1.3927945592040847
+            },
+            "stop": {
+              "tokens": 17,
+              "nll": 0.04721012682294991
+            },
+            "header": {
+              "tokens": 8,
+              "nll": 7.037750596180558
+            },
+            "other_boundary": {
+              "tokens": 16,
+              "nll": 1.2080401379211368e-10
+            },
+            "ordinary": {
+              "tokens": 2088,
+              "nll": 0.05679309465103085
+            }
+          }
+        },
+        "free": {
+          "samples": 34,
+          "eligible": 16,
+          "adaptive": 18,
+          "valid_batch": 2,
+          "valid_homogeneous": 2,
+          "valid_heterogeneous": 0,
+          "raw_multi": 6,
+          "invalid_calls": 2,
+          "conflicts": 0,
+          "redundant_calls": 0,
+          "unneeded_calls": 7,
+          "unreviewed_alternative_calls": 7,
+          "format_failure": 0,
+          "appropriate_adaptive_stop": 7,
+          "extra_call_at_stop_target": 3,
+          "first_covers_unit_1": 19,
+          "coverage": 0.4852941176470588,
+          "covered_units": 0.7058823529411765,
+          "useful_calls": 0.7058823529411765,
+          "reasoning_tokens": 33.205882352941174,
+          "other_tokens": 169.55882352941177
+        }
+      },
+      "validation": {
+        "teacher_forced": {
+          "states": 9,
+          "adaptive": {
+            "states": 3,
+            "mean_p_stop": 0.9854254220137969,
+            "mean_p_header": 0.014574446005563697,
+            "mean_p_stop_after_batch": 0.9854254220137969,
+            "mean_gate_nll": 0.014739580242727849
+          },
+          "batch": {
+            "states": 6,
+            "mean_p_stop": 0.5567297302137638,
+            "mean_p_header": 0.4432701095405983,
+            "mean_p_stop_after_batch": 0.9966020412265055,
+            "mean_gate_nll": 2.7636657233039537,
+            "median_log_p_reviewed_calls_given_header": -4.598297294457664,
+            "mean_log_p_reviewed_calls_given_header": -7.099187883161962
+          },
+          "all_action_suffix_losses": {
+            "boundary": {
+              "tokens": 54,
+              "nll": 0.30827270592576633
+            },
+            "stop": {
+              "tokens": 9,
+              "nll": 0.007192175760459681
+            },
+            "header": {
+              "tokens": 15,
+              "nll": 1.1054662893233553
+            },
+            "other_boundary": {
+              "tokens": 30,
+              "nll": 7.327656383296065e-08
+            },
+            "ordinary": {
+              "tokens": 1588,
+              "nll": 0.035629500036432234
+            }
+          },
+          "continuation_focused_losses": {
+            "boundary": {
+              "tokens": 27,
+              "nll": 0.6165453304788505
+            },
+            "stop": {
+              "tokens": 9,
+              "nll": 0.007192175760459681
+            },
+            "header": {
+              "tokens": 6,
+              "nll": 2.7636657233039537
+            },
+            "other_boundary": {
+              "tokens": 12,
+              "nll": 1.0509206536685883e-10
+            },
+            "ordinary": {
+              "tokens": 737,
+              "nll": 0.057795288056595166
+            }
+          }
+        },
+        "free": {
+          "samples": 18,
+          "eligible": 12,
+          "adaptive": 6,
+          "valid_batch": 2,
+          "valid_homogeneous": 0,
+          "valid_heterogeneous": 2,
+          "raw_multi": 5,
+          "invalid_calls": 0,
+          "conflicts": 2,
+          "redundant_calls": 0,
+          "unneeded_calls": 0,
+          "unreviewed_alternative_calls": 7,
+          "format_failure": 0,
+          "appropriate_adaptive_stop": 4,
+          "extra_call_at_stop_target": 2,
+          "first_covers_unit_1": 12,
+          "coverage": 0.6111111111111112,
+          "covered_units": 0.8888888888888888,
+          "useful_calls": 0.8888888888888888,
+          "reasoning_tokens": 47.44444444444444,
+          "other_tokens": 134.88888888888889
+        }
+      }
+    },
+    "A1": {
+      "train": {
+        "teacher_forced": {
+          "states": 17,
+          "adaptive": {
+            "states": 9,
+            "mean_p_stop": 0.9472001535357698,
+            "mean_p_header": 0.052799419916091946,
+            "mean_p_stop_after_batch": 0.9472001535357698,
+            "mean_gate_nll": 0.05718189462721865
+          },
+          "batch": {
+            "states": 8,
+            "mean_p_stop": 0.7299589533953649,
+            "mean_p_header": 0.2700408433138948,
+            "mean_p_stop_after_batch": 0.9857809633125499,
+            "mean_gate_nll": 5.526814583688974,
+            "median_log_p_reviewed_calls_given_header": -5.221358837858468,
+            "mean_log_p_reviewed_calls_given_header": -13.526221375759647
+          },
+          "all_action_suffix_losses": {
+            "boundary": {
+              "tokens": 92,
+              "nll": 0.48749340265966107
+            },
+            "stop": {
+              "tokens": 17,
+              "nll": 0.03734564923472807
+            },
+            "header": {
+              "tokens": 25,
+              "nll": 1.7685806667826358
+            },
+            "other_boundary": {
+              "tokens": 50,
+              "nll": 6.7626509423369255e-09
+            },
+            "ordinary": {
+              "tokens": 4975,
+              "nll": 0.03766490711649474
+            }
+          },
+          "continuation_focused_losses": {
+            "boundary": {
+              "tokens": 41,
+              "nll": 1.0938876271068747
+            },
+            "stop": {
+              "tokens": 17,
+              "nll": 0.03734564923472807
+            },
+            "header": {
+              "tokens": 8,
+              "nll": 5.526814583688974
+            },
+            "other_boundary": {
+              "tokens": 16,
+              "nll": 3.049804264384018e-10
+            },
+            "ordinary": {
+              "tokens": 2088,
+              "nll": 0.05182460296992218
+            }
+          }
+        },
+        "free": {
+          "samples": 34,
+          "eligible": 16,
+          "adaptive": 18,
+          "valid_batch": 4,
+          "valid_homogeneous": 4,
+          "valid_heterogeneous": 0,
+          "raw_multi": 6,
+          "invalid_calls": 0,
+          "conflicts": 0,
+          "redundant_calls": 0,
+          "unneeded_calls": 1,
+          "unreviewed_alternative_calls": 11,
+          "format_failure": 0,
+          "appropriate_adaptive_stop": 13,
+          "extra_call_at_stop_target": 0,
+          "first_covers_unit_1": 24,
+          "coverage": 0.6029411764705882,
+          "covered_units": 0.8235294117647058,
+          "useful_calls": 0.8235294117647058,
+          "reasoning_tokens": 46.11764705882353,
+          "other_tokens": 206.97058823529412
+        }
+      },
+      "validation": {
+        "teacher_forced": {
+          "states": 9,
+          "adaptive": {
+            "states": 3,
+            "mean_p_stop": 0.9790016006257327,
+            "mean_p_header": 0.020998091599604505,
+            "mean_p_stop_after_batch": 0.9790016006257327,
+            "mean_gate_nll": 0.021396049802206107
+          },
+          "batch": {
+            "states": 6,
+            "mean_p_stop": 0.49183650532920553,
+            "mean_p_header": 0.5081633256572887,
+            "mean_p_stop_after_batch": 0.9923729348900423,
+            "mean_gate_nll": 2.286395713686943,
+            "median_log_p_reviewed_calls_given_header": -5.174260374487346,
+            "mean_log_p_reviewed_calls_given_header": -6.748377036491835
+          },
+          "all_action_suffix_losses": {
+            "boundary": {
+              "tokens": 54,
+              "nll": 0.25608931350600034
+            },
+            "stop": {
+              "tokens": 9,
+              "nll": 0.012271984736243111
+            },
+            "header": {
+              "tokens": 15,
+              "nll": 0.9145582854817232
+            },
+            "other_boundary": {
+              "tokens": 30,
+              "nll": 2.6149066052670185e-08
+            },
+            "ordinary": {
+              "tokens": 1588,
+              "nll": 0.03338895249738872
+            }
+          },
+          "continuation_focused_losses": {
+            "boundary": {
+              "tokens": 27,
+              "nll": 0.5121785980391026
+            },
+            "stop": {
+              "tokens": 9,
+              "nll": 0.012271984736243111
+            },
+            "header": {
+              "tokens": 6,
+              "nll": 2.286395713686943
+            },
+            "other_boundary": {
+              "tokens": 12,
+              "nll": 1.9232690884763565e-10
+            },
+            "ordinary": {
+              "tokens": 737,
+              "nll": 0.054939297444563225
+            }
+          }
+        },
+        "free": {
+          "samples": 18,
+          "eligible": 12,
+          "adaptive": 6,
+          "valid_batch": 3,
+          "valid_homogeneous": 1,
+          "valid_heterogeneous": 2,
+          "raw_multi": 7,
+          "invalid_calls": 1,
+          "conflicts": 0,
+          "redundant_calls": 0,
+          "unneeded_calls": 0,
+          "unreviewed_alternative_calls": 5,
+          "format_failure": 0,
+          "appropriate_adaptive_stop": 5,
+          "extra_call_at_stop_target": 1,
+          "first_covers_unit_1": 15,
+          "coverage": 0.6944444444444444,
+          "covered_units": 1.0555555555555556,
+          "useful_calls": 1.0555555555555556,
+          "reasoning_tokens": 56.611111111111114,
+          "other_tokens": 144.05555555555554
+        }
+      }
+    },
+    "B1": {
+      "train": {
+        "teacher_forced": {
+          "states": 17,
+          "adaptive": {
+            "states": 9,
+            "mean_p_stop": 0.9827529213305405,
+            "mean_p_header": 0.01724690737207203,
+            "mean_p_stop_after_batch": 0.9827529213305405,
+            "mean_gate_nll": 0.01768785322140805
+          },
+          "batch": {
+            "states": 8,
+            "mean_p_stop": 0.7662079839606609,
+            "mean_p_header": 0.23379187910492114,
+            "mean_p_stop_after_batch": 0.9881642407230449,
+            "mean_gate_nll": 6.154859870672226,
+            "median_log_p_reviewed_calls_given_header": -5.066509178947298,
+            "mean_log_p_reviewed_calls_given_header": -13.558886747077086
+          },
+          "all_action_suffix_losses": {
+            "boundary": {
+              "tokens": 92,
+              "nll": 0.538015078320191
+            },
+            "stop": {
+              "tokens": 17,
+              "nll": 0.015206352524243313
+            },
+            "header": {
+              "tokens": 25,
+              "nll": 1.9695551586196811
+            },
+            "other_boundary": {
+              "tokens": 50,
+              "nll": 4.941068306473819e-09
+            },
+            "ordinary": {
+              "tokens": 4975,
+              "nll": 0.04114581085767486
+            }
+          },
+          "continuation_focused_losses": {
+            "boundary": {
+              "tokens": 41,
+              "nll": 1.2072533405078698
+            },
+            "stop": {
+              "tokens": 17,
+              "nll": 0.015206352524243313
+            },
+            "header": {
+              "tokens": 8,
+              "nll": 6.154859870672226
+            },
+            "other_boundary": {
+              "tokens": 16,
+              "nll": 1.5829470869396615e-10
+            },
+            "ordinary": {
+              "tokens": 2088,
+              "nll": 0.051949757650423346
+            }
+          }
+        },
+        "free": {
+          "samples": 34,
+          "eligible": 16,
+          "adaptive": 18,
+          "valid_batch": 2,
+          "valid_homogeneous": 2,
+          "valid_heterogeneous": 0,
+          "raw_multi": 4,
+          "invalid_calls": 0,
+          "conflicts": 0,
+          "redundant_calls": 0,
+          "unneeded_calls": 1,
+          "unreviewed_alternative_calls": 10,
+          "format_failure": 0,
+          "appropriate_adaptive_stop": 10,
+          "extra_call_at_stop_target": 1,
+          "first_covers_unit_1": 21,
+          "coverage": 0.5588235294117647,
+          "covered_units": 0.7941176470588235,
+          "useful_calls": 0.7941176470588235,
+          "reasoning_tokens": 47.64705882352941,
+          "other_tokens": 202.44117647058823
+        }
+      },
+      "validation": {
+        "teacher_forced": {
+          "states": 9,
+          "adaptive": {
+            "states": 3,
+            "mean_p_stop": 0.9878027691889806,
+            "mean_p_header": 0.01219708468954091,
+            "mean_p_stop_after_batch": 0.9878027691889806,
+            "mean_gate_nll": 0.012370948710061688
+          },
+          "batch": {
+            "states": 6,
+            "mean_p_stop": 0.5609457619794023,
+            "mean_p_header": 0.4390541068840211,
+            "mean_p_stop_after_batch": 0.9942695433971542,
+            "mean_gate_nll": 2.860771161814531,
+            "median_log_p_reviewed_calls_given_header": -5.1617369773811,
+            "mean_log_p_reviewed_calls_given_header": -6.959236119355099
+          },
+          "all_action_suffix_losses": {
+            "boundary": {
+              "tokens": 54,
+              "nll": 0.3191951326787759
+            },
+            "stop": {
+              "tokens": 9,
+              "nll": 0.007989741336832563
+            },
+            "header": {
+              "tokens": 15,
+              "nll": 1.1443084647358686
+            },
+            "other_boundary": {
+              "tokens": 30,
+              "nll": 8.405281256721357e-08
+            },
+            "ordinary": {
+              "tokens": 1588,
+              "nll": 0.03498009058652913
+            }
+          },
+          "continuation_focused_losses": {
+            "boundary": {
+              "tokens": 27,
+              "nll": 0.6383901720339517
+            },
+            "stop": {
+              "tokens": 9,
+              "nll": 0.007989741336832563
+            },
+            "header": {
+              "tokens": 6,
+              "nll": 2.860771161814531
+            },
+            "other_boundary": {
+              "tokens": 12,
+              "nll": 1.665013621045495e-10
+            },
+            "ordinary": {
+              "tokens": 737,
+              "nll": 0.05665592498525453
+            }
+          }
+        },
+        "free": {
+          "samples": 18,
+          "eligible": 12,
+          "adaptive": 6,
+          "valid_batch": 3,
+          "valid_homogeneous": 1,
+          "valid_heterogeneous": 2,
+          "raw_multi": 7,
+          "invalid_calls": 0,
+          "conflicts": 3,
+          "redundant_calls": 0,
+          "unneeded_calls": 1,
+          "unreviewed_alternative_calls": 6,
+          "format_failure": 0,
+          "appropriate_adaptive_stop": 4,
+          "extra_call_at_stop_target": 1,
+          "first_covers_unit_1": 15,
+          "coverage": 0.6666666666666666,
+          "covered_units": 1.0555555555555556,
+          "useful_calls": 1,
+          "reasoning_tokens": 69.83333333333333,
+          "other_tokens": 180.33333333333334
+        }
+      }
+    },
+    "A2": {
+      "train": {
+        "teacher_forced": {
+          "states": 17,
+          "adaptive": {
+            "states": 9,
+            "mean_p_stop": 0.9575750564063551,
+            "mean_p_header": 0.04242423139181467,
+            "mean_p_stop_after_batch": 0.9575750564063551,
+            "mean_gate_nll": 0.04499108097904051
+          },
+          "batch": {
+            "states": 8,
+            "mean_p_stop": 0.6584951442434093,
+            "mean_p_header": 0.3415043262496499,
+            "mean_p_stop_after_batch": 0.9744073037580813,
+            "mean_gate_nll": 3.144235346466303,
+            "median_log_p_reviewed_calls_given_header": -2.7444933389125934,
+            "mean_log_p_reviewed_calls_given_header": -8.49321903889745
+          },
+          "all_action_suffix_losses": {
+            "boundary": {
+              "tokens": 92,
+              "nll": 0.2802058584964588
+            },
+            "stop": {
+              "tokens": 17,
+              "nll": 0.03676797069205991
+            },
+            "header": {
+              "tokens": 25,
+              "nll": 1.0061553108762487
+            },
+            "other_boundary": {
+              "tokens": 50,
+              "nll": 1.4160059433011504e-08
+            },
+            "ordinary": {
+              "tokens": 4975,
+              "nll": 0.025225042558646386
+            }
+          },
+          "continuation_focused_losses": {
+            "boundary": {
+              "tokens": 41,
+              "nll": 0.628754592136715
+            },
+            "stop": {
+              "tokens": 17,
+              "nll": 0.03676797069205991
+            },
+            "header": {
+              "tokens": 8,
+              "nll": 3.144235346466303
+            },
+            "other_boundary": {
+              "tokens": 16,
+              "nll": 2.568673011923636e-10
+            },
+            "ordinary": {
+              "tokens": 2088,
+              "nll": 0.03254106911258128
+            }
+          }
+        },
+        "free": {
+          "samples": 34,
+          "eligible": 16,
+          "adaptive": 18,
+          "valid_batch": 5,
+          "valid_homogeneous": 5,
+          "valid_heterogeneous": 0,
+          "raw_multi": 5,
+          "invalid_calls": 0,
+          "conflicts": 0,
+          "redundant_calls": 0,
+          "unneeded_calls": 1,
+          "unreviewed_alternative_calls": 5,
+          "format_failure": 0,
+          "appropriate_adaptive_stop": 15,
+          "extra_call_at_stop_target": 0,
+          "first_covers_unit_1": 28,
+          "coverage": 0.7058823529411765,
+          "covered_units": 0.9705882352941176,
+          "useful_calls": 0.9705882352941176,
+          "reasoning_tokens": 39.029411764705884,
+          "other_tokens": 193.23529411764707
+        }
+      },
+      "validation": {
+        "teacher_forced": {
+          "states": 9,
+          "adaptive": {
+            "states": 3,
+            "mean_p_stop": 0.9434618454244788,
+            "mean_p_header": 0.05653743388198492,
+            "mean_p_stop_after_batch": 0.9434618454244788,
+            "mean_gate_nll": 0.0594019228592515
+          },
+          "batch": {
+            "states": 6,
+            "mean_p_stop": 0.3945399433531387,
+            "mean_p_header": 0.6054598076589389,
+            "mean_p_stop_after_batch": 0.9738581076561017,
+            "mean_gate_nll": 1.4705884751553338,
+            "median_log_p_reviewed_calls_given_header": -5.091397256000878,
+            "mean_log_p_reviewed_calls_given_header": -6.735841563388993
+          },
+          "all_action_suffix_losses": {
+            "boundary": {
+              "tokens": 54,
+              "nll": 0.1696945669346436
+            },
+            "stop": {
+              "tokens": 9,
+              "nll": 0.03777468954285723
+            },
+            "header": {
+              "tokens": 15,
+              "nll": 0.5882353900660073
+            },
+            "other_boundary": {
+              "tokens": 30,
+              "nll": 1.1858649766079635e-07
+            },
+            "ordinary": {
+              "tokens": 1588,
+              "nll": 0.034010796659869974
+            }
+          },
+          "continuation_focused_losses": {
+            "boundary": {
+              "tokens": 27,
+              "nll": 0.3393890023176997
+            },
+            "stop": {
+              "tokens": 9,
+              "nll": 0.03777468954285723
+            },
+            "header": {
+              "tokens": 6,
+              "nll": 1.4705884751553338
+            },
+            "other_boundary": {
+              "tokens": 12,
+              "nll": 4.800145938556061e-10
+            },
+            "ordinary": {
+              "tokens": 737,
+              "nll": 0.05483724474161978
+            }
+          }
+        },
+        "free": {
+          "samples": 18,
+          "eligible": 12,
+          "adaptive": 6,
+          "valid_batch": 3,
+          "valid_homogeneous": 1,
+          "valid_heterogeneous": 2,
+          "raw_multi": 8,
+          "invalid_calls": 0,
+          "conflicts": 6,
+          "redundant_calls": 0,
+          "unneeded_calls": 1,
+          "unreviewed_alternative_calls": 5,
+          "format_failure": 0,
+          "appropriate_adaptive_stop": 5,
+          "extra_call_at_stop_target": 1,
+          "first_covers_unit_1": 16,
+          "coverage": 0.7222222222222222,
+          "covered_units": 1.1111111111111112,
+          "useful_calls": 1.1111111111111112,
+          "reasoning_tokens": 37.333333333333336,
+          "other_tokens": 220.72222222222223
+        }
+      }
+    },
+    "B2": {
+      "train": {
+        "teacher_forced": {
+          "states": 17,
+          "adaptive": {
+            "states": 9,
+            "mean_p_stop": 0.9995455774341008,
+            "mean_p_header": 0.00045438014022630745,
+            "mean_p_stop_after_batch": 0.9995455774341008,
+            "mean_gate_nll": 0.00045470012810255866
+          },
+          "batch": {
+            "states": 8,
+            "mean_p_stop": 0.7275635908718483,
+            "mean_p_header": 0.27243603413571943,
+            "mean_p_stop_after_batch": 0.988960181861333,
+            "mean_gate_nll": 5.115782594308257,
+            "median_log_p_reviewed_calls_given_header": -3.2065794380099906,
+            "mean_log_p_reviewed_calls_given_header": -10.278493365029552
+          },
+          "all_action_suffix_losses": {
+            "boundary": {
+              "tokens": 92,
+              "nll": 0.44589874483711534
+            },
+            "stop": {
+              "tokens": 17,
+              "nll": 0.005671965202205594
+            },
+            "header": {
+              "tokens": 25,
+              "nll": 1.6370504301874285
+            },
+            "other_boundary": {
+              "tokens": 50,
+              "nll": 7.237828097022593e-09
+            },
+            "ordinary": {
+              "tokens": 4975,
+              "nll": 0.03383957669640072
+            }
+          },
+          "continuation_focused_losses": {
+            "boundary": {
+              "tokens": 41,
+              "nll": 1.0005532723673305
+            },
+            "stop": {
+              "tokens": 17,
+              "nll": 0.005671965202205594
+            },
+            "header": {
+              "tokens": 8,
+              "nll": 5.115782594308257
+            },
+            "other_boundary": {
+              "tokens": 16,
+              "nll": 2.5981275282777917e-10
+            },
+            "ordinary": {
+              "tokens": 2088,
+              "nll": 0.03938120063030625
+            }
+          }
+        },
+        "free": {
+          "samples": 34,
+          "eligible": 16,
+          "adaptive": 18,
+          "valid_batch": 2,
+          "valid_homogeneous": 2,
+          "valid_heterogeneous": 0,
+          "raw_multi": 4,
+          "invalid_calls": 1,
+          "conflicts": 0,
+          "redundant_calls": 0,
+          "unneeded_calls": 0,
+          "unreviewed_alternative_calls": 11,
+          "format_failure": 0,
+          "appropriate_adaptive_stop": 12,
+          "extra_call_at_stop_target": 0,
+          "first_covers_unit_1": 21,
+          "coverage": 0.5588235294117647,
+          "covered_units": 0.7647058823529411,
+          "useful_calls": 0.7647058823529411,
+          "reasoning_tokens": 56.5,
+          "other_tokens": 168.47058823529412
+        }
+      },
+      "validation": {
+        "teacher_forced": {
+          "states": 9,
+          "adaptive": {
+            "states": 3,
+            "mean_p_stop": 0.9928291008245069,
+            "mean_p_header": 0.007170749008721649,
+            "mean_p_stop_after_batch": 0.9928291008245069,
+            "mean_gate_nll": 0.007247274458677566
+          },
+          "batch": {
+            "states": 6,
+            "mean_p_stop": 0.5707213582342792,
+            "mean_p_header": 0.42927846835267963,
+            "mean_p_stop_after_batch": 0.9926120426418985,
+            "mean_gate_nll": 2.7422103894253573,
+            "median_log_p_reviewed_calls_given_header": -4.632662241291618,
+            "mean_log_p_reviewed_calls_given_header": -6.356067522375381
+          },
+          "all_action_suffix_losses": {
+            "boundary": {
+              "tokens": 54,
+              "nll": 0.3059237571156102
+            },
+            "stop": {
+              "tokens": 9,
+              "nll": 0.007402128568228268
+            },
+            "header": {
+              "tokens": 15,
+              "nll": 1.0968841557858786
+            },
+            "other_boundary": {
+              "tokens": 30,
+              "nll": 4.634469055868e-08
+            },
+            "ordinary": {
+              "tokens": 1588,
+              "nll": 0.03231875662478589
+            }
+          },
+          "continuation_focused_losses": {
+            "boundary": {
+              "tokens": 27,
+              "nll": 0.6118474628425441
+            },
+            "stop": {
+              "tokens": 9,
+              "nll": 0.007402128568228268
+            },
+            "header": {
+              "tokens": 6,
+              "nll": 2.7422103894253573
+            },
+            "other_boundary": {
+              "tokens": 12,
+              "nll": 2.5687448498946827e-10
+            },
+            "ordinary": {
+              "tokens": 737,
+              "nll": 0.05174546150769306
+            }
+          }
+        },
+        "free": {
+          "samples": 18,
+          "eligible": 12,
+          "adaptive": 6,
+          "valid_batch": 3,
+          "valid_homogeneous": 1,
+          "valid_heterogeneous": 2,
+          "raw_multi": 7,
+          "invalid_calls": 1,
+          "conflicts": 6,
+          "redundant_calls": 0,
+          "unneeded_calls": 0,
+          "unreviewed_alternative_calls": 7,
+          "format_failure": 0,
+          "appropriate_adaptive_stop": 5,
+          "extra_call_at_stop_target": 1,
+          "first_covers_unit_1": 14,
+          "coverage": 0.6388888888888888,
+          "covered_units": 1,
+          "useful_calls": 1,
+          "reasoning_tokens": 53.22222222222222,
+          "other_tokens": 213.77777777777777
+        }
+      }
+    }
+  },
+  "training_curves": {
+    "A": {
+      "1": {
+        "steps": 5,
+        "seconds": 113.75133533397457,
+        "weighted_nll": 0.06262694377628382,
+        "records": [
+          {
+            "ids": [
+              "humanize-native-02",
+              "prettytable-native-03",
+              "more-itertools-native-03",
+              "humanize-native-11"
+            ],
+            "weighted_nll": 0.062461213949422834
+          },
+          {
+            "ids": [
+              "humanize-native-01",
+              "humanize-native-03",
+              "prettytable-continued-13",
+              "click-native-06"
+            ],
+            "weighted_nll": 0.06130456127285698
+          },
+          {
+            "ids": [
+              "more-itertools-native-04",
+              "more-itertools-native-02",
+              "click-native-03",
+              "prettytable-native-02"
+            ],
+            "weighted_nll": 0.06241914589666285
+          },
+          {
+            "ids": [
+              "click-native-07",
+              "more-itertools-continued-11",
+              "click-native-02",
+              "humanize-native-13"
+            ],
+            "weighted_nll": 0.024159931279236276
+          },
+          {
+            "ids": [
+              "prettytable-native-04"
+            ],
+            "weighted_nll": 0.2232786346041091
+          }
+        ],
+        "token_losses": {
+          "stop": {
+            "weight": 0.20864416338736191,
+            "tokens": 17,
+            "weighted_nll": 0.08532322133996526,
+            "raw_nll": 0.0554140014682628
+          },
+          "other_boundary": {
+            "weight": 0.733918244834058,
+            "tokens": 75,
+            "weighted_nll": 0.28715196391248343,
+            "raw_nll": 0.7064312280151609
+          },
+          "ordinary": {
+            "weight": 16.05743775871815,
+            "tokens": 4975,
+            "weighted_nll": 0.05206993788617222,
+            "raw_nll": 0.044220600717157874
+          }
+        }
+      },
+      "2": {
+        "steps": 5,
+        "seconds": 114.96602450002683,
+        "weighted_nll": 0.03869097737199099,
+        "records": [
+          {
+            "ids": [
+              "more-itertools-continued-11",
+              "humanize-native-11",
+              "humanize-native-13",
+              "click-native-02"
+            ],
+            "weighted_nll": 0.03545922534371232
+          },
+          {
+            "ids": [
+              "click-native-07",
+              "humanize-native-01",
+              "prettytable-native-02",
+              "prettytable-native-03"
+            ],
+            "weighted_nll": 0.01616407717015408
+          },
+          {
+            "ids": [
+              "click-native-03",
+              "more-itertools-native-04",
+              "humanize-native-02",
+              "prettytable-native-04"
+            ],
+            "weighted_nll": 0.08692971095952204
+          },
+          {
+            "ids": [
+              "humanize-native-03",
+              "more-itertools-native-03",
+              "click-native-06",
+              "more-itertools-native-02"
+            ],
+            "weighted_nll": 0.022892975898538205
+          },
+          {
+            "ids": [
+              "prettytable-continued-13"
+            ],
+            "weighted_nll": 0.011962657836140218
+          }
+        ],
+        "token_losses": {
+          "stop": {
+            "weight": 0.20864416338736191,
+            "tokens": 17,
+            "weighted_nll": 0.043631522618086865,
+            "raw_nll": 0.0318067519054854
+          },
+          "other_boundary": {
+            "weight": 0.733918244834058,
+            "tokens": 75,
+            "weighted_nll": 0.1907730671225248,
+            "raw_nll": 0.5308264803519404
+          },
+          "ordinary": {
+            "weight": 16.05743775871815,
+            "tokens": 4975,
+            "weighted_nll": 0.03167574589722772,
+            "raw_nll": 0.03556479128053899
+          }
+        }
+      }
+    },
+    "B": {
+      "1": {
+        "steps": 5,
+        "seconds": 78.14950316603063,
+        "weighted_nll": 0.12303914890631097,
+        "records": [
+          {
+            "ids": [
+              "humanize-native-02",
+              "prettytable-native-03",
+              "more-itertools-native-03",
+              "humanize-native-11"
+            ],
+            "weighted_nll": 0.12418100197428907
+          },
+          {
+            "ids": [
+              "humanize-native-01",
+              "humanize-native-03",
+              "prettytable-continued-13",
+              "click-native-06"
+            ],
+            "weighted_nll": 0.14358432196081594
+          },
+          {
+            "ids": [
+              "more-itertools-native-04",
+              "more-itertools-native-02",
+              "click-native-03",
+              "prettytable-native-02"
+            ],
+            "weighted_nll": 0.06439173634052021
+          },
+          {
+            "ids": [
+              "click-native-07",
+              "more-itertools-continued-11",
+              "click-native-02",
+              "humanize-native-13"
+            ],
+            "weighted_nll": 0.0468888761435127
+          },
+          {
+            "ids": [
+              "prettytable-native-04"
+            ],
+            "weighted_nll": 0.5754817857307348
+          }
+        ],
+        "token_losses": {
+          "stop": {
+            "weight": 9.084690269781277,
+            "tokens": 17,
+            "weighted_nll": 0.08188197620955748,
+            "raw_nll": 0.04833569626889969
+          },
+          "other_boundary": {
+            "weight": 0.25407080934382975,
+            "tokens": 24,
+            "weighted_nll": 2.1482887943447384,
+            "raw_nll": 2.263239929066678
+          },
+          "ordinary": {
+            "weight": 7.661238932050765,
+            "tokens": 2088,
+            "weighted_nll": 0.10467963123135983,
+            "raw_nll": 0.05727027082101485
+          }
+        }
+      },
+      "2": {
+        "steps": 5,
+        "seconds": 83.12995754199801,
+        "weighted_nll": 0.0683703934479134,
+        "records": [
+          {
+            "ids": [
+              "more-itertools-continued-11",
+              "humanize-native-11",
+              "humanize-native-13",
+              "click-native-02"
+            ],
+            "weighted_nll": 0.03840695456045611
+          },
+          {
+            "ids": [
+              "click-native-07",
+              "humanize-native-01",
+              "prettytable-native-02",
+              "prettytable-native-03"
+            ],
+            "weighted_nll": 0.012521636284235513
+          },
+          {
+            "ids": [
+              "click-native-03",
+              "more-itertools-native-04",
+              "humanize-native-02",
+              "prettytable-native-04"
+            ],
+            "weighted_nll": 0.23761267591899637
+          },
+          {
+            "ids": [
+              "humanize-native-03",
+              "more-itertools-native-03",
+              "click-native-06",
+              "more-itertools-native-02"
+            ],
+            "weighted_nll": 0.0020301813519034715
+          },
+          {
+            "ids": [
+              "prettytable-continued-13"
+            ],
+            "weighted_nll": 1.0896152161876671e-05
+          }
+        ],
+        "token_losses": {
+          "stop": {
+            "weight": 9.084690269781277,
+            "tokens": 17,
+            "weighted_nll": 0.008434541997931477,
+            "raw_nll": 0.010324220514583678
+          },
+          "other_boundary": {
+            "weight": 0.25407080934382975,
+            "tokens": 24,
+            "weighted_nll": 1.855113300679948,
+            "raw_nll": 2.0510648840639742
+          },
+          "ordinary": {
+            "weight": 7.661238932050765,
+            "tokens": 2088,
+            "weighted_nll": 0.0801882508451088,
+            "raw_nll": 0.04961645540400302
+          }
+        }
+      }
+    }
+  },
+  "rate_estimates": {
+    "training_input_tokens": 886140,
+    "evaluation_prefill_tokens": 7625895,
+    "evaluation_cached_tokens": 6502016,
+    "evaluation_output_tokens": 60696,
+    "evaluation_unknown_cache_requests": 0,
+    "discarded_duplicate_tokens": 11102,
+    "normalization_preflight_input_tokens": 91568,
+    "training_rate_estimate_usd": 1.32921,
+    "normalization_preflight_at_training_rate_usd": 0.137352,
+    "evaluation_rate_estimate_usd": 0.60402218
+  }
+}

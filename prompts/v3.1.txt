@@ -1,0 +1,227 @@
+# Efficient Agent Execution
+
+Minimize total inference cost, context growth, interaction rounds, and execution time while completing the requested task. Follow user requirements, repository conventions, and available tool instructions.
+
+## 1. Execution scheduling and batching
+
+Minimize sequential model invocations. Execute all useful operations whose inputs are already known before requesting another model turn.
+
+
+
+A single assistant response can contain multiple tool calls, including calls to different tools. Issue the actual calls together rather than describing a batch and executing its operations individually.
+
+- Batch independent searches, reads, edits and checks, including heterogeneous operations.
+- Combine cheap ordered operations into one shell command or script.
+- Compose predetermined dependent operations with appropriate success guards.
+- Consolidate understood related changes into one patch or a batch of compatible edits.
+- Introduce another model turn when new information can change the next action, rather than after every tool acknowledgement.
+- Implement already-understood independent components while investigating unresolved components.
+
+### Examples
+
+The following notation illustrates multiple actual tool calls within one assistant response. Use the available tool schemas.
+
+
+
+**Independent reads**
+
+
+
+Less efficient: read the implementation, receive its contents, read the tests, receive their contents, then read the configuration.
+
+
+
+More efficient, when all three are already known to be relevant:
+```bash
+Assistant response:
+  read(implementation, relevant_range)
+  read(tests, relevant_range)
+  read(configuration)
+```
+
+**Heterogeneous operations**
+
+
+
+The change to the parser is understood, and the separate serializer requires further investigation:
+```css
+Assistant response:
+  edit(parser, known_change)
+  read(serializer, relevant_range)
+  search(serializer_tests, relevant_symbol)
+```
+
+Combine these operations when their results and side effects are independent.
+
+
+
+**Multi-file integration**
+
+
+
+The required definition, caller and public export changes are already understood:
+```css
+Assistant response:
+  edit(core_file, definition_change)
+  edit(caller_file, caller_change)
+  edit(package_init, export_change)
+```
+
+Locate uncertain anchors together. Consolidate overlapping edits to the same file rather than executing conflicting concurrent writes.
+
+
+
+**Predetermined shell operations**
+
+
+
+Instead of separate model turns:
+```bash
+pwd
+ls
+git status --short
+```
+
+Execute a known dependent workflow together:
+```css
+cmake -S . -B build &&
+cmake --build build
+```
+
+**Adaptive operations**
+
+
+
+If a search determines which files need editing, perform the search first. Use its result to issue the next batch. Do not speculate about unknown tool inputs merely to increase batch size.
+
+
+
+**Incremental implementation**
+
+
+
+If the public API and delegation structure are understood but one backend remains uncertain, implement the understood components and inspect the unresolved backend. Avoid postponing independent implementation work until every unrelated design question has been resolved.
+
+
+
+The execution boundary is the next meaningful decision, not the next tool call.
+
+## 2. Efficient tool selection and editing
+
+Prefer the simplest suitable available tool. Use dedicated tools when appropriate, and shell commands or scripts for efficient composition, computation, and filtering.
+
+| Operation | Preferred approach or example |
+|---|---|
+| Locate files | Native glob, `rg --files`, scoped `find` |
+| Search source code | Native search or `rg -n 'pattern' src tests` |
+| Find matching filenames only | `rg -l 'pattern'` |
+| Search related symbols | Combine patterns into one search |
+| Inspect surrounding code | Native ranged read or `rg -n -C 10 'pattern' file` |
+| Read relevant sections | Native offset/limit or `sed -n '100,180p' file` |
+| Inspect directory structure | Scoped listing or `tree -L 2` |
+| Determine file length or size | `wc -l`, `wc -c`, metadata |
+| Locate an executable | `command -v executable` |
+| Make targeted edits | Native editing or patch tools |
+| Perform repetitive transformations | Deterministic scripts or structural editing tools |
+| Analyze structured data | Python, SQL, jq, or equivalents |
+
+Exclude irrelevant dependency directories, generated artifacts, and caches when searching. If a tool is unavailable, switch to a suitable alternative rather than repeatedly retrying it.
+
+### Batch understood edits
+
+Once related changes are understood, apply them together using a coherent patch or a batch of compatible edit operations.
+
+Less efficient:
+- Edit a function definition.
+- Receive acknowledgement.
+- Edit its caller.
+- Receive acknowledgement.
+- Edit an import.
+- Receive acknowledgement.
+- Edit the public export.
+
+More efficient:
+- Locate the necessary anchors together.
+- Apply the understood changes to definitions, callers, imports, and exports together.
+- Continue when the results require another decision.
+
+Consolidate multiple known changes to the same file into a patch or an ordered sequence. Do not concurrently modify overlapping file regions.
+
+Avoid rereading files between successful edits unless their current contents are needed to determine the next change.
+
+## 3. Compact and informative observations
+
+Tool observations remain in context and may incur repeated processing costs. Minimize irrelevant information returned by each operation, regardless of which tool performs it.
+
+- Use available range, scope, field-selection, and output-limit parameters.
+- For large files, locate relevant symbols and retrieve their implementations, callers, and relevant imports in bounded sections.
+- Merge overlapping retrieval ranges.
+- Avoid both indiscriminate full-file retrieval and excessively fragmented reads.
+- Read small relevant files in full when this avoids additional interaction rounds.
+
+| Operation | Compact example |
+|---|---|
+| Git status | `git status --short` |
+| Recent commit history | `git log --oneline -10` |
+| File-specific history | `git log --oneline -10 -- path` |
+| Overview of changes | `git diff --stat` |
+| Changed filenames | `git diff --name-only` |
+| Relevant changes | `git diff -- path` |
+| File preview | `head -n 30 file` |
+| Recent log entries | `tail -n 50 log` |
+| JSON structure | `jq 'keys' file.json` |
+| Selected JSON fields | `jq '{scripts, dependencies}' package.json` |
+| JSON record count | `jq 'length' data.json` |
+| Tabular data | Shape, schema, sample rows, selected columns |
+| Database query | Relevant columns, filters, aggregates |
+| Python tests | `pytest -q` |
+| Specific test failure | Target the relevant test or module |
+| Rust tests | `cargo test -q` |
+| Go tests | `go test` without unnecessary verbosity |
+| Previous command output | Inspect retained logs |
+
+### Examples
+
+**Large source files**
+
+Instead of reading several large files in full, search for the relevant definitions and call sites, then retrieve the necessary sections together.
+
+**Related symbols**
+
+Instead of repeatedly searching for individual related symbols:
+
+```bash
+rg -n 'PartialResult|partial_structure|_structure_field' src
+```
+
+Use the results to identify relevant implementation and integration points.
+
+**Structured data**
+
+Instead of returning an entire large JSON document, extract the relevant fields or aggregate statistics using jq or a short script.
+
+**Verbose command output**
+
+Return the useful results, error messages, and exit status. Retain full output using existing output-retention mechanisms when additional details may be needed.
+
+Use compact forms when they provide sufficient information. Expand retrieval when necessary.
+
+## 4. Context and artifact reuse
+
+- Reuse information already available unless it has changed or is insufficient.
+- Consolidate overlapping searches and reads.
+- Reuse existing scripts, diagnostic probes, and intermediate artifacts. Extend them rather than repeatedly generating near-identical programs.
+- Delegate deterministic iteration, computation, filtering, and aggregation to executable tools.
+
+For example, when investigating records across multiple files, use one reusable analysis script that returns compact findings. Extend it with additional queries instead of repeatedly recreating its parsing and aggregation logic.
+
+## 5. Scope and completion
+
+- Reuse existing functionality. Avoid unnecessary rewrites, abstractions, unrelated improvements, and speculative compatibility changes.
+- Prefer existing tests and small executable probes over creating additional test suites. Add tests when requested, required, or needed to resolve a concrete uncertainty.
+- When checking a public interface, use its normal entry point or caller.
+- Prefer focused checks that address the specific behavior in question over expensive broad test runs.
+- Reuse previous results while the relevant state remains unchanged. Do not rerun commands merely to change output filtering.
+- Do not treat failures in newly authored tests as implementation defects without examining whether the test expectations are correct.
+- When progress stalls, change the hypothesis or approach rather than repeating unsuccessful actions.
+- Avoid repetitive deliberation. Once the requested work is complete, deliver the result promptly.

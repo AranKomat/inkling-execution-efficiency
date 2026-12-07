@@ -1,0 +1,37 @@
+{
+  "prompt": "frozen V3",
+  "held_out": ["True Myth", "cattrs", "Narwhals", "Textual"],
+  "proposed_examples": {
+    "train": {
+      "homogeneous_read_or_search": 50,
+      "heterogeneous": 50,
+      "coherent_multi_file_edit": 45,
+      "predetermined_ordered_composition": 45,
+      "adaptive_or_sequential": 50
+    },
+    "validation": {
+      "homogeneous_read_or_search": 8,
+      "heterogeneous": 8,
+      "coherent_multi_file_edit": 8,
+      "predetermined_ordered_composition": 8,
+      "adaptive_or_sequential": 8
+    }
+  },
+  "group_by": ["source_repository", "task_family", "fixture_generator_template"],
+  "token_length_plan": {"up_to_8192": 112, "8193_to_16384": 112, "16385_to_32768": 56},
+  "collection_ceiling_tokens": 48000,
+  "first_sft_design": {
+    "tinker_model": "thinkingmachines/Inkling-2-Small",
+    "effort": 0.7,
+    "rank": 16,
+    "train_attn": true,
+    "train_mlp": true,
+    "train_unembed": false,
+    "learning_rate": 0.00005,
+    "optimizer": "AdamW",
+    "batch_examples": 8,
+    "maximum_epochs": 2,
+    "score_checkpoints_after_updates": [30, 60],
+    "train_only_final_reviewed_assistant_suffix": true
+  }
+}
