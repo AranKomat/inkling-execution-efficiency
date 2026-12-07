@@ -1,0 +1,206 @@
+{
+  "fixture-preview-store-memory-catalog-01": {
+    "bound": 0.00037138
+  },
+  "fixture-preview-store-api-memory-schema-01": {
+    "bound": 0.000389955
+  },
+  "fixture-handoff-clock-internal-helper-cli-01": {
+    "bound": 0.000199355
+  },
+  "fixture-handoff-clock-public-helper-cli-01": {
+    "bound": 0.000314555
+  },
+  "fixture-handoff-clock-help-format-01": {
+    "bound": 0.00068797
+  },
+  "fixture-slate-routes-csv-cli-renderer-01": {
+    "bound": 0.00030118
+  },
+  "fixture-tide-ingest-production-discovery-01": {
+    "bound": 0.000258505
+  },
+  "itsdangerous-r007-01": {
+    "bound": 0.000293505
+  },
+  "click-native-02-01": {
+    "bound": 0.00011872
+  },
+  "humanize-native-03-01": {
+    "bound": 0.00014347
+  },
+  "itsdangerous-r016-01": {
+    "bound": 0.000379725
+  },
+  "fixture-preview-store-memory-catalog-02": {
+    "bound": 0.00018238
+  },
+  "fixture-preview-store-api-memory-schema-02": {
+    "bound": 0.000169955
+  },
+  "fixture-handoff-clock-internal-helper-cli-02": {
+    "bound": 0.000182525
+  },
+  "fixture-handoff-clock-public-helper-cli-02": {
+    "bound": 0.000153275
+  },
+  "fixture-handoff-clock-help-format-02": {
+    "bound": 0.0001748
+  },
+  "fixture-slate-routes-csv-cli-renderer-02": {
+    "bound": 0.00015787
+  },
+  "fixture-tide-ingest-production-discovery-02": {
+    "bound": 0.000142805
+  },
+  "itsdangerous-r007-02": {
+    "bound": 0.000294755
+  },
+  "click-native-02-02": {
+    "bound": 0.00011922
+  },
+  "humanize-native-03-02": {
+    "bound": 0.00014397
+  },
+  "itsdangerous-r016-02": {
+    "bound": 0.000379725
+  },
+  "fixture-preview-store-memory-catalog-03": {
+    "bound": 0.00019988
+  },
+  "fixture-preview-store-api-memory-schema-03": {
+    "bound": 0.000182455
+  },
+  "fixture-handoff-clock-internal-helper-cli-03": {
+    "bound": 0.000167025
+  },
+  "fixture-handoff-clock-public-helper-cli-03": {
+    "bound": 0.000153275
+  },
+  "fixture-handoff-clock-help-format-03": {
+    "bound": 0.0001738
+  },
+  "itsdangerous-r007-03": {
+    "bound": 0.000388755
+  },
+  "click-native-02-03": {
+    "bound": 0.00011872
+  },
+  "humanize-native-03-03": {
+    "bound": 0.00014397
+  },
+  "itsdangerous-r016-03": {
+    "bound": 0.000387475
+  },
+  "fixture-preview-store-memory-catalog-04": {
+    "bound": 0.00019088
+  },
+  "fixture-preview-store-api-memory-schema-04": {
+    "bound": 0.000194955
+  },
+  "fixture-handoff-clock-internal-helper-cli-04": {
+    "bound": 0.000153275
+  },
+  "fixture-handoff-clock-public-helper-cli-04": {
+    "bound": 0.000156775
+  },
+  "fixture-handoff-clock-help-format-04": {
+    "bound": 0.00018855
+  },
+  "itsdangerous-r007-04": {
+    "bound": 0.000293505
+  },
+  "click-native-02-04": {
+    "bound": 0.00011872
+  },
+  "humanize-native-03-04": {
+    "bound": 0.00014397
+  },
+  "itsdangerous-r016-04": {
+    "bound": 0.000387475
+  },
+  "fixture-handoff-clock-reviewed-tests-internal-01": {
+    "bound": 0.00029023
+  },
+  "fixture-handoff-clock-reviewed-tests-public-01": {
+    "bound": 0.00036588
+  },
+  "narrow-itsdangerous-r011-01": {
+    "bound": 0.001469945
+  },
+  "narrow-pluggy-r015-01": {
+    "bound": 0.00127485
+  },
+  "fixture-handoff-clock-reviewed-tests-internal-02": {
+    "bound": 0.00023118
+  },
+  "fixture-handoff-clock-reviewed-tests-public-02": {
+    "bound": 0.00023658
+  },
+  "narrow-itsdangerous-r011-02": {
+    "bound": 0.000327745
+  },
+  "narrow-pluggy-r015-02": {
+    "bound": 0.00045636
+  },
+  "fixture-handoff-clock-reviewed-tests-internal-03": {
+    "bound": 0.00033943
+  },
+  "fixture-handoff-clock-reviewed-tests-public-03": {
+    "bound": 0.00024658
+  },
+  "narrow-itsdangerous-r011-03": {
+    "bound": 0.000327745
+  },
+  "narrow-pluggy-r015-03": {
+    "bound": 0.00045786
+  },
+  "fixture-handoff-clock-reviewed-tests-internal-04": {
+    "bound": 0.00022368
+  },
+  "fixture-handoff-clock-reviewed-tests-public-04": {
+    "bound": 0.00024083
+  },
+  "narrow-itsdangerous-r011-04": {
+    "bound": 0.000327745
+  },
+  "narrow-pluggy-r015-04": {
+    "bound": 0.00044636
+  },
+  "fixture-slate-routes-zone-help-and-test-read-01": {
+    "bound": 0.000200755
+  },
+  "fixture-slate-routes-cli-help-and-csv-header-01": {
+    "bound": 0.00037068
+  },
+  "fixture-slate-routes-zone-help-and-test-read-02": {
+    "bound": 0.000159785
+  },
+  "fixture-slate-routes-cli-help-and-csv-header-02": {
+    "bound": 0.0001899
+  },
+  "fixture-slate-routes-zone-help-and-test-read-03": {
+    "bound": 0.000146535
+  },
+  "fixture-slate-routes-cli-help-and-csv-header-03": {
+    "bound": 0.0001584
+  },
+  "fixture-slate-routes-zone-help-and-test-read-04": {
+    "bound": 0.000146535
+  },
+  "fixture-slate-routes-cli-help-and-csv-header-04": {
+    "bound": 0.00020865
+  },
+  "more-itertools-continued-13-01": {
+    "bound": 0.000776045
+  },
+  "more-itertools-continued-13-02": {
+    "bound": 0.000640885
+  },
+  "more-itertools-continued-13-03": {
+    "bound": 0.000684385
+  },
+  "more-itertools-continued-13-04": {
+    "bound": 0.000637135
+  }
+}

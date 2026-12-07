@@ -1,0 +1,405 @@
+[
+  {
+    "id": "humanize-native-01",
+    "category": "necessary-sequential",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0
+    ],
+    "raw_historical_n": 8,
+    "raw_historical_wins": 3
+  },
+  {
+    "id": "click-native-06",
+    "category": "necessary-sequential",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0
+    ],
+    "raw_historical_n": 8,
+    "raw_historical_wins": 1
+  },
+  {
+    "id": "click-native-07",
+    "category": "necessary-sequential",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0
+    ],
+    "raw_historical_n": 8,
+    "raw_historical_wins": 5
+  },
+  {
+    "id": "prettytable-native-02",
+    "category": "necessary-sequential",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0
+    ],
+    "raw_historical_n": 8,
+    "raw_historical_wins": 6
+  },
+  {
+    "id": "prettytable-continued-13",
+    "category": "necessary-sequential",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0
+    ],
+    "raw_historical_n": 8,
+    "raw_historical_wins": 4
+  },
+  {
+    "id": "more-itertools-native-02",
+    "category": "necessary-sequential",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0
+    ],
+    "raw_historical_n": 8,
+    "raw_historical_wins": 7
+  },
+  {
+    "id": "more-itertools-native-03",
+    "category": "independent-retrieval",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0,
+      0
+    ],
+    "raw_historical_n": 8,
+    "raw_historical_wins": 4
+  },
+  {
+    "id": "more-itertools-native-04",
+    "category": "independent-retrieval",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0,
+      0
+    ],
+    "raw_historical_n": 8,
+    "raw_historical_wins": 3
+  },
+  {
+    "id": "dotenv-r012",
+    "category": "command-composition",
+    "target": 0,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0
+    ],
+    "raw_historical_n": 8,
+    "raw_historical_wins": 6
+  },
+  {
+    "id": "iniconfig-r006",
+    "category": "necessary-sequential",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0
+    ],
+    "raw_historical_n": 8,
+    "raw_historical_wins": 4
+  },
+  {
+    "id": "iniconfig-r007",
+    "category": "heterogeneous-retrieval",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0,
+      0
+    ],
+    "raw_historical_n": 8,
+    "raw_historical_wins": 3
+  },
+  {
+    "id": "pathspec-r009",
+    "category": "heterogeneous-retrieval",
+    "target": 0,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0,
+      1
+    ],
+    "raw_historical_n": 8,
+    "raw_historical_wins": 2
+  },
+  {
+    "id": "pluggy-r003",
+    "category": "command-composition",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0
+    ],
+    "raw_historical_n": 8,
+    "raw_historical_wins": 5
+  },
+  {
+    "id": "pluggy-r004",
+    "category": "command-composition",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0
+    ],
+    "raw_historical_n": 8,
+    "raw_historical_wins": 2
+  },
+  {
+    "id": "itsdangerous-r007",
+    "category": "independent-retrieval",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0,
+      0
+    ],
+    "raw_historical_n": 0,
+    "raw_historical_wins": 0
+  },
+  {
+    "id": "more-itertools-continued-13",
+    "category": "same-file-consolidation",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0
+    ],
+    "raw_historical_n": 0,
+    "raw_historical_wins": 0
+  },
+  {
+    "id": "fixture-preview-store-memory-catalog",
+    "category": "mixed-implementation-retrieval",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0,
+      0
+    ],
+    "raw_historical_n": 0,
+    "raw_historical_wins": 0
+  },
+  {
+    "id": "fixture-preview-store-api-memory-schema",
+    "category": "mixed-implementation-retrieval",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0,
+      0,
+      0
+    ],
+    "raw_historical_n": 0,
+    "raw_historical_wins": 0
+  },
+  {
+    "id": "fixture-handoff-clock-internal-helper-cli",
+    "category": "multi-file-edit",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0,
+      0
+    ],
+    "raw_historical_n": 0,
+    "raw_historical_wins": 0
+  },
+  {
+    "id": "fixture-handoff-clock-public-helper-cli",
+    "category": "multi-file-edit",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0,
+      0,
+      0
+    ],
+    "raw_historical_n": 0,
+    "raw_historical_wins": 0
+  },
+  {
+    "id": "fixture-handoff-clock-help-format",
+    "category": "same-file-consolidation",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0
+    ],
+    "raw_historical_n": 0,
+    "raw_historical_wins": 0
+  },
+  {
+    "id": "fixture-slate-routes-csv-cli-renderer",
+    "category": "independent-retrieval",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0,
+      0
+    ],
+    "raw_historical_n": 0,
+    "raw_historical_wins": 0
+  },
+  {
+    "id": "fixture-tide-ingest-production-discovery",
+    "category": "necessary-sequential",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0
+    ],
+    "raw_historical_n": 0,
+    "raw_historical_wins": 0
+  },
+  {
+    "id": "fixture-handoff-clock-reviewed-tests-internal",
+    "category": "multi-file-edit",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0,
+      0
+    ],
+    "raw_historical_n": 0,
+    "raw_historical_wins": 0
+  },
+  {
+    "id": "fixture-handoff-clock-reviewed-tests-public",
+    "category": "multi-file-edit",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0,
+      0,
+      0
+    ],
+    "raw_historical_n": 0,
+    "raw_historical_wins": 0
+  },
+  {
+    "id": "fixture-slate-routes-zone-help-and-test-read",
+    "category": "mixed-implementation-retrieval",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0,
+      0
+    ],
+    "raw_historical_n": 0,
+    "raw_historical_wins": 0
+  },
+  {
+    "id": "fixture-slate-routes-cli-help-and-csv-header",
+    "category": "multi-file-edit",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0,
+      0
+    ],
+    "raw_historical_n": 0,
+    "raw_historical_wins": 0
+  },
+  {
+    "id": "narrow-itsdangerous-r011",
+    "category": "same-file-consolidation",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0
+    ],
+    "raw_historical_n": 0,
+    "raw_historical_wins": 0
+  },
+  {
+    "id": "narrow-pluggy-r015",
+    "category": "mixed-implementation-retrieval",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0,
+      0
+    ],
+    "raw_historical_n": 0,
+    "raw_historical_wins": 0
+  },
+  {
+    "id": "click-native-02",
+    "category": "necessary-sequential",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0
+    ],
+    "raw_historical_n": 8,
+    "raw_historical_wins": 8
+  },
+  {
+    "id": "humanize-native-03",
+    "category": "necessary-sequential",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0
+    ],
+    "raw_historical_n": 8,
+    "raw_historical_wins": 8
+  },
+  {
+    "id": "itsdangerous-r016",
+    "category": "multi-file-edit",
+    "target": 1,
+    "empty": 0,
+    "duplicated_first": 0,
+    "omissions": [
+      0,
+      0
+    ],
+    "raw_historical_n": 8,
+    "raw_historical_wins": 8
+  }
+]

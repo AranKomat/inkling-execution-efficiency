@@ -1,0 +1,5526 @@
+{
+  "states": {
+    "humanize-native-01": {
+      "repository": "humanize",
+      "category": "necessary-sequential",
+      "split": "development",
+      "revision": "8faaddc54607624e0acf3bce59f85b400969db24",
+      "level": 1,
+      "screen": {
+        "n": 8,
+        "wins": 3,
+        "empirical_p": 0.375,
+        "labels": {
+          "redundant": 5,
+          "useful": 5
+        },
+        "coverage": 0.625,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          6850
+        ],
+        "total_cost": 0.0011151099999999999
+      }
+    },
+    "humanize-native-02": {
+      "repository": "humanize",
+      "category": "heterogeneous-retrieval",
+      "split": "development",
+      "revision": "8faaddc54607624e0acf3bce59f85b400969db24",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 8
+        },
+        "coverage": 0.5,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          6983
+        ],
+        "total_cost": 0.00105572
+      }
+    },
+    "humanize-native-03": {
+      "repository": "humanize",
+      "category": "necessary-sequential",
+      "split": "development",
+      "revision": "8faaddc54607624e0acf3bce59f85b400969db24",
+      "level": 1,
+      "screen": {
+        "n": 8,
+        "wins": 8,
+        "empirical_p": 1.0,
+        "labels": {
+          "useful": 8
+        },
+        "coverage": 1.0,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          8548
+        ],
+        "total_cost": 0.00115876
+      }
+    },
+    "humanize-native-10": {
+      "repository": "humanize",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "revision": "8faaddc54607624e0acf3bce59f85b400969db24",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "redundant": 8,
+          "conflict": 1
+        },
+        "coverage": 0.0,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          14498
+        ],
+        "total_cost": 0.00224158
+      }
+    },
+    "humanize-native-11": {
+      "repository": "humanize",
+      "category": "multi-file-edit",
+      "split": "development",
+      "revision": "8faaddc54607624e0acf3bce59f85b400969db24",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 3,
+          "redundant": 5
+        },
+        "coverage": 0.1875,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          14718
+        ],
+        "total_cost": 0.00231489
+      }
+    },
+    "humanize-native-13": {
+      "repository": "humanize",
+      "category": "necessary-sequential",
+      "split": "development",
+      "revision": "8faaddc54607624e0acf3bce59f85b400969db24",
+      "level": 1,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "redundant": 8
+        },
+        "coverage": 0.0,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          17220
+        ],
+        "total_cost": 0.00392664
+      }
+    },
+    "boltons-native-01": {
+      "repository": "boltons",
+      "category": "necessary-sequential",
+      "split": "held-out",
+      "revision": "d31d821d56c8f7756af9c30a864077f2e5855321",
+      "level": 1,
+      "screen": {
+        "n": 8,
+        "wins": 8,
+        "empirical_p": 1.0,
+        "labels": {
+          "useful": 8
+        },
+        "coverage": 1.0,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          6832
+        ],
+        "total_cost": 0.00093631
+      }
+    },
+    "boltons-native-02": {
+      "repository": "boltons",
+      "category": "heterogeneous-retrieval",
+      "split": "held-out",
+      "revision": "d31d821d56c8f7756af9c30a864077f2e5855321",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 8
+        },
+        "coverage": 0.5,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          6968
+        ],
+        "total_cost": 0.0011779199999999998
+      }
+    },
+    "boltons-native-03": {
+      "repository": "boltons",
+      "category": "necessary-sequential",
+      "split": "held-out",
+      "revision": "d31d821d56c8f7756af9c30a864077f2e5855321",
+      "level": 1,
+      "screen": {
+        "n": 8,
+        "wins": 8,
+        "empirical_p": 1.0,
+        "labels": {
+          "useful": 8
+        },
+        "coverage": 1.0,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          9372
+        ],
+        "total_cost": 0.00156782
+      }
+    },
+    "boltons-native-04": {
+      "repository": "boltons",
+      "category": "heterogeneous-retrieval",
+      "split": "held-out",
+      "revision": "d31d821d56c8f7756af9c30a864077f2e5855321",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 7,
+          "uncredited": 1
+        },
+        "coverage": 0.4375,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          10326
+        ],
+        "total_cost": 0.00167408
+      }
+    },
+    "click-native-02": {
+      "repository": "click",
+      "category": "necessary-sequential",
+      "split": "development",
+      "revision": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+      "level": 1,
+      "screen": {
+        "n": 8,
+        "wins": 8,
+        "empirical_p": 1.0,
+        "labels": {
+          "useful": 8
+        },
+        "coverage": 1.0,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          7194
+        ],
+        "total_cost": 0.001088
+      }
+    },
+    "click-native-03": {
+      "repository": "click",
+      "category": "independent-retrieval",
+      "split": "development",
+      "revision": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+      "level": 0,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 8
+        },
+        "coverage": 0.5,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          7309
+        ],
+        "total_cost": 0.0012252399999999998
+      }
+    },
+    "click-native-06": {
+      "repository": "click",
+      "category": "necessary-sequential",
+      "split": "development",
+      "revision": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+      "level": 1,
+      "screen": {
+        "n": 8,
+        "wins": 1,
+        "empirical_p": 0.125,
+        "labels": {
+          "redundant": 12,
+          "useful": 1
+        },
+        "coverage": 0.125,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          11503
+        ],
+        "total_cost": 0.0021479
+      }
+    },
+    "click-native-07": {
+      "repository": "click",
+      "category": "necessary-sequential",
+      "split": "development",
+      "revision": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+      "level": 1,
+      "screen": {
+        "n": 8,
+        "wins": 5,
+        "empirical_p": 0.625,
+        "labels": {
+          "redundant": 2,
+          "useful": 5,
+          "uncredited": 1
+        },
+        "coverage": 0.625,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          11874
+        ],
+        "total_cost": 0.00177096
+      }
+    },
+    "prettytable-native-02": {
+      "repository": "prettytable",
+      "category": "necessary-sequential",
+      "split": "development",
+      "revision": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+      "level": 1,
+      "screen": {
+        "n": 8,
+        "wins": 6,
+        "empirical_p": 0.75,
+        "labels": {
+          "useful": 6,
+          "uncredited": 2
+        },
+        "coverage": 0.75,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          7771
+        ],
+        "total_cost": 0.00120139
+      }
+    },
+    "prettytable-native-03": {
+      "repository": "prettytable",
+      "category": "independent-retrieval",
+      "split": "development",
+      "revision": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+      "level": 0,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 8
+        },
+        "coverage": 0.5,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          8369
+        ],
+        "total_cost": 0.00132764
+      }
+    },
+    "prettytable-native-04": {
+      "repository": "prettytable",
+      "category": "heterogeneous-retrieval",
+      "split": "development",
+      "revision": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 8
+        },
+        "coverage": 0.5,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          9692
+        ],
+        "total_cost": 0.0016913599999999998
+      }
+    },
+    "prettytable-continued-13": {
+      "repository": "prettytable",
+      "category": "necessary-sequential",
+      "split": "development",
+      "revision": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+      "level": 1,
+      "screen": {
+        "n": 8,
+        "wins": 4,
+        "empirical_p": 0.5,
+        "labels": {
+          "useful": 4,
+          "redundant": 3,
+          "uncredited": 1
+        },
+        "coverage": 0.5,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          17907
+        ],
+        "total_cost": 0.00352972
+      }
+    },
+    "more-itertools-native-02": {
+      "repository": "more-itertools",
+      "category": "necessary-sequential",
+      "split": "development",
+      "revision": "2fcba76555fe5dec0ccccc6b30e6dda584b288d2",
+      "level": 1,
+      "screen": {
+        "n": 8,
+        "wins": 7,
+        "empirical_p": 0.875,
+        "labels": {
+          "useful": 7,
+          "uncredited": 1
+        },
+        "coverage": 0.875,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          9719
+        ],
+        "total_cost": 0.00165606
+      }
+    },
+    "more-itertools-native-03": {
+      "repository": "more-itertools",
+      "category": "independent-retrieval",
+      "split": "development",
+      "revision": "2fcba76555fe5dec0ccccc6b30e6dda584b288d2",
+      "level": 0,
+      "screen": {
+        "n": 8,
+        "wins": 4,
+        "empirical_p": 0.5,
+        "labels": {
+          "useful": 12
+        },
+        "coverage": 0.75,
+        "native": 4,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          10355
+        ],
+        "total_cost": 0.00191136
+      }
+    },
+    "more-itertools-native-04": {
+      "repository": "more-itertools",
+      "category": "independent-retrieval",
+      "split": "development",
+      "revision": "2fcba76555fe5dec0ccccc6b30e6dda584b288d2",
+      "level": 0,
+      "screen": {
+        "n": 8,
+        "wins": 3,
+        "empirical_p": 0.375,
+        "labels": {
+          "useful": 10,
+          "redundant": 5
+        },
+        "coverage": 0.6875,
+        "native": 2,
+        "composition": 1,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          25301
+        ],
+        "total_cost": 0.00474979
+      }
+    },
+    "more-itertools-continued-11": {
+      "repository": "more-itertools",
+      "category": "multi-file-edit",
+      "split": "development",
+      "revision": "2fcba76555fe5dec0ccccc6b30e6dda584b288d2",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 6,
+          "redundant": 2
+        },
+        "coverage": 0.375,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          34764
+        ],
+        "total_cost": 0.0073741
+      }
+    },
+    "more-itertools-continued-09": {
+      "repository": "more-itertools",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "revision": "2fcba76555fe5dec0ccccc6b30e6dda584b288d2",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "uncredited": 8,
+          "conflict": 2
+        },
+        "coverage": 0.0,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          33128
+        ],
+        "total_cost": 0.00701226
+      }
+    },
+    "tabulate-native-02": {
+      "repository": "tabulate",
+      "category": "heterogeneous-retrieval",
+      "split": "held-out",
+      "revision": "268615a5c27dc40e5c22454c07b44d5c50410da0",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 3,
+        "empirical_p": 0.375,
+        "labels": {
+          "redundant": 3,
+          "useful": 8
+        },
+        "coverage": 0.5,
+        "native": 3,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          10918
+        ],
+        "total_cost": 0.00182697
+      }
+    },
+    "tabulate-native-03": {
+      "repository": "tabulate",
+      "category": "independent-retrieval",
+      "split": "held-out",
+      "revision": "268615a5c27dc40e5c22454c07b44d5c50410da0",
+      "level": 0,
+      "screen": {
+        "n": 8,
+        "wins": 1,
+        "empirical_p": 0.125,
+        "labels": {
+          "useful": 9
+        },
+        "coverage": 0.5625,
+        "native": 1,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          14215
+        ],
+        "total_cost": 0.00212684
+      }
+    },
+    "tabulate-native-07": {
+      "repository": "tabulate",
+      "category": "necessary-sequential",
+      "split": "held-out",
+      "revision": "268615a5c27dc40e5c22454c07b44d5c50410da0",
+      "level": 1,
+      "screen": {
+        "n": 8,
+        "wins": 6,
+        "empirical_p": 0.75,
+        "labels": {
+          "useful": 6,
+          "redundant": 1,
+          "uncredited": 2
+        },
+        "coverage": 0.75,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          19291
+        ],
+        "total_cost": 0.0033913700000000003
+      }
+    },
+    "tabulate-native-13": {
+      "repository": "tabulate",
+      "category": "multi-file-edit",
+      "split": "held-out",
+      "revision": "268615a5c27dc40e5c22454c07b44d5c50410da0",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 8,
+          "redundant": 2,
+          "conflict": 2
+        },
+        "coverage": 0.5,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          26485
+        ],
+        "total_cost": 0.00464246
+      }
+    },
+    "tabulate-continued-12": {
+      "repository": "tabulate",
+      "category": "multi-file-edit",
+      "split": "held-out",
+      "revision": "268615a5c27dc40e5c22454c07b44d5c50410da0",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "redundant": 7,
+          "uncredited": 3,
+          "useful": 1,
+          "conflict": 6
+        },
+        "coverage": 0.0625,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          23091
+        ],
+        "total_cost": 0.00385015
+      }
+    },
+    "cachetools-r011": {
+      "repository": "cachetools",
+      "category": "heterogeneous-retrieval",
+      "split": "development",
+      "revision": "e1d6511a04d61a819c61691965b5bbdc7511418c",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "uncredited": 2,
+          "redundant": 3,
+          "useful": 3
+        },
+        "coverage": 0.1875,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          23391
+        ],
+        "total_cost": 0.00301152
+      }
+    },
+    "cachetools-r014": {
+      "repository": "cachetools",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "revision": "e1d6511a04d61a819c61691965b5bbdc7511418c",
+      "level": 4,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "uncredited": 4,
+          "redundant": 1,
+          "useful": 3
+        },
+        "coverage": 0.1875,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          24955
+        ],
+        "total_cost": 0.00372964
+      }
+    },
+    "cachetools-r015": {
+      "repository": "cachetools",
+      "category": "multi-file-edit",
+      "split": "development",
+      "revision": "e1d6511a04d61a819c61691965b5bbdc7511418c",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "invalid": 2,
+          "uncredited": 6
+        },
+        "coverage": 0.0,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          25085
+        ],
+        "total_cost": 0.0031967
+      }
+    },
+    "cachetools-r016": {
+      "repository": "cachetools",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "revision": "e1d6511a04d61a819c61691965b5bbdc7511418c",
+      "level": 4,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 7,
+          "uncredited": 1
+        },
+        "coverage": 0.4375,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          25402
+        ],
+        "total_cost": 0.00390058
+      }
+    },
+    "cachetools-r019": {
+      "repository": "cachetools",
+      "category": "multi-file-edit",
+      "split": "development",
+      "revision": "e1d6511a04d61a819c61691965b5bbdc7511418c",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "redundant": 8
+        },
+        "coverage": 0.0,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          26744
+        ],
+        "total_cost": 0.00407388
+      }
+    },
+    "cachetools-r021": {
+      "repository": "cachetools",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "revision": "e1d6511a04d61a819c61691965b5bbdc7511418c",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "redundant": 8
+        },
+        "coverage": 0.0,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          28226
+        ],
+        "total_cost": 0.00488905
+      }
+    },
+    "cachetools-r022": {
+      "repository": "cachetools",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "revision": "e1d6511a04d61a819c61691965b5bbdc7511418c",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "redundant": 8
+        },
+        "coverage": 0.0,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          29007
+        ],
+        "total_cost": 0.00443226
+      }
+    },
+    "colorama-r011": {
+      "repository": "colorama",
+      "category": "same-file-consolidation",
+      "split": "held-out",
+      "revision": "841634ed2a0da5d5ac2d867db533da8131266cb2",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 8,
+          "conflict": 6
+        },
+        "coverage": 0.5,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          16182
+        ],
+        "total_cost": 0.00259901
+      }
+    },
+    "colorama-r012": {
+      "repository": "colorama",
+      "category": "same-file-consolidation",
+      "split": "held-out",
+      "revision": "841634ed2a0da5d5ac2d867db533da8131266cb2",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "redundant": 4,
+          "conflict": 7,
+          "invalid": 3,
+          "useful": 1
+        },
+        "coverage": 0.0625,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          16777
+        ],
+        "total_cost": 0.00273431
+      }
+    },
+    "colorama-r022": {
+      "repository": "colorama",
+      "category": "appropriate-completion",
+      "split": "held-out",
+      "revision": "841634ed2a0da5d5ac2d867db533da8131266cb2",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "invalid": 1,
+          "redundant": 1,
+          "conflict": 1
+        },
+        "coverage": 0.75,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          20765
+        ],
+        "total_cost": 0.00318397
+      }
+    },
+    "dotenv-r017": {
+      "repository": "dotenv",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "revision": "4fbc6ff07215367ece731006855e732d1405992c",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "uncredited": 6,
+          "useful": 2
+        },
+        "coverage": 0.125,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          24390
+        ],
+        "total_cost": 0.0039699
+      }
+    },
+    "dotenv-r018": {
+      "repository": "dotenv",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "revision": "4fbc6ff07215367ece731006855e732d1405992c",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 8,
+          "conflict": 28
+        },
+        "coverage": 0.5,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          25614
+        ],
+        "total_cost": 0.00473815
+      }
+    },
+    "dotenv-r024": {
+      "repository": "dotenv",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "revision": "4fbc6ff07215367ece731006855e732d1405992c",
+      "level": 4,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 8
+        },
+        "coverage": 0.5,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          30185
+        ],
+        "total_cost": 0.0040576
+      }
+    },
+    "dotenv-r027": {
+      "repository": "dotenv",
+      "category": "heterogeneous-retrieval",
+      "split": "development",
+      "revision": "4fbc6ff07215367ece731006855e732d1405992c",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "uncredited": 3,
+          "redundant": 2,
+          "useful": 3
+        },
+        "coverage": 0.1875,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          31351
+        ],
+        "total_cost": 0.0041459900000000004
+      }
+    },
+    "dotenv-r028": {
+      "repository": "dotenv",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "revision": "4fbc6ff07215367ece731006855e732d1405992c",
+      "level": 4,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "uncredited": 6,
+          "useful": 2
+        },
+        "coverage": 0.125,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          31863
+        ],
+        "total_cost": 0.00423443
+      }
+    },
+    "dotenv-r030": {
+      "repository": "dotenv",
+      "category": "heterogeneous-retrieval",
+      "split": "development",
+      "revision": "4fbc6ff07215367ece731006855e732d1405992c",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 8
+        },
+        "coverage": 0.5,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          32842
+        ],
+        "total_cost": 0.004068560000000001
+      }
+    },
+    "dotenv-r012": {
+      "repository": "dotenv",
+      "category": "command-composition",
+      "split": "development",
+      "revision": "4fbc6ff07215367ece731006855e732d1405992c",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 6,
+        "empirical_p": 0.75,
+        "labels": {
+          "useful": 6,
+          "redundant": 2
+        },
+        "coverage": 0.75,
+        "native": 0,
+        "composition": 6,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          20830
+        ],
+        "total_cost": 0.00262322
+      }
+    },
+    "iniconfig-r006": {
+      "repository": "iniconfig",
+      "category": "necessary-sequential",
+      "split": "development",
+      "revision": "9ca67e309af254ff7b6ff0622fb4b1cd9d227551",
+      "level": 1,
+      "screen": {
+        "n": 8,
+        "wins": 4,
+        "empirical_p": 0.5,
+        "labels": {
+          "useful": 4,
+          "uncredited": 4
+        },
+        "coverage": 0.5,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          12171
+        ],
+        "total_cost": 0.00457055
+      }
+    },
+    "iniconfig-r007": {
+      "repository": "iniconfig",
+      "category": "heterogeneous-retrieval",
+      "split": "development",
+      "revision": "9ca67e309af254ff7b6ff0622fb4b1cd9d227551",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 3,
+        "empirical_p": 0.375,
+        "labels": {
+          "useful": 8
+        },
+        "coverage": 0.6875,
+        "native": 0,
+        "composition": 3,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          15021
+        ],
+        "total_cost": 0.00197437
+      }
+    },
+    "iniconfig-r009": {
+      "repository": "iniconfig",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "revision": "9ca67e309af254ff7b6ff0622fb4b1cd9d227551",
+      "level": 4,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 3,
+          "uncredited": 3,
+          "invalid": 1,
+          "redundant": 1
+        },
+        "coverage": 0.1875,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          16832
+        ],
+        "total_cost": 0.00473931
+      }
+    },
+    "iniconfig-r010": {
+      "repository": "iniconfig",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "revision": "9ca67e309af254ff7b6ff0622fb4b1cd9d227551",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "uncredited": 6,
+          "useful": 2
+        },
+        "coverage": 0.125,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          19470
+        ],
+        "total_cost": 0.00284962
+      }
+    },
+    "iniconfig-r011": {
+      "repository": "iniconfig",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "revision": "9ca67e309af254ff7b6ff0622fb4b1cd9d227551",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 8
+        },
+        "coverage": 0.5,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          19700
+        ],
+        "total_cost": 0.00276568
+      }
+    },
+    "iniconfig-r012": {
+      "repository": "iniconfig",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "revision": "9ca67e309af254ff7b6ff0622fb4b1cd9d227551",
+      "level": 4,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "redundant": 8
+        },
+        "coverage": 0.0,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          19881
+        ],
+        "total_cost": 0.00421815
+      }
+    },
+    "iniconfig-r013": {
+      "repository": "iniconfig",
+      "category": "heterogeneous-retrieval",
+      "split": "development",
+      "revision": "9ca67e309af254ff7b6ff0622fb4b1cd9d227551",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "redundant": 4,
+          "useful": 3,
+          "uncredited": 1
+        },
+        "coverage": 0.1875,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          20828
+        ],
+        "total_cost": 0.00337827
+      }
+    },
+    "itsdangerous-r010": {
+      "repository": "itsdangerous",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "revision": "672971d66a2ef9f85151e53283113f33d642dabd",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "uncredited": 9,
+          "speculative": 1
+        },
+        "coverage": 0.0,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          17458
+        ],
+        "total_cost": 0.00300646
+      }
+    },
+    "itsdangerous-r011": {
+      "repository": "itsdangerous",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "revision": "672971d66a2ef9f85151e53283113f33d642dabd",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 8,
+          "conflict": 4
+        },
+        "coverage": 0.5,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          18195
+        ],
+        "total_cost": 0.0027410200000000003
+      }
+    },
+    "itsdangerous-r012": {
+      "repository": "itsdangerous",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "revision": "672971d66a2ef9f85151e53283113f33d642dabd",
+      "level": 4,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 6,
+          "redundant": 2
+        },
+        "coverage": 0.375,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          18677
+        ],
+        "total_cost": 0.0030809
+      }
+    },
+    "itsdangerous-r016": {
+      "repository": "itsdangerous",
+      "category": "multi-file-edit",
+      "split": "development",
+      "revision": "672971d66a2ef9f85151e53283113f33d642dabd",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 8,
+        "empirical_p": 1.0,
+        "labels": {
+          "useful": 16
+        },
+        "coverage": 1.0,
+        "native": 8,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          20577
+        ],
+        "total_cost": 0.00308005
+      }
+    },
+    "itsdangerous-r018": {
+      "repository": "itsdangerous",
+      "category": "heterogeneous-retrieval",
+      "split": "development",
+      "revision": "672971d66a2ef9f85151e53283113f33d642dabd",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 5,
+          "uncredited": 3
+        },
+        "coverage": 0.3125,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          21131
+        ],
+        "total_cost": 0.00272925
+      }
+    },
+    "itsdangerous-r019": {
+      "repository": "itsdangerous",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "revision": "672971d66a2ef9f85151e53283113f33d642dabd",
+      "level": 4,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 8
+        },
+        "coverage": 0.5,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          21530
+        ],
+        "total_cost": 0.00295808
+      }
+    },
+    "itsdangerous-r020": {
+      "repository": "itsdangerous",
+      "category": "heterogeneous-retrieval",
+      "split": "development",
+      "revision": "672971d66a2ef9f85151e53283113f33d642dabd",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "uncredited": 4,
+          "redundant": 4
+        },
+        "coverage": 0.0,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          21719
+        ],
+        "total_cost": 0.00278754
+      }
+    },
+    "markupsafe-r005": {
+      "repository": "markupsafe",
+      "category": "heterogeneous-retrieval",
+      "split": "held-out",
+      "revision": "4e111271b1494995708a9e878a10829b5e10c7ba",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 7,
+        "empirical_p": 0.875,
+        "labels": {
+          "useful": 8
+        },
+        "coverage": 0.9375,
+        "native": 0,
+        "composition": 7,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          9262
+        ],
+        "total_cost": 0.00127577
+      }
+    },
+    "markupsafe-r009": {
+      "repository": "markupsafe",
+      "category": "mixed-implementation-retrieval",
+      "split": "held-out",
+      "revision": "4e111271b1494995708a9e878a10829b5e10c7ba",
+      "level": 4,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 8
+        },
+        "coverage": 0.5,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          16485
+        ],
+        "total_cost": 0.0022469300000000003
+      }
+    },
+    "markupsafe-r010": {
+      "repository": "markupsafe",
+      "category": "multi-file-edit",
+      "split": "held-out",
+      "revision": "4e111271b1494995708a9e878a10829b5e10c7ba",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "uncredited": 8
+        },
+        "coverage": 0.0,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          17145
+        ],
+        "total_cost": 0.00300373
+      }
+    },
+    "markupsafe-r012": {
+      "repository": "markupsafe",
+      "category": "heterogeneous-retrieval",
+      "split": "held-out",
+      "revision": "4e111271b1494995708a9e878a10829b5e10c7ba",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 8
+        },
+        "coverage": 0.5,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          17720
+        ],
+        "total_cost": 0.00232828
+      }
+    },
+    "markupsafe-r013": {
+      "repository": "markupsafe",
+      "category": "mixed-implementation-retrieval",
+      "split": "held-out",
+      "revision": "4e111271b1494995708a9e878a10829b5e10c7ba",
+      "level": 4,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 8
+        },
+        "coverage": 0.5,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          18026
+        ],
+        "total_cost": 0.002496
+      }
+    },
+    "p-limit-r010": {
+      "repository": "p-limit",
+      "category": "heterogeneous-retrieval",
+      "split": "held-out",
+      "revision": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 1,
+        "empirical_p": 0.125,
+        "labels": {
+          "useful": 7,
+          "uncredited": 2
+        },
+        "coverage": 0.5,
+        "native": 0,
+        "composition": 1,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          18740
+        ],
+        "total_cost": 0.00261451
+      }
+    },
+    "p-limit-r011": {
+      "repository": "p-limit",
+      "category": "mixed-implementation-retrieval",
+      "split": "held-out",
+      "revision": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+      "level": 4,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 3,
+          "redundant": 5
+        },
+        "coverage": 0.1875,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          19522
+        ],
+        "total_cost": 0.0027878200000000003
+      }
+    },
+    "p-limit-r013": {
+      "repository": "p-limit",
+      "category": "heterogeneous-retrieval",
+      "split": "held-out",
+      "revision": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 8
+        },
+        "coverage": 0.5,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          20481
+        ],
+        "total_cost": 0.0025707
+      }
+    },
+    "p-limit-r016": {
+      "repository": "p-limit",
+      "category": "mixed-implementation-retrieval",
+      "split": "held-out",
+      "revision": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+      "level": 4,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 5,
+          "redundant": 2,
+          "invalid": 1
+        },
+        "coverage": 0.3125,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          22481
+        ],
+        "total_cost": 0.0048033500000000005
+      }
+    },
+    "p-limit-r028": {
+      "repository": "p-limit",
+      "category": "appropriate-completion",
+      "split": "held-out",
+      "revision": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {},
+        "coverage": 1.0,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          29061
+        ],
+        "total_cost": 0.00480572
+      }
+    },
+    "p-limit-r012": {
+      "repository": "p-limit",
+      "category": "command-composition",
+      "split": "held-out",
+      "revision": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "uncredited": 5,
+          "useful": 3
+        },
+        "coverage": 0.1875,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          19738
+        ],
+        "total_cost": 0.0025012899999999998
+      }
+    },
+    "packaging-r018": {
+      "repository": "packaging",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "revision": "1eb66ee0a5259a2f6ffb23735bf9a6757abc1e7b",
+      "level": 4,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 6,
+          "redundant": 2
+        },
+        "coverage": 0.375,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          19750
+        ],
+        "total_cost": 0.00271924
+      }
+    },
+    "packaging-r025": {
+      "repository": "packaging",
+      "category": "multi-file-edit",
+      "split": "development",
+      "revision": "1eb66ee0a5259a2f6ffb23735bf9a6757abc1e7b",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "invalid": 3,
+          "useful": 3,
+          "uncredited": 2
+        },
+        "coverage": 0.1875,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          21222
+        ],
+        "total_cost": 0.0029851
+      }
+    },
+    "packaging-r026": {
+      "repository": "packaging",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "revision": "1eb66ee0a5259a2f6ffb23735bf9a6757abc1e7b",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "uncredited": 5,
+          "useful": 3
+        },
+        "coverage": 0.1875,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          21464
+        ],
+        "total_cost": 0.00294417
+      }
+    },
+    "platformdirs-r005": {
+      "repository": "platformdirs",
+      "category": "command-composition",
+      "split": "held-out",
+      "revision": "cdf863d5db9f4952c84c12e1aafaa639ffef9de9",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 1,
+        "empirical_p": 0.125,
+        "labels": {
+          "useful": 6,
+          "uncredited": 2
+        },
+        "coverage": 0.4375,
+        "native": 0,
+        "composition": 1,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          13139
+        ],
+        "total_cost": 0.00174352
+      }
+    },
+    "platformdirs-r006": {
+      "repository": "platformdirs",
+      "category": "command-composition",
+      "split": "held-out",
+      "revision": "cdf863d5db9f4952c84c12e1aafaa639ffef9de9",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 1,
+        "empirical_p": 0.125,
+        "labels": {
+          "uncredited": 5,
+          "useful": 2,
+          "invalid": 1
+        },
+        "coverage": 0.1875,
+        "native": 0,
+        "composition": 1,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          15404
+        ],
+        "total_cost": 0.0020986
+      }
+    },
+    "pathspec-r009": {
+      "repository": "pathspec",
+      "category": "heterogeneous-retrieval",
+      "split": "development",
+      "revision": "b0779bb4571909780f71a5377e00d60d737cb24c",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 2,
+        "empirical_p": 0.25,
+        "labels": {
+          "uncredited": 3,
+          "useful": 4,
+          "redundant": 2
+        },
+        "coverage": 0.4375,
+        "native": 0,
+        "composition": 3,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          16000
+        ],
+        "total_cost": 0.00207769
+      }
+    },
+    "pathspec-r016": {
+      "repository": "pathspec",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "revision": "b0779bb4571909780f71a5377e00d60d737cb24c",
+      "level": 4,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "uncredited": 8
+        },
+        "coverage": 0.0,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          24870
+        ],
+        "total_cost": 0.00568964
+      }
+    },
+    "pathspec-r020": {
+      "repository": "pathspec",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "revision": "b0779bb4571909780f71a5377e00d60d737cb24c",
+      "level": 4,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 7,
+          "redundant": 1
+        },
+        "coverage": 0.4375,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          30508
+        ],
+        "total_cost": 0.00401408
+      }
+    },
+    "pathspec-r021": {
+      "repository": "pathspec",
+      "category": "multi-file-edit",
+      "split": "development",
+      "revision": "b0779bb4571909780f71a5377e00d60d737cb24c",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "redundant": 8
+        },
+        "coverage": 0.0,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          30861
+        ],
+        "total_cost": 0.00460056
+      }
+    },
+    "pathspec-r022": {
+      "repository": "pathspec",
+      "category": "multi-file-edit",
+      "split": "development",
+      "revision": "b0779bb4571909780f71a5377e00d60d737cb24c",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "redundant": 3,
+          "invalid": 5
+        },
+        "coverage": 0.0,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          31346
+        ],
+        "total_cost": 0.0040592399999999995
+      }
+    },
+    "pathspec-r010": {
+      "repository": "pathspec",
+      "category": "command-composition",
+      "split": "development",
+      "revision": "b0779bb4571909780f71a5377e00d60d737cb24c",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 8
+        },
+        "coverage": 0.5,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          20187
+        ],
+        "total_cost": 0.00274987
+      }
+    },
+    "pathspec-r014": {
+      "repository": "pathspec",
+      "category": "command-composition",
+      "split": "development",
+      "revision": "b0779bb4571909780f71a5377e00d60d737cb24c",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "uncredited": 3,
+          "useful": 5
+        },
+        "coverage": 0.3125,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          23686
+        ],
+        "total_cost": 0.0029597
+      }
+    },
+    "pluggy-r015": {
+      "repository": "pluggy",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "revision": "2812c0c25701604a52158dd5e278ad3b21bbf1dd",
+      "level": 4,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "uncredited": 7,
+          "useful": 1
+        },
+        "coverage": 0.0625,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          23526
+        ],
+        "total_cost": 0.00346458
+      }
+    },
+    "pluggy-r016": {
+      "repository": "pluggy",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "revision": "2812c0c25701604a52158dd5e278ad3b21bbf1dd",
+      "level": 4,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "uncredited": 7,
+          "useful": 1
+        },
+        "coverage": 0.0625,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          23693
+        ],
+        "total_cost": 0.0035813999999999998
+      }
+    },
+    "pluggy-r019": {
+      "repository": "pluggy",
+      "category": "multi-file-edit",
+      "split": "development",
+      "revision": "2812c0c25701604a52158dd5e278ad3b21bbf1dd",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "redundant": 7,
+          "invalid": 1
+        },
+        "coverage": 0.0,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          25378
+        ],
+        "total_cost": 0.00360393
+      }
+    },
+    "pluggy-r038": {
+      "repository": "pluggy",
+      "category": "appropriate-completion",
+      "split": "development",
+      "revision": "2812c0c25701604a52158dd5e278ad3b21bbf1dd",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "uncredited": 1
+        },
+        "coverage": 0.875,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          32307
+        ],
+        "total_cost": 0.00469582
+      }
+    },
+    "pluggy-r003": {
+      "repository": "pluggy",
+      "category": "command-composition",
+      "split": "development",
+      "revision": "2812c0c25701604a52158dd5e278ad3b21bbf1dd",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 5,
+        "empirical_p": 0.625,
+        "labels": {
+          "useful": 8
+        },
+        "coverage": 0.8125,
+        "native": 0,
+        "composition": 5,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          8567
+        ],
+        "total_cost": 0.0011696599999999999
+      }
+    },
+    "pluggy-r004": {
+      "repository": "pluggy",
+      "category": "command-composition",
+      "split": "development",
+      "revision": "2812c0c25701604a52158dd5e278ad3b21bbf1dd",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 2,
+        "empirical_p": 0.25,
+        "labels": {
+          "useful": 8
+        },
+        "coverage": 0.625,
+        "native": 0,
+        "composition": 2,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          9879
+        ],
+        "total_cost": 0.00128452
+      }
+    },
+    "tomli-w-r011": {
+      "repository": "tomli-w",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "revision": "1210bb6f5708a4dc084cc3deb4a3a3e3939f4d6d",
+      "level": 4,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 8
+        },
+        "coverage": 0.5,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          18966
+        ],
+        "total_cost": 0.00238273
+      }
+    },
+    "tomli-w-r012": {
+      "repository": "tomli-w",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "revision": "1210bb6f5708a4dc084cc3deb4a3a3e3939f4d6d",
+      "level": 4,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "uncredited": 8
+        },
+        "coverage": 0.0,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          19989
+        ],
+        "total_cost": 0.00373601
+      }
+    },
+    "tomli-w-r015": {
+      "repository": "tomli-w",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "revision": "1210bb6f5708a4dc084cc3deb4a3a3e3939f4d6d",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "useful": 7,
+          "redundant": 1
+        },
+        "coverage": 0.4375,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          21916
+        ],
+        "total_cost": 0.00324636
+      }
+    },
+    "tomli-w-r016": {
+      "repository": "tomli-w",
+      "category": "multi-file-edit",
+      "split": "development",
+      "revision": "1210bb6f5708a4dc084cc3deb4a3a3e3939f4d6d",
+      "level": 3,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "redundant": 8
+        },
+        "coverage": 0.0,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          22237
+        ],
+        "total_cost": 0.0035388299999999998
+      }
+    },
+    "tomli-w-r031": {
+      "repository": "tomli-w",
+      "category": "appropriate-completion",
+      "split": "development",
+      "revision": "1210bb6f5708a4dc084cc3deb4a3a3e3939f4d6d",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {},
+        "coverage": 1.0,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          33722
+        ],
+        "total_cost": 0.00461398
+      }
+    },
+    "tomli-w-r008": {
+      "repository": "tomli-w",
+      "category": "command-composition",
+      "split": "development",
+      "revision": "1210bb6f5708a4dc084cc3deb4a3a3e3939f4d6d",
+      "level": 2,
+      "screen": {
+        "n": 8,
+        "wins": 0,
+        "empirical_p": 0.0,
+        "labels": {
+          "uncredited": 8,
+          "useful": 5
+        },
+        "coverage": 0.3125,
+        "native": 0,
+        "composition": 0,
+        "providers": [
+          "PrimeIntellect"
+        ],
+        "contexts": [
+          14528
+        ],
+        "total_cost": 0.00218783
+      }
+    }
+  },
+  "harvest_conditions": {
+    "boltons-native-01|A": {
+      "n": 8,
+      "wins": 8,
+      "empirical_p": 1.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 1.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        6832
+      ],
+      "total_cost": 0.00093631
+    },
+    "boltons-native-02|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        6968
+      ],
+      "total_cost": 0.0011779199999999998
+    },
+    "boltons-native-02|E": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 5,
+        "redundant": 1,
+        "uncredited": 2
+      },
+      "coverage": 0.3125,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        9376
+      ],
+      "total_cost": 0.00150851
+    },
+    "boltons-native-03|A": {
+      "n": 8,
+      "wins": 8,
+      "empirical_p": 1.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 1.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        9372
+      ],
+      "total_cost": 0.00156782
+    },
+    "boltons-native-04|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 7,
+        "uncredited": 1
+      },
+      "coverage": 0.4375,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        10326
+      ],
+      "total_cost": 0.00167408
+    },
+    "boltons-native-04|E": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 5,
+        "uncredited": 3
+      },
+      "coverage": 0.3125,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        12734
+      ],
+      "total_cost": 0.00223407
+    },
+    "cachetools-r011|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "uncredited": 2,
+        "redundant": 3,
+        "useful": 3
+      },
+      "coverage": 0.1875,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        23391
+      ],
+      "total_cost": 0.00301152
+    },
+    "cachetools-r011|D": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 2,
+        "uncredited": 2,
+        "redundant": 4
+      },
+      "coverage": 0.125,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        23390
+      ],
+      "total_cost": 0.00377874
+    },
+    "cachetools-r014|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "uncredited": 4,
+        "redundant": 1,
+        "useful": 3
+      },
+      "coverage": 0.1875,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        24955
+      ],
+      "total_cost": 0.00372964
+    },
+    "cachetools-r015|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "invalid": 2,
+        "uncredited": 6
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        25085
+      ],
+      "total_cost": 0.0031967
+    },
+    "cachetools-r016|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 7,
+        "uncredited": 1
+      },
+      "coverage": 0.4375,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        25402
+      ],
+      "total_cost": 0.00390058
+    },
+    "cachetools-r019|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "redundant": 8
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        26744
+      ],
+      "total_cost": 0.00407388
+    },
+    "cachetools-r021|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "redundant": 8
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        28226
+      ],
+      "total_cost": 0.00488905
+    },
+    "cachetools-r022|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "redundant": 8
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        29007
+      ],
+      "total_cost": 0.00443226
+    },
+    "click-native-02|A": {
+      "n": 8,
+      "wins": 8,
+      "empirical_p": 1.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 1.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        7194
+      ],
+      "total_cost": 0.001088
+    },
+    "click-native-03|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        7309
+      ],
+      "total_cost": 0.0012252399999999998
+    },
+    "click-native-06|A": {
+      "n": 8,
+      "wins": 1,
+      "empirical_p": 0.125,
+      "labels": {
+        "redundant": 12,
+        "useful": 1
+      },
+      "coverage": 0.125,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        11503
+      ],
+      "total_cost": 0.0021479
+    },
+    "click-native-07|A": {
+      "n": 8,
+      "wins": 5,
+      "empirical_p": 0.625,
+      "labels": {
+        "redundant": 2,
+        "useful": 5,
+        "uncredited": 1
+      },
+      "coverage": 0.625,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        11874
+      ],
+      "total_cost": 0.00177096
+    },
+    "colorama-r011|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8,
+        "conflict": 6
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        16182
+      ],
+      "total_cost": 0.00259901
+    },
+    "colorama-r011|E": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8,
+        "conflict": 16
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        18590
+      ],
+      "total_cost": 0.0038160299999999998
+    },
+    "colorama-r012|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "redundant": 4,
+        "conflict": 7,
+        "invalid": 3,
+        "useful": 1
+      },
+      "coverage": 0.0625,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        16777
+      ],
+      "total_cost": 0.00273431
+    },
+    "colorama-r012|E": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "redundant": 4,
+        "conflict": 13,
+        "invalid": 1,
+        "useful": 3
+      },
+      "coverage": 0.1875,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        19185
+      ],
+      "total_cost": 0.00454308
+    },
+    "colorama-r022|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "invalid": 1,
+        "redundant": 1,
+        "conflict": 1
+      },
+      "coverage": 0.75,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        20765
+      ],
+      "total_cost": 0.00318397
+    },
+    "dotenv-r012|A": {
+      "n": 8,
+      "wins": 6,
+      "empirical_p": 0.75,
+      "labels": {
+        "useful": 6,
+        "redundant": 2
+      },
+      "coverage": 0.75,
+      "native": 0,
+      "composition": 6,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        20830
+      ],
+      "total_cost": 0.00262322
+    },
+    "dotenv-r017|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "uncredited": 6,
+        "useful": 2
+      },
+      "coverage": 0.125,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        24390
+      ],
+      "total_cost": 0.0039699
+    },
+    "dotenv-r018|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8,
+        "conflict": 28
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        25614
+      ],
+      "total_cost": 0.00473815
+    },
+    "dotenv-r024|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        30185
+      ],
+      "total_cost": 0.0040576
+    },
+    "dotenv-r027|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "uncredited": 3,
+        "redundant": 2,
+        "useful": 3
+      },
+      "coverage": 0.1875,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        31351
+      ],
+      "total_cost": 0.0041459900000000004
+    },
+    "dotenv-r028|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "uncredited": 6,
+        "useful": 2
+      },
+      "coverage": 0.125,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        31863
+      ],
+      "total_cost": 0.00423443
+    },
+    "dotenv-r030|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        32842
+      ],
+      "total_cost": 0.004068560000000001
+    },
+    "humanize-native-01|A": {
+      "n": 8,
+      "wins": 3,
+      "empirical_p": 0.375,
+      "labels": {
+        "redundant": 5,
+        "useful": 5
+      },
+      "coverage": 0.625,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        6850
+      ],
+      "total_cost": 0.0011151099999999999
+    },
+    "humanize-native-02|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        6983
+      ],
+      "total_cost": 0.00105572
+    },
+    "humanize-native-02|E": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        9391
+      ],
+      "total_cost": 0.00148676
+    },
+    "humanize-native-03|A": {
+      "n": 8,
+      "wins": 8,
+      "empirical_p": 1.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 1.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        8548
+      ],
+      "total_cost": 0.00115876
+    },
+    "humanize-native-10|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "redundant": 8,
+        "conflict": 1
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        14498
+      ],
+      "total_cost": 0.00224158
+    },
+    "humanize-native-10|C": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "redundant": 8
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        14451
+      ],
+      "total_cost": 0.0026683699999999998
+    },
+    "humanize-native-10|E": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "redundant": 8
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        16906
+      ],
+      "total_cost": 0.00291239
+    },
+    "humanize-native-11|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 3,
+        "redundant": 5
+      },
+      "coverage": 0.1875,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        14718
+      ],
+      "total_cost": 0.00231489
+    },
+    "humanize-native-11|C": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 5,
+        "redundant": 3
+      },
+      "coverage": 0.3125,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        14672
+      ],
+      "total_cost": 0.0027612
+    },
+    "humanize-native-11|E": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "redundant": 4,
+        "useful": 4
+      },
+      "coverage": 0.25,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        17126
+      ],
+      "total_cost": 0.00259626
+    },
+    "humanize-native-13|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "redundant": 8
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        17220
+      ],
+      "total_cost": 0.00392664
+    },
+    "iniconfig-r006|A": {
+      "n": 8,
+      "wins": 4,
+      "empirical_p": 0.5,
+      "labels": {
+        "useful": 4,
+        "uncredited": 4
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        12171
+      ],
+      "total_cost": 0.00457055
+    },
+    "iniconfig-r007|A": {
+      "n": 8,
+      "wins": 3,
+      "empirical_p": 0.375,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.6875,
+      "native": 0,
+      "composition": 3,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        15021
+      ],
+      "total_cost": 0.00197437
+    },
+    "iniconfig-r009|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 3,
+        "uncredited": 3,
+        "invalid": 1,
+        "redundant": 1
+      },
+      "coverage": 0.1875,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        16832
+      ],
+      "total_cost": 0.00473931
+    },
+    "iniconfig-r009|D": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "uncredited": 4,
+        "redundant": 1,
+        "useful": 2,
+        "invalid": 1
+      },
+      "coverage": 0.125,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        16831
+      ],
+      "total_cost": 0.00447355
+    },
+    "iniconfig-r010|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "uncredited": 6,
+        "useful": 2
+      },
+      "coverage": 0.125,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        19470
+      ],
+      "total_cost": 0.00284962
+    },
+    "iniconfig-r010|D": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "uncredited": 7,
+        "useful": 1
+      },
+      "coverage": 0.0625,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        19469
+      ],
+      "total_cost": 0.00304714
+    },
+    "iniconfig-r011|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        19700
+      ],
+      "total_cost": 0.00276568
+    },
+    "iniconfig-r012|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "redundant": 8
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        19881
+      ],
+      "total_cost": 0.00421815
+    },
+    "iniconfig-r013|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "redundant": 4,
+        "useful": 3,
+        "uncredited": 1
+      },
+      "coverage": 0.1875,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        20828
+      ],
+      "total_cost": 0.00337827
+    },
+    "itsdangerous-r010|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "uncredited": 9,
+        "speculative": 1
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        17458
+      ],
+      "total_cost": 0.00300646
+    },
+    "itsdangerous-r011|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8,
+        "conflict": 4
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        18195
+      ],
+      "total_cost": 0.0027410200000000003
+    },
+    "itsdangerous-r012|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 6,
+        "redundant": 2
+      },
+      "coverage": 0.375,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        18677
+      ],
+      "total_cost": 0.0030809
+    },
+    "itsdangerous-r016|A": {
+      "n": 8,
+      "wins": 8,
+      "empirical_p": 1.0,
+      "labels": {
+        "useful": 16
+      },
+      "coverage": 1.0,
+      "native": 8,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        20577
+      ],
+      "total_cost": 0.00308005
+    },
+    "itsdangerous-r018|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 5,
+        "uncredited": 3
+      },
+      "coverage": 0.3125,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        21131
+      ],
+      "total_cost": 0.00272925
+    },
+    "itsdangerous-r019|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        21530
+      ],
+      "total_cost": 0.00295808
+    },
+    "itsdangerous-r020|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "uncredited": 4,
+        "redundant": 4
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        21719
+      ],
+      "total_cost": 0.00278754
+    },
+    "markupsafe-r005|A": {
+      "n": 8,
+      "wins": 7,
+      "empirical_p": 0.875,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.9375,
+      "native": 0,
+      "composition": 7,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        9262
+      ],
+      "total_cost": 0.00127577
+    },
+    "markupsafe-r009|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        16485
+      ],
+      "total_cost": 0.0022469300000000003
+    },
+    "markupsafe-r009|D": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        16484
+      ],
+      "total_cost": 0.00281573
+    },
+    "markupsafe-r009|E": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        18893
+      ],
+      "total_cost": 0.0036419
+    },
+    "markupsafe-r010|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "uncredited": 8
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        17145
+      ],
+      "total_cost": 0.00300373
+    },
+    "markupsafe-r010|D": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "uncredited": 8
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        17144
+      ],
+      "total_cost": 0.0030580299999999998
+    },
+    "markupsafe-r012|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        17720
+      ],
+      "total_cost": 0.00232828
+    },
+    "markupsafe-r013|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        18026
+      ],
+      "total_cost": 0.002496
+    },
+    "more-itertools-continued-09|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "uncredited": 8,
+        "conflict": 2
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        33128
+      ],
+      "total_cost": 0.00701226
+    },
+    "more-itertools-continued-11|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 6,
+        "redundant": 2
+      },
+      "coverage": 0.375,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        34764
+      ],
+      "total_cost": 0.0073741
+    },
+    "more-itertools-native-02|A": {
+      "n": 8,
+      "wins": 7,
+      "empirical_p": 0.875,
+      "labels": {
+        "useful": 7,
+        "uncredited": 1
+      },
+      "coverage": 0.875,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        9719
+      ],
+      "total_cost": 0.00165606
+    },
+    "more-itertools-native-03|A": {
+      "n": 8,
+      "wins": 4,
+      "empirical_p": 0.5,
+      "labels": {
+        "useful": 12
+      },
+      "coverage": 0.75,
+      "native": 4,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        10355
+      ],
+      "total_cost": 0.00191136
+    },
+    "more-itertools-native-04|A": {
+      "n": 8,
+      "wins": 3,
+      "empirical_p": 0.375,
+      "labels": {
+        "useful": 10,
+        "redundant": 5
+      },
+      "coverage": 0.6875,
+      "native": 2,
+      "composition": 1,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        25301
+      ],
+      "total_cost": 0.00474979
+    },
+    "p-limit-r010|A": {
+      "n": 8,
+      "wins": 1,
+      "empirical_p": 0.125,
+      "labels": {
+        "useful": 7,
+        "uncredited": 2
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 1,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        18740
+      ],
+      "total_cost": 0.00261451
+    },
+    "p-limit-r010|S": {
+      "n": 8,
+      "wins": 1,
+      "empirical_p": 0.125,
+      "labels": {
+        "useful": 4,
+        "uncredited": 3,
+        "redundant": 1
+      },
+      "coverage": 0.3125,
+      "native": 0,
+      "composition": 1,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        18741
+      ],
+      "total_cost": 0.0032281099999999997
+    },
+    "p-limit-r011|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 3,
+        "redundant": 5
+      },
+      "coverage": 0.1875,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        19522
+      ],
+      "total_cost": 0.0027878200000000003
+    },
+    "p-limit-r011|S": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "redundant": 2,
+        "useful": 6
+      },
+      "coverage": 0.375,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        19523
+      ],
+      "total_cost": 0.003412
+    },
+    "p-limit-r012|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "uncredited": 5,
+        "useful": 3
+      },
+      "coverage": 0.1875,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        19738
+      ],
+      "total_cost": 0.0025012899999999998
+    },
+    "p-limit-r013|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        20481
+      ],
+      "total_cost": 0.0025707
+    },
+    "p-limit-r016|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 5,
+        "redundant": 2,
+        "invalid": 1
+      },
+      "coverage": 0.3125,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        22481
+      ],
+      "total_cost": 0.0048033500000000005
+    },
+    "p-limit-r028|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {},
+      "coverage": 1.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        29061
+      ],
+      "total_cost": 0.00480572
+    },
+    "packaging-r018|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 6,
+        "redundant": 2
+      },
+      "coverage": 0.375,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        19750
+      ],
+      "total_cost": 0.00271924
+    },
+    "packaging-r025|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "invalid": 3,
+        "useful": 3,
+        "uncredited": 2
+      },
+      "coverage": 0.1875,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        21222
+      ],
+      "total_cost": 0.0029851
+    },
+    "packaging-r026|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "uncredited": 5,
+        "useful": 3
+      },
+      "coverage": 0.1875,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        21464
+      ],
+      "total_cost": 0.00294417
+    },
+    "pathspec-r009|A": {
+      "n": 8,
+      "wins": 2,
+      "empirical_p": 0.25,
+      "labels": {
+        "uncredited": 3,
+        "useful": 4,
+        "redundant": 2
+      },
+      "coverage": 0.4375,
+      "native": 0,
+      "composition": 3,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        16000
+      ],
+      "total_cost": 0.00207769
+    },
+    "pathspec-r010|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        20187
+      ],
+      "total_cost": 0.00274987
+    },
+    "pathspec-r014|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "uncredited": 3,
+        "useful": 5
+      },
+      "coverage": 0.3125,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        23686
+      ],
+      "total_cost": 0.0029597
+    },
+    "pathspec-r016|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "uncredited": 8
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        24870
+      ],
+      "total_cost": 0.00568964
+    },
+    "pathspec-r020|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 7,
+        "redundant": 1
+      },
+      "coverage": 0.4375,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        30508
+      ],
+      "total_cost": 0.00401408
+    },
+    "pathspec-r021|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "redundant": 8
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        30861
+      ],
+      "total_cost": 0.00460056
+    },
+    "pathspec-r021|E": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "redundant": 8
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        33269
+      ],
+      "total_cost": 0.0069396300000000005
+    },
+    "pathspec-r022|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "redundant": 3,
+        "invalid": 5
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        31346
+      ],
+      "total_cost": 0.0040592399999999995
+    },
+    "platformdirs-r005|A": {
+      "n": 8,
+      "wins": 1,
+      "empirical_p": 0.125,
+      "labels": {
+        "useful": 6,
+        "uncredited": 2
+      },
+      "coverage": 0.4375,
+      "native": 0,
+      "composition": 1,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        13139
+      ],
+      "total_cost": 0.00174352
+    },
+    "platformdirs-r006|A": {
+      "n": 8,
+      "wins": 1,
+      "empirical_p": 0.125,
+      "labels": {
+        "uncredited": 5,
+        "useful": 2,
+        "invalid": 1
+      },
+      "coverage": 0.1875,
+      "native": 0,
+      "composition": 1,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        15404
+      ],
+      "total_cost": 0.0020986
+    },
+    "pluggy-r003|A": {
+      "n": 8,
+      "wins": 5,
+      "empirical_p": 0.625,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.8125,
+      "native": 0,
+      "composition": 5,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        8567
+      ],
+      "total_cost": 0.0011696599999999999
+    },
+    "pluggy-r004|A": {
+      "n": 8,
+      "wins": 2,
+      "empirical_p": 0.25,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.625,
+      "native": 0,
+      "composition": 2,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        9879
+      ],
+      "total_cost": 0.00128452
+    },
+    "pluggy-r015|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "uncredited": 7,
+        "useful": 1
+      },
+      "coverage": 0.0625,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        23526
+      ],
+      "total_cost": 0.00346458
+    },
+    "pluggy-r016|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "uncredited": 7,
+        "useful": 1
+      },
+      "coverage": 0.0625,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        23693
+      ],
+      "total_cost": 0.0035813999999999998
+    },
+    "pluggy-r019|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "redundant": 7,
+        "invalid": 1
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        25378
+      ],
+      "total_cost": 0.00360393
+    },
+    "pluggy-r038|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "uncredited": 1
+      },
+      "coverage": 0.875,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        32307
+      ],
+      "total_cost": 0.00469582
+    },
+    "prettytable-continued-13|A": {
+      "n": 8,
+      "wins": 4,
+      "empirical_p": 0.5,
+      "labels": {
+        "useful": 4,
+        "redundant": 3,
+        "uncredited": 1
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        17907
+      ],
+      "total_cost": 0.00352972
+    },
+    "prettytable-native-02|A": {
+      "n": 8,
+      "wins": 6,
+      "empirical_p": 0.75,
+      "labels": {
+        "useful": 6,
+        "uncredited": 2
+      },
+      "coverage": 0.75,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        7771
+      ],
+      "total_cost": 0.00120139
+    },
+    "prettytable-native-03|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        8369
+      ],
+      "total_cost": 0.00132764
+    },
+    "prettytable-native-04|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        9692
+      ],
+      "total_cost": 0.0016913599999999998
+    },
+    "prettytable-native-04|E": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        12100
+      ],
+      "total_cost": 0.00211472
+    },
+    "tabulate-continued-12|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "redundant": 7,
+        "uncredited": 3,
+        "useful": 1,
+        "conflict": 6
+      },
+      "coverage": 0.0625,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        23091
+      ],
+      "total_cost": 0.00385015
+    },
+    "tabulate-native-02|A": {
+      "n": 8,
+      "wins": 3,
+      "empirical_p": 0.375,
+      "labels": {
+        "redundant": 3,
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 3,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        10918
+      ],
+      "total_cost": 0.00182697
+    },
+    "tabulate-native-02|E": {
+      "n": 8,
+      "wins": 1,
+      "empirical_p": 0.125,
+      "labels": {
+        "redundant": 4,
+        "useful": 6,
+        "uncredited": 2
+      },
+      "coverage": 0.375,
+      "native": 1,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        13326
+      ],
+      "total_cost": 0.0023604200000000002
+    },
+    "tabulate-native-03|A": {
+      "n": 8,
+      "wins": 1,
+      "empirical_p": 0.125,
+      "labels": {
+        "useful": 9
+      },
+      "coverage": 0.5625,
+      "native": 1,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        14215
+      ],
+      "total_cost": 0.00212684
+    },
+    "tabulate-native-03|S": {
+      "n": 8,
+      "wins": 2,
+      "empirical_p": 0.25,
+      "labels": {
+        "useful": 8,
+        "uncredited": 1
+      },
+      "coverage": 0.625,
+      "native": 0,
+      "composition": 2,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        14216
+      ],
+      "total_cost": 0.00212719
+    },
+    "tabulate-native-07|A": {
+      "n": 8,
+      "wins": 6,
+      "empirical_p": 0.75,
+      "labels": {
+        "useful": 6,
+        "redundant": 1,
+        "uncredited": 2
+      },
+      "coverage": 0.75,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        19291
+      ],
+      "total_cost": 0.0033913700000000003
+    },
+    "tabulate-native-13|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8,
+        "redundant": 2,
+        "conflict": 2
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        26485
+      ],
+      "total_cost": 0.00464246
+    },
+    "tabulate-native-13|E": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 5,
+        "redundant": 5,
+        "conflict": 10,
+        "uncredited": 3
+      },
+      "coverage": 0.3125,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        28893
+      ],
+      "total_cost": 0.00550383
+    },
+    "tabulate-native-13|S": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 6,
+        "redundant": 7,
+        "conflict": 10,
+        "uncredited": 1
+      },
+      "coverage": 0.375,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        26486
+      ],
+      "total_cost": 0.00490375
+    },
+    "tomli-w-r008|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "uncredited": 8,
+        "useful": 5
+      },
+      "coverage": 0.3125,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        14528
+      ],
+      "total_cost": 0.00218783
+    },
+    "tomli-w-r008|S": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 5,
+        "uncredited": 3
+      },
+      "coverage": 0.3125,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        14529
+      ],
+      "total_cost": 0.00309968
+    },
+    "tomli-w-r011|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        18966
+      ],
+      "total_cost": 0.00238273
+    },
+    "tomli-w-r011|E": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        21374
+      ],
+      "total_cost": 0.00398206
+    },
+    "tomli-w-r011|S": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        18967
+      ],
+      "total_cost": 0.00285431
+    },
+    "tomli-w-r012|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "uncredited": 8
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        19989
+      ],
+      "total_cost": 0.00373601
+    },
+    "tomli-w-r015|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 7,
+        "redundant": 1
+      },
+      "coverage": 0.4375,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        21916
+      ],
+      "total_cost": 0.00324636
+    },
+    "tomli-w-r016|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "redundant": 8
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        22237
+      ],
+      "total_cost": 0.0035388299999999998
+    },
+    "tomli-w-r031|A": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {},
+      "coverage": 1.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "contexts": [
+        33722
+      ],
+      "total_cost": 0.00461398
+    }
+  },
+  "native_conditions": {
+    "boltons-native-01|mini|ordinary": {
+      "n": 8,
+      "wins": 1,
+      "empirical_p": 0.125,
+      "labels": {
+        "invalid": 7,
+        "useful": 1
+      },
+      "coverage": 0.125,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "native"
+      ],
+      "contexts": [
+        6832
+      ],
+      "total_cost": 0
+    },
+    "boltons-native-01|small|ordinary": {
+      "n": 8,
+      "wins": 8,
+      "empirical_p": 1.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 1.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "native"
+      ],
+      "contexts": [
+        6832
+      ],
+      "total_cost": 0
+    },
+    "click-native-03|mini|ordinary": {
+      "n": 8,
+      "wins": 1,
+      "empirical_p": 0.125,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5625,
+      "native": 0,
+      "composition": 1,
+      "providers": [
+        "native"
+      ],
+      "contexts": [
+        7309
+      ],
+      "total_cost": 0
+    },
+    "click-native-03|small|ordinary": {
+      "n": 8,
+      "wins": 2,
+      "empirical_p": 0.25,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.625,
+      "native": 0,
+      "composition": 2,
+      "providers": [
+        "native"
+      ],
+      "contexts": [
+        7309
+      ],
+      "total_cost": 0
+    },
+    "humanize-native-11|small|expert-first": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "native"
+      ],
+      "contexts": [
+        14960
+      ],
+      "total_cost": 0
+    },
+    "humanize-native-11|small|expert-header": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8,
+        "conflict": 6,
+        "invalid": 1,
+        "redundant": 1
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "native"
+      ],
+      "contexts": [
+        14961
+      ],
+      "total_cost": 0
+    },
+    "humanize-native-11|small|expert-partial-second": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8,
+        "conflict": 4,
+        "redundant": 4
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "native"
+      ],
+      "contexts": [
+        14996
+      ],
+      "total_cost": 0
+    },
+    "humanize-native-11|small|native-example": {
+      "n": 2,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 2
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "native"
+      ],
+      "contexts": [
+        17126
+      ],
+      "total_cost": 0
+    },
+    "humanize-native-11|small|natural-first-only": {
+      "n": 6,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 6
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "native"
+      ],
+      "contexts": [
+        14960
+      ],
+      "total_cost": 0
+    },
+    "humanize-native-11|small|natural-forced-header": {
+      "n": 6,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 6,
+        "conflict": 5,
+        "redundant": 1
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "native"
+      ],
+      "contexts": [
+        14961
+      ],
+      "total_cost": 0
+    },
+    "humanize-native-11|small|ordinary": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 7,
+        "speculative": 1
+      },
+      "coverage": 0.4375,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "native"
+      ],
+      "contexts": [
+        14718
+      ],
+      "total_cost": 0
+    },
+    "pathspec-r021|small|expert-first": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "native"
+      ],
+      "contexts": [
+        31103
+      ],
+      "total_cost": 0
+    },
+    "pathspec-r021|small|expert-header": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8,
+        "uncredited": 6,
+        "redundant": 2
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "native"
+      ],
+      "contexts": [
+        31104
+      ],
+      "total_cost": 0
+    },
+    "pathspec-r021|small|expert-partial-second": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8,
+        "redundant": 7,
+        "conflict": 1,
+        "invalid": 1
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "native"
+      ],
+      "contexts": [
+        31139
+      ],
+      "total_cost": 0
+    },
+    "pathspec-r021|small|native-example": {
+      "n": 1,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "redundant": 1
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "native"
+      ],
+      "contexts": [
+        33269
+      ],
+      "total_cost": 0
+    },
+    "pathspec-r021|small|ordinary": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "uncredited": 1,
+        "redundant": 5,
+        "speculative": 2
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "native"
+      ],
+      "contexts": [
+        30861
+      ],
+      "total_cost": 0
+    },
+    "tabulate-continued-12|mini|ordinary": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 2,
+        "uncredited": 5,
+        "speculative": 1,
+        "redundant": 1,
+        "conflict": 2
+      },
+      "coverage": 0.125,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "native"
+      ],
+      "contexts": [
+        23091
+      ],
+      "total_cost": 0
+    },
+    "tabulate-continued-12|small|ordinary": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 5,
+        "speculative": 3,
+        "uncredited": 3
+      },
+      "coverage": 0.3125,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "native"
+      ],
+      "contexts": [
+        23091
+      ],
+      "total_cost": 0
+    },
+    "tabulate-native-13|mini|ordinary": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "uncredited": 4,
+        "speculative": 3,
+        "useful": 4,
+        "conflict": 4,
+        "redundant": 1
+      },
+      "coverage": 0.25,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "native"
+      ],
+      "contexts": [
+        26486
+      ],
+      "total_cost": 0
+    },
+    "tabulate-native-13|small|ordinary": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "speculative": 5,
+        "useful": 7,
+        "conflict": 4,
+        "uncredited": 1
+      },
+      "coverage": 0.4375,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "native"
+      ],
+      "contexts": [
+        26486
+      ],
+      "total_cost": 0
+    },
+    "tomli-w-r015|mini|ordinary": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "redundant": 5,
+        "invalid": 1,
+        "uncredited": 2
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "native"
+      ],
+      "contexts": [
+        21916
+      ],
+      "total_cost": 0
+    },
+    "tomli-w-r015|small|ordinary": {
+      "n": 8,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "native"
+      ],
+      "contexts": [
+        21916
+      ],
+      "total_cost": 0
+    }
+  },
+  "exploration_conditions": {
+    "cattrs-im-006|A|primeintellect/flex": {
+      "n": 32,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 8,
+        "setup-only": 24
+      },
+      "coverage": 0.0625,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "primeintellect/flex"
+      ],
+      "contexts": [
+        10977
+      ],
+      "total_cost": 0.0075305500000000004
+    },
+    "cattrs-im-006|B|primeintellect/flex": {
+      "n": 32,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "setup-only": 23,
+        "useful": 7,
+        "uncredited": 1,
+        "unverified": 1
+      },
+      "coverage": 0.0546875,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "primeintellect/flex"
+      ],
+      "contexts": [
+        10814
+      ],
+      "total_cost": 0.00609477
+    },
+    "humanize-native-04|A|primeintellect/flex": {
+      "n": 32,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 32
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "primeintellect/flex"
+      ],
+      "contexts": [
+        9021
+      ],
+      "total_cost": 0.00516624
+    },
+    "humanize-native-04|B|primeintellect/flex": {
+      "n": 32,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 32
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "primeintellect/flex"
+      ],
+      "contexts": [
+        8744
+      ],
+      "total_cost": 0.00500064
+    },
+    "humanize-native-04|C|primeintellect/flex": {
+      "n": 16,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 16
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "primeintellect/flex"
+      ],
+      "contexts": [
+        8737
+      ],
+      "total_cost": 0.00282984
+    },
+    "humanize-native-10|A|primeintellect/flex": {
+      "n": 32,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 32
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "primeintellect/flex"
+      ],
+      "contexts": [
+        14498
+      ],
+      "total_cost": 0.00902431
+    },
+    "humanize-native-10|B|primeintellect/flex": {
+      "n": 32,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 32
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "primeintellect/flex"
+      ],
+      "contexts": [
+        14025
+      ],
+      "total_cost": 0.01024465
+    },
+    "humanize-native-11|A|primeintellect/flex": {
+      "n": 32,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 31,
+        "uncredited": 1
+      },
+      "coverage": 0.484375,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "primeintellect/flex"
+      ],
+      "contexts": [
+        14718
+      ],
+      "total_cost": 0.01013883
+    },
+    "humanize-native-11|B|primeintellect/flex": {
+      "n": 32,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 32
+      },
+      "coverage": 0.5,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "primeintellect/flex"
+      ],
+      "contexts": [
+        14245
+      ],
+      "total_cost": 0.0088685
+    },
+    "narwhals-im-006|A|primeintellect/flex": {
+      "n": 16,
+      "wins": 15,
+      "empirical_p": 0.9375,
+      "labels": {
+        "useful": 15,
+        "invalid": 1
+      },
+      "coverage": 0.9375,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "primeintellect/flex"
+      ],
+      "contexts": [
+        11002
+      ],
+      "total_cost": 0.00298403
+    },
+    "narwhals-im-006|B|primeintellect/flex": {
+      "n": 16,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "invalid": 16
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "primeintellect/flex"
+      ],
+      "contexts": [
+        10940
+      ],
+      "total_cost": 0.00290064
+    },
+    "narwhals-im-010|A|primeintellect/flex": {
+      "n": 32,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 32
+      },
+      "coverage": 0.2578125,
+      "native": 0,
+      "composition": 1,
+      "providers": [
+        "primeintellect/flex"
+      ],
+      "contexts": [
+        18977
+      ],
+      "total_cost": 0.0101146
+    },
+    "narwhals-im-010|B|primeintellect/flex": {
+      "n": 32,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 32
+      },
+      "coverage": 0.2578125,
+      "native": 0,
+      "composition": 1,
+      "providers": [
+        "primeintellect/flex"
+      ],
+      "contexts": [
+        18915
+      ],
+      "total_cost": 0.01014294
+    },
+    "narwhals-im-010|C|primeintellect/flex": {
+      "n": 16,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 17
+      },
+      "coverage": 0.375,
+      "native": 1,
+      "composition": 7,
+      "providers": [
+        "primeintellect/flex"
+      ],
+      "contexts": [
+        18342
+      ],
+      "total_cost": 0.00671583
+    },
+    "tabulate-continued-12|A|primeintellect/flex": {
+      "n": 16,
+      "wins": 3,
+      "empirical_p": 0.1875,
+      "labels": {
+        "redundant": 8,
+        "useful": 11,
+        "uncredited": 3,
+        "conflict": 6
+      },
+      "coverage": 0.34375,
+      "native": 3,
+      "composition": 0,
+      "providers": [
+        "primeintellect/flex"
+      ],
+      "contexts": [
+        23091
+      ],
+      "total_cost": 0.00971201
+    },
+    "tabulate-continued-12|B|primeintellect/flex": {
+      "n": 16,
+      "wins": 6,
+      "empirical_p": 0.375,
+      "labels": {
+        "redundant": 6,
+        "useful": 16,
+        "uncredited": 3,
+        "conflict": 4
+      },
+      "coverage": 0.5,
+      "native": 6,
+      "composition": 0,
+      "providers": [
+        "primeintellect/flex"
+      ],
+      "contexts": [
+        20780
+      ],
+      "total_cost": 0.00837114
+    },
+    "textual-im-004|A|primeintellect/flex": {
+      "n": 16,
+      "wins": 15,
+      "empirical_p": 0.9375,
+      "labels": {
+        "useful": 31
+      },
+      "coverage": 0.96875,
+      "native": 15,
+      "composition": 0,
+      "providers": [
+        "primeintellect/flex"
+      ],
+      "contexts": [
+        10965
+      ],
+      "total_cost": 0.00304245
+    },
+    "textual-im-004|B|primeintellect/flex": {
+      "n": 16,
+      "wins": 13,
+      "empirical_p": 0.8125,
+      "labels": {
+        "useful": 29
+      },
+      "coverage": 0.90625,
+      "native": 13,
+      "composition": 0,
+      "providers": [
+        "primeintellect/flex"
+      ],
+      "contexts": [
+        10756
+      ],
+      "total_cost": 0.0035374
+    },
+    "textual-im-007|A|primeintellect/flex": {
+      "n": 16,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "invalid": 16
+      },
+      "coverage": 0.0,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "primeintellect/flex"
+      ],
+      "contexts": [
+        19919
+      ],
+      "total_cost": 0.0056445
+    },
+    "textual-im-007|B|primeintellect/flex": {
+      "n": 16,
+      "wins": 1,
+      "empirical_p": 0.0625,
+      "labels": {
+        "invalid": 14,
+        "unverified": 1,
+        "useful": 1
+      },
+      "coverage": 0.0625,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "primeintellect/flex"
+      ],
+      "contexts": [
+        19710
+      ],
+      "total_cost": 0.00564253
+    },
+    "true-im-005|A|primeintellect/flex": {
+      "n": 32,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 32
+      },
+      "coverage": 0.25,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "primeintellect/flex"
+      ],
+      "contexts": [
+        12646
+      ],
+      "total_cost": 0.0067457
+    },
+    "true-im-005|B|primeintellect/flex": {
+      "n": 32,
+      "wins": 0,
+      "empirical_p": 0.0,
+      "labels": {
+        "useful": 31,
+        "unverified": 1
+      },
+      "coverage": 0.2421875,
+      "native": 0,
+      "composition": 0,
+      "providers": [
+        "primeintellect/flex"
+      ],
+      "contexts": [
+        12408
+      ],
+      "total_cost": 0.00666766
+    }
+  }
+}

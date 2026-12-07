@@ -1,0 +1,24 @@
+{
+  "windows_examined": 116,
+  "windows_replayed": 76,
+  "replay_counts_by_kind": {
+    "observed-shell-composition": 58,
+    "observed-native-multi": 18
+  },
+  "reviewed_windows_discovered": [
+    {
+      "id": "itsdangerous-r007",
+      "repository": "itsdangerous",
+      "category": "independent-retrieval",
+      "revision": "672971d66a2ef9f85151e53283113f33d642dabd",
+      "history_tokens": 17847
+    },
+    {
+      "id": "more-itertools-continued-13",
+      "repository": "more-itertools",
+      "category": "same-file-consolidation",
+      "revision": "2fcba76555fe5dec0ccccc6b30e6dda584b288d2",
+      "history_tokens": 36281
+    }
+  ]
+}

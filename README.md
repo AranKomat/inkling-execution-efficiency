@@ -10,14 +10,14 @@ Experiments on how Inkling 2 Small schedules tool calls, manages context, and ve
 | Scheduling instructions | V3.1 left valid batching unchanged at 1/32 eligible Inkling responses. The structured JSON few-shot variant increased reviewed operation coverage from 27.8% to 38.2%, with valid batching moving from 3/32 to 4/32. |
 | Real-repository decision harvest | The reviewed corpus covered 94 states across 18 repositories, split into 69 development and 25 repository-disjoint held-out states. Across eight ordinary draws per state, retrieval and command composition showed more reward variation than mixed implementation and retrieval. |
 | Minimal LoRA SFT | Full action-suffix supervision raised held-out operation coverage from 61.1% to 72.2%. Valid batches increased from 2/12 to 3/12, and conflicting calls increased from two to six. The experiment used 17 training examples and nine repository-disjoint validation examples. |
-| On-policy RL | The proposed $10 StableReinforce pilot was paused during environment setup. No native preflight samples or training updates ran. |
+| RL curriculum screening | Fifteen validated decisions produced both passes and failures. Twelve can form three updates after a native Tinker preflight. No training ran. |
 
 ## Reports and artifacts
 
 - [DeepSWE effort and model comparison](inkling-audit/deepswe-effort-comparison.md), [transferable execution behavior](inkling-audit/efficiency-transfer.md), and [reasoning and context audit](inkling-audit/reasoning-audit.md). See the [gateway attribution](results/gateway-attribution.json) for per-request counts and the distinction between mocked wire captures and historical estimates.
 - [V3 vs. V3.1 next-action study](inkling-audit/next-action-v3.1/report.md), [native and system JSON demonstrations](inkling-audit/action-distillation/few-shot/README.md), and the [few-shot comparison](inkling-audit/action-distillation/few-shot/experiment/report.md).
 - [Continuation probability analysis](inkling-audit/action-distillation/continuation/report.md), [exploration diagnostics](inkling-audit/action-distillation/exploration/report.md), and the [trajectory harvest](inkling-audit/action-distillation/harvest/report.md). The [corpus inventory](results/harvest-inventory.json) records sources, revisions, licenses and split sizes.
-- [Action SFT results](inkling-audit/action-distillation/minimal-sft/report.md), [aggregate metrics](results/sft-aggregate.json), and the [paused RL pilot plan](reports/rl-pilot-plan.md).
+- [Action SFT results](inkling-audit/action-distillation/minimal-sft/report.md), [aggregate metrics](results/sft-aggregate.json), the [original RL pilot plan](reports/rl-pilot-plan.md), and the [difficulty-selected curriculum](inkling-audit/action-distillation/curriculum/report.md).
 - [Earlier MBABench pilot](reports/finance-mba-pilot.md) and [aggregate Atlas Finance and MBABench results](results/finance-aggregate.json). These are separate finance evaluations. The Atlas initial grades and Terra regrade come from different recorded cohorts and should be read separately. The MBA hard archive counts recorded rows, including a dependency-diagnostic outcome.
 
 ## Reproduce the public checks

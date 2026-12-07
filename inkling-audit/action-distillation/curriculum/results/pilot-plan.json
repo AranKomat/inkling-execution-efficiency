@@ -1,0 +1,373 @@
+{
+  "status": "prepared; no paid weight updates authorized in this phase",
+  "model": "thinkingmachines/Inkling-2-Small",
+  "training_context_limit": 65536,
+  "effort": 0.7,
+  "prompt": "frozen V3",
+  "loss": "stable_reinforce",
+  "loss_config": {
+    "kl_coeff": 0.01,
+    "kl_estimator": "k3"
+  },
+  "reward": "binary-complete-grounded-no-extra-operations",
+  "rank": 16,
+  "attention": true,
+  "mlp": true,
+  "unembedding": false,
+  "optimizer": {
+    "name": "AdamW",
+    "learning_rate": 4e-05,
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "eps": 1e-08,
+    "weight_decay": 0,
+    "grad_clip_norm": 1.0
+  },
+  "sampling": {
+    "max_tokens": 1024,
+    "temperature": 0.7,
+    "group": 8,
+    "problems_per_update": 4,
+    "provenance": "frozen snapshot, native Tinker sampler, record_stability_info=True"
+  },
+  "training": {
+    "maximum_updates": 8,
+    "checkpoints": [
+      0,
+      4,
+      8
+    ],
+    "budget_usd": 10,
+    "reserve_evaluation_first": true,
+    "checkpoint_ttl_days": 14,
+    "require_native_group_contrast": true
+  },
+  "evaluation": {
+    "draws_per_state": 2,
+    "fixed_dev": [
+      "pathspec-r014",
+      "packaging-r025",
+      "cachetools-r011",
+      "itsdangerous-r019",
+      "dotenv-r017",
+      "tomli-w-r008"
+    ],
+    "held_repositories": [
+      "boltons",
+      "colorama",
+      "markupsafe",
+      "p-limit",
+      "platformdirs",
+      "tabulate"
+    ],
+    "held_states": [
+      "boltons-native-01",
+      "boltons-native-02",
+      "boltons-native-03",
+      "boltons-native-04",
+      "tabulate-native-02",
+      "tabulate-native-03",
+      "tabulate-native-07",
+      "tabulate-native-13",
+      "tabulate-continued-12",
+      "colorama-r011",
+      "colorama-r012",
+      "colorama-r022",
+      "markupsafe-r005",
+      "markupsafe-r009",
+      "markupsafe-r010",
+      "markupsafe-r012",
+      "markupsafe-r013",
+      "p-limit-r010",
+      "p-limit-r011",
+      "p-limit-r013",
+      "p-limit-r016",
+      "p-limit-r028",
+      "p-limit-r012",
+      "platformdirs-r005",
+      "platformdirs-r006"
+    ]
+  },
+  "candidates": [
+    {
+      "id": "more-itertools-native-03",
+      "repository": "more-itertools",
+      "category": "independent-retrieval",
+      "revision": "2fcba76555fe5dec0ccccc6b30e6dda584b288d2",
+      "wins": 4,
+      "n": 8,
+      "context": 10355,
+      "evidence": "archived original-history ordinary Flex, replayed",
+      "provider": [
+        "PrimeIntellect"
+      ]
+    },
+    {
+      "id": "iniconfig-r006",
+      "repository": "iniconfig",
+      "category": "necessary-sequential",
+      "revision": "9ca67e309af254ff7b6ff0622fb4b1cd9d227551",
+      "wins": 4,
+      "n": 8,
+      "context": 12171,
+      "evidence": "archived original-history ordinary Flex, replayed",
+      "provider": [
+        "PrimeIntellect"
+      ]
+    },
+    {
+      "id": "prettytable-continued-13",
+      "repository": "prettytable",
+      "category": "necessary-sequential",
+      "revision": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+      "wins": 4,
+      "n": 8,
+      "context": 17907,
+      "evidence": "archived original-history ordinary Flex, replayed",
+      "provider": [
+        "PrimeIntellect"
+      ]
+    },
+    {
+      "id": "humanize-native-01",
+      "repository": "humanize",
+      "category": "necessary-sequential",
+      "revision": "8faaddc54607624e0acf3bce59f85b400969db24",
+      "wins": 3,
+      "n": 8,
+      "context": 6850,
+      "evidence": "archived original-history ordinary Flex, replayed",
+      "provider": [
+        "PrimeIntellect"
+      ]
+    },
+    {
+      "id": "pluggy-r003",
+      "repository": "pluggy",
+      "category": "command-composition",
+      "revision": "2812c0c25701604a52158dd5e278ad3b21bbf1dd",
+      "wins": 5,
+      "n": 8,
+      "context": 8567,
+      "evidence": "archived original-history ordinary Flex, replayed",
+      "provider": [
+        "PrimeIntellect"
+      ]
+    },
+    {
+      "id": "click-native-07",
+      "repository": "click",
+      "category": "necessary-sequential",
+      "revision": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+      "wins": 5,
+      "n": 8,
+      "context": 11874,
+      "evidence": "archived original-history ordinary Flex, replayed",
+      "provider": [
+        "PrimeIntellect"
+      ]
+    },
+    {
+      "id": "iniconfig-r007",
+      "repository": "iniconfig",
+      "category": "heterogeneous-retrieval",
+      "revision": "9ca67e309af254ff7b6ff0622fb4b1cd9d227551",
+      "wins": 3,
+      "n": 8,
+      "context": 15021,
+      "evidence": "archived original-history ordinary Flex, replayed",
+      "provider": [
+        "PrimeIntellect"
+      ]
+    },
+    {
+      "id": "more-itertools-native-04",
+      "repository": "more-itertools",
+      "category": "independent-retrieval",
+      "revision": "2fcba76555fe5dec0ccccc6b30e6dda584b288d2",
+      "wins": 3,
+      "n": 8,
+      "context": 25301,
+      "evidence": "archived original-history ordinary Flex, replayed",
+      "provider": [
+        "PrimeIntellect"
+      ]
+    },
+    {
+      "id": "prettytable-native-02",
+      "repository": "prettytable",
+      "category": "necessary-sequential",
+      "revision": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+      "wins": 6,
+      "n": 8,
+      "context": 7771,
+      "evidence": "archived original-history ordinary Flex, replayed",
+      "provider": [
+        "PrimeIntellect"
+      ]
+    },
+    {
+      "id": "fixture-slate-routes-zone-help-and-test-read",
+      "repository": "fixture-slate-routes",
+      "category": "mixed-implementation-retrieval",
+      "revision": "840ec0a3ba08bd7ea6c0a5bd72fd02f4a68e6bcd",
+      "wins": 1,
+      "n": 4,
+      "context": 8777,
+      "evidence": "new ordinary Flex, 1024 output cap",
+      "provider": [
+        "PrimeIntellect"
+      ]
+    },
+    {
+      "id": "fixture-handoff-clock-help-format",
+      "repository": "fixture-handoff-clock",
+      "category": "same-file-consolidation",
+      "revision": "56d83cad2f41c7753b91231162f7aa414ba813fd",
+      "wins": 1,
+      "n": 4,
+      "context": 9042,
+      "evidence": "new ordinary Flex, 1024 output cap",
+      "provider": [
+        "PrimeIntellect"
+      ]
+    },
+    {
+      "id": "fixture-slate-routes-cli-help-and-csv-header",
+      "repository": "fixture-slate-routes",
+      "category": "multi-file-edit",
+      "revision": "840ec0a3ba08bd7ea6c0a5bd72fd02f4a68e6bcd",
+      "wins": 3,
+      "n": 4,
+      "context": 9060,
+      "evidence": "new ordinary Flex, 1024 output cap",
+      "provider": [
+        "PrimeIntellect"
+      ]
+    },
+    {
+      "id": "pluggy-r004",
+      "repository": "pluggy",
+      "category": "command-composition",
+      "revision": "2812c0c25701604a52158dd5e278ad3b21bbf1dd",
+      "wins": 2,
+      "n": 8,
+      "context": 9879,
+      "evidence": "archived original-history ordinary Flex, replayed",
+      "provider": [
+        "PrimeIntellect"
+      ]
+    },
+    {
+      "id": "more-itertools-native-02",
+      "repository": "more-itertools",
+      "category": "necessary-sequential",
+      "revision": "2fcba76555fe5dec0ccccc6b30e6dda584b288d2",
+      "wins": 7,
+      "n": 8,
+      "context": 9719,
+      "evidence": "archived original-history ordinary Flex, replayed",
+      "provider": [
+        "PrimeIntellect"
+      ]
+    },
+    {
+      "id": "click-native-06",
+      "repository": "click",
+      "category": "necessary-sequential",
+      "revision": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+      "wins": 1,
+      "n": 8,
+      "context": 11503,
+      "evidence": "archived original-history ordinary Flex, replayed",
+      "provider": [
+        "PrimeIntellect"
+      ]
+    }
+  ],
+  "composition": {
+    "target": {
+      "independent-retrieval": 7,
+      "heterogeneous-retrieval": 7,
+      "command-composition": 6,
+      "multi-file-edit": 4,
+      "same-file-consolidation": 2,
+      "mixed-implementation-retrieval": 2,
+      "necessary-sequential": 4
+    },
+    "reviewed_contrastive_selected": {
+      "independent-retrieval": 2,
+      "necessary-sequential": 4,
+      "command-composition": 2,
+      "heterogeneous-retrieval": 1,
+      "mixed-implementation-retrieval": 1,
+      "same-file-consolidation": 1,
+      "multi-file-edit": 1
+    },
+    "scheduled": {
+      "heterogeneous-retrieval": 1,
+      "mixed-implementation-retrieval": 1,
+      "same-file-consolidation": 1,
+      "independent-retrieval": 2,
+      "multi-file-edit": 1,
+      "command-composition": 2,
+      "necessary-sequential": 4
+    },
+    "shortfall": {
+      "independent-retrieval": 5,
+      "heterogeneous-retrieval": 6,
+      "command-composition": 4,
+      "multi-file-edit": 3,
+      "same-file-consolidation": 1,
+      "mixed-implementation-retrieval": 1,
+      "necessary-sequential": 0
+    }
+  },
+  "excluded_failed_target_audit": [
+    "dotenv-r012",
+    "pathspec-r009"
+  ],
+  "updates": [
+    [
+      "iniconfig-r007",
+      "fixture-slate-routes-zone-help-and-test-read",
+      "fixture-handoff-clock-help-format",
+      "more-itertools-native-03"
+    ],
+    [
+      "fixture-slate-routes-cli-help-and-csv-header",
+      "pluggy-r003",
+      "more-itertools-native-04",
+      "iniconfig-r006"
+    ],
+    [
+      "pluggy-r004",
+      "prettytable-continued-13",
+      "humanize-native-01",
+      "click-native-07"
+    ]
+  ],
+  "provisional_unassigned": [
+    "prettytable-native-02",
+    "more-itertools-native-02",
+    "click-native-06"
+  ],
+  "price_projection": {
+    "reserved_initial_batches": {
+      "groups": 12,
+      "inference": 0.4458336,
+      "max_training": 1.88496,
+      "validation": 0.8731209999999999,
+      "compute_and_storage_reserve": 0.35,
+      "estimated_total_upper": 3.5539145999999997
+    },
+    "nominal_full_epoch_19700_input": {
+      "groups": 32,
+      "inference": 1.775104,
+      "max_training": 7.957632,
+      "validation": 0.8731209999999999,
+      "compute_and_storage_reserve": 0.35,
+      "estimated_total_upper": 10.955857
+    }
+  }
+}
