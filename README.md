@@ -20,7 +20,7 @@ Experiments on how Inkling 2 Small schedules tool calls, manages context, and ve
 - [Continuation probability analysis](inkling-audit/action-distillation/continuation/report.md), [exploration diagnostics](inkling-audit/action-distillation/exploration/report.md), and the [trajectory harvest](inkling-audit/action-distillation/harvest/report.md). The [corpus inventory](results/harvest-inventory.json) records sources, revisions, licenses and split sizes.
 - [Action SFT results](inkling-audit/action-distillation/minimal-sft/report.md), [aggregate metrics](results/sft-aggregate.json), the [original RL pilot plan](reports/rl-pilot-plan.md), the [difficulty-selected curriculum](inkling-audit/action-distillation/curriculum/report.md), and the [nine-update binary RL pilot](inkling-audit/action-distillation/rl-pilot/trained-pilot-report.md).
 - [Native contrastive few-shot comparison](inkling-audit/action-distillation/contrastive/report.md), with separate imitation and near-transfer results.
-- [Mini free-tier throughput and RL feasibility](inkling-audit/action-distillation/rl-pilot/mini-report.md).
+- [Mini free-tier throughput and RL feasibility](inkling-audit/action-distillation/rl-pilot/mini-report.md) and the [atomic-operation study and 50-update curriculum](inkling-audit/action-distillation/composition/report.md).
 - [Earlier MBABench pilot](reports/finance-mba-pilot.md) and [aggregate Atlas Finance and MBABench results](results/finance-aggregate.json). These are separate finance evaluations. The Atlas initial grades and Terra regrade come from different recorded cohorts and should be read separately. The MBA hard archive counts recorded rows, including a dependency-diagnostic outcome.
 
 ## Reproduce the public checks

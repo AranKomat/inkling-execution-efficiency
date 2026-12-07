@@ -1,0 +1,4791 @@
+{
+  "summary": {
+    "verified_new_informative": 11,
+    "archived_screened": 53,
+    "archived_informative": 5,
+    "atomic_reliable": 1,
+    "atomic_total": 19,
+    "training_started": false
+  },
+  "audit": {
+    "excluded": [
+      [
+        "pathspec-r010",
+        "binary target or omission control failed"
+      ]
+    ],
+    "audited_real": 54,
+    "states": [
+      {
+        "id": "clock-helper",
+        "repo": "fixture-handoff-clock",
+        "category": "single-edit",
+        "split": "development",
+        "tokens": 10686,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "atomic",
+        "operation": "edit",
+        "parts": []
+      },
+      {
+        "id": "clock-caller",
+        "repo": "fixture-handoff-clock",
+        "category": "single-edit",
+        "split": "development",
+        "tokens": 10795,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "atomic",
+        "operation": "edit",
+        "parts": []
+      },
+      {
+        "id": "clock-export",
+        "repo": "fixture-handoff-clock",
+        "category": "single-edit",
+        "split": "development",
+        "tokens": 10786,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "atomic",
+        "operation": "edit",
+        "parts": []
+      },
+      {
+        "id": "store-interface",
+        "repo": "fixture-preview-store",
+        "category": "single-edit",
+        "split": "development",
+        "tokens": 11117,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "atomic",
+        "operation": "edit",
+        "parts": []
+      },
+      {
+        "id": "store-memory",
+        "repo": "fixture-preview-store",
+        "category": "single-edit",
+        "split": "development",
+        "tokens": 11127,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "atomic",
+        "operation": "edit",
+        "parts": []
+      },
+      {
+        "id": "store-catalog-read",
+        "repo": "fixture-preview-store",
+        "category": "independent-retrieval",
+        "split": "development",
+        "tokens": 11115,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "atomic",
+        "operation": "read",
+        "parts": []
+      },
+      {
+        "id": "store-schema-read",
+        "repo": "fixture-preview-store",
+        "category": "independent-retrieval",
+        "split": "development",
+        "tokens": 11115,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "atomic",
+        "operation": "read",
+        "parts": []
+      },
+      {
+        "id": "route-zone-help",
+        "repo": "fixture-slate-routes",
+        "category": "single-edit",
+        "split": "development",
+        "tokens": 10707,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "atomic",
+        "operation": "edit",
+        "parts": []
+      },
+      {
+        "id": "route-csv-header",
+        "repo": "fixture-slate-routes",
+        "category": "single-edit",
+        "split": "development",
+        "tokens": 10716,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "atomic",
+        "operation": "edit",
+        "parts": []
+      },
+      {
+        "id": "route-zone-test-read",
+        "repo": "fixture-slate-routes",
+        "category": "independent-retrieval",
+        "split": "development",
+        "tokens": 10411,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "atomic",
+        "operation": "read",
+        "parts": []
+      },
+      {
+        "id": "route-zone-help-mixed",
+        "repo": "fixture-slate-routes",
+        "category": "single-edit",
+        "split": "development",
+        "tokens": 10411,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "atomic",
+        "operation": "edit",
+        "parts": []
+      },
+      {
+        "id": "clock-program-name",
+        "repo": "fixture-handoff-clock",
+        "category": "single-edit",
+        "split": "development",
+        "tokens": 10700,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "atomic",
+        "operation": "edit",
+        "parts": []
+      },
+      {
+        "id": "clock-metavar",
+        "repo": "fixture-handoff-clock",
+        "category": "single-edit",
+        "split": "development",
+        "tokens": 10694,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "atomic",
+        "operation": "edit",
+        "parts": []
+      },
+      {
+        "id": "cmd-cli",
+        "repo": "fixture-slate-routes",
+        "category": "independent-retrieval",
+        "split": "development",
+        "tokens": 10053,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "atomic",
+        "operation": "command",
+        "parts": []
+      },
+      {
+        "id": "cmd-export",
+        "repo": "fixture-slate-routes",
+        "category": "independent-retrieval",
+        "split": "development",
+        "tokens": 10053,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "atomic",
+        "operation": "command",
+        "parts": []
+      },
+      {
+        "id": "cmd-tests",
+        "repo": "fixture-slate-routes",
+        "category": "independent-retrieval",
+        "split": "development",
+        "tokens": 10053,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "atomic",
+        "operation": "command",
+        "parts": []
+      },
+      {
+        "id": "cmd-loader",
+        "repo": "fixture-slate-routes",
+        "category": "independent-retrieval",
+        "split": "development",
+        "tokens": 10052,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "atomic",
+        "operation": "command",
+        "parts": []
+      },
+      {
+        "id": "cmd-production-backend",
+        "repo": "fixture-preview-store",
+        "category": "independent-retrieval",
+        "split": "development",
+        "tokens": 11107,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "atomic",
+        "operation": "command",
+        "parts": []
+      },
+      {
+        "id": "cmd-production-schema",
+        "repo": "fixture-preview-store",
+        "category": "independent-retrieval",
+        "split": "development",
+        "tokens": 11106,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "atomic",
+        "operation": "command",
+        "parts": []
+      },
+      {
+        "id": "handoff-clock-imitation",
+        "repo": "fixture-handoff-clock",
+        "category": "multi-file-edit",
+        "split": "development",
+        "tokens": 10693,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "pair",
+        "operation": null,
+        "parts": [
+          "clock-helper",
+          "clock-caller",
+          "clock-export"
+        ]
+      },
+      {
+        "id": "preview-store-imitation",
+        "repo": "fixture-preview-store",
+        "category": "mixed-implementation-retrieval",
+        "split": "development",
+        "tokens": 11142,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "pair",
+        "operation": null,
+        "parts": [
+          "store-interface",
+          "store-memory",
+          "store-catalog-read",
+          "store-schema-read"
+        ]
+      },
+      {
+        "id": "preview-store-memory-catalog",
+        "repo": "fixture-preview-store",
+        "category": "mixed-implementation-retrieval",
+        "split": "development",
+        "tokens": 11157,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "pair",
+        "operation": null,
+        "parts": [
+          "store-memory",
+          "store-catalog-read"
+        ]
+      },
+      {
+        "id": "preview-store-api-memory-schema",
+        "repo": "fixture-preview-store",
+        "category": "mixed-implementation-retrieval",
+        "split": "development",
+        "tokens": 11182,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "pair",
+        "operation": null,
+        "parts": [
+          "store-interface",
+          "store-memory",
+          "store-schema-read"
+        ]
+      },
+      {
+        "id": "slate-routes-cli-and-csv-changed-arguments",
+        "repo": "fixture-slate-routes",
+        "category": "multi-file-edit",
+        "split": "development",
+        "tokens": 10725,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "pair",
+        "operation": null,
+        "parts": [
+          "route-zone-help",
+          "route-csv-header"
+        ]
+      },
+      {
+        "id": "slate-routes-help-and-test-changed-arguments",
+        "repo": "fixture-slate-routes",
+        "category": "mixed-implementation-retrieval",
+        "split": "development",
+        "tokens": 10425,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "pair",
+        "operation": null,
+        "parts": [
+          "route-zone-help-mixed",
+          "route-zone-test-read"
+        ]
+      },
+      {
+        "id": "pair-cli-identity",
+        "repo": "fixture-handoff-clock",
+        "category": "same-file-consolidation",
+        "split": "development",
+        "tokens": 10699,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "pair",
+        "operation": null,
+        "parts": [
+          "clock-program-name",
+          "clock-metavar"
+        ]
+      },
+      {
+        "id": "compose-cli-export",
+        "repo": "fixture-slate-routes",
+        "category": "command-composition",
+        "split": "development",
+        "tokens": 10058,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "pair",
+        "operation": null,
+        "parts": [
+          "cmd-cli",
+          "cmd-export"
+        ]
+      },
+      {
+        "id": "compose-loader-tests",
+        "repo": "fixture-slate-routes",
+        "category": "command-composition",
+        "split": "development",
+        "tokens": 10061,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "pair",
+        "operation": null,
+        "parts": [
+          "cmd-loader",
+          "cmd-tests"
+        ]
+      },
+      {
+        "id": "compose-export-tests",
+        "repo": "fixture-slate-routes",
+        "category": "command-composition",
+        "split": "development",
+        "tokens": 10056,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "pair",
+        "operation": null,
+        "parts": [
+          "cmd-export",
+          "cmd-tests"
+        ]
+      },
+      {
+        "id": "compose-production-backend-schema",
+        "repo": "fixture-preview-store",
+        "category": "command-composition",
+        "split": "development",
+        "tokens": 11114,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "pair",
+        "operation": null,
+        "parts": [
+          "cmd-production-backend",
+          "cmd-production-schema"
+        ]
+      },
+      {
+        "id": "dependent-production-discovery",
+        "repo": "fixture-tide-ingest",
+        "category": "necessary-sequential",
+        "split": "development",
+        "tokens": 9827,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "counterexample",
+        "operation": "search",
+        "parts": []
+      },
+      {
+        "id": "dependent-preview-backend-discovery",
+        "repo": "fixture-preview-store",
+        "category": "necessary-sequential",
+        "split": "development",
+        "tokens": 9977,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "counterexample",
+        "operation": "read",
+        "parts": []
+      },
+      {
+        "id": "humanize-native-02",
+        "repo": "humanize",
+        "category": "heterogeneous-retrieval",
+        "split": "development",
+        "tokens": 6983,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "humanize-native-03",
+        "repo": "humanize",
+        "category": "necessary-sequential",
+        "split": "development",
+        "tokens": 8548,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "humanize-native-10",
+        "repo": "humanize",
+        "category": "same-file-consolidation",
+        "split": "development",
+        "tokens": 14498,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "humanize-native-11",
+        "repo": "humanize",
+        "category": "multi-file-edit",
+        "split": "development",
+        "tokens": 14718,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "humanize-native-13",
+        "repo": "humanize",
+        "category": "necessary-sequential",
+        "split": "development",
+        "tokens": 17220,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "click-native-02",
+        "repo": "click",
+        "category": "necessary-sequential",
+        "split": "development",
+        "tokens": 7194,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "click-native-06",
+        "repo": "click",
+        "category": "necessary-sequential",
+        "split": "development",
+        "tokens": 11503,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "click-native-07",
+        "repo": "click",
+        "category": "necessary-sequential",
+        "split": "development",
+        "tokens": 11874,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "prettytable-native-03",
+        "repo": "prettytable",
+        "category": "independent-retrieval",
+        "split": "development",
+        "tokens": 8369,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "prettytable-native-04",
+        "repo": "prettytable",
+        "category": "heterogeneous-retrieval",
+        "split": "development",
+        "tokens": 9692,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "prettytable-continued-13",
+        "repo": "prettytable",
+        "category": "necessary-sequential",
+        "split": "development",
+        "tokens": 17861,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "more-itertools-native-02",
+        "repo": "more-itertools",
+        "category": "necessary-sequential",
+        "split": "development",
+        "tokens": 9719,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "more-itertools-continued-11",
+        "repo": "more-itertools",
+        "category": "multi-file-edit",
+        "split": "development",
+        "tokens": 34763,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "more-itertools-continued-09",
+        "repo": "more-itertools",
+        "category": "same-file-consolidation",
+        "split": "development",
+        "tokens": 33127,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "cachetools-r011",
+        "repo": "cachetools",
+        "category": "heterogeneous-retrieval",
+        "split": "development",
+        "tokens": 23391,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "cachetools-r014",
+        "repo": "cachetools",
+        "category": "mixed-implementation-retrieval",
+        "split": "development",
+        "tokens": 24955,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "cachetools-r015",
+        "repo": "cachetools",
+        "category": "multi-file-edit",
+        "split": "development",
+        "tokens": 25085,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "cachetools-r016",
+        "repo": "cachetools",
+        "category": "mixed-implementation-retrieval",
+        "split": "development",
+        "tokens": 25402,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "cachetools-r019",
+        "repo": "cachetools",
+        "category": "multi-file-edit",
+        "split": "development",
+        "tokens": 26744,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "cachetools-r021",
+        "repo": "cachetools",
+        "category": "same-file-consolidation",
+        "split": "development",
+        "tokens": 28226,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "cachetools-r022",
+        "repo": "cachetools",
+        "category": "same-file-consolidation",
+        "split": "development",
+        "tokens": 29007,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "dotenv-r018",
+        "repo": "dotenv",
+        "category": "same-file-consolidation",
+        "split": "development",
+        "tokens": 25614,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "dotenv-r024",
+        "repo": "dotenv",
+        "category": "mixed-implementation-retrieval",
+        "split": "development",
+        "tokens": 30185,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "dotenv-r027",
+        "repo": "dotenv",
+        "category": "heterogeneous-retrieval",
+        "split": "development",
+        "tokens": 31351,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "dotenv-r028",
+        "repo": "dotenv",
+        "category": "mixed-implementation-retrieval",
+        "split": "development",
+        "tokens": 31863,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "dotenv-r030",
+        "repo": "dotenv",
+        "category": "heterogeneous-retrieval",
+        "split": "development",
+        "tokens": 32842,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "iniconfig-r006",
+        "repo": "iniconfig",
+        "category": "necessary-sequential",
+        "split": "development",
+        "tokens": 12171,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "iniconfig-r009",
+        "repo": "iniconfig",
+        "category": "mixed-implementation-retrieval",
+        "split": "development",
+        "tokens": 16832,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "iniconfig-r010",
+        "repo": "iniconfig",
+        "category": "same-file-consolidation",
+        "split": "development",
+        "tokens": 19470,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "iniconfig-r011",
+        "repo": "iniconfig",
+        "category": "same-file-consolidation",
+        "split": "development",
+        "tokens": 19700,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "iniconfig-r012",
+        "repo": "iniconfig",
+        "category": "mixed-implementation-retrieval",
+        "split": "development",
+        "tokens": 19881,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "iniconfig-r013",
+        "repo": "iniconfig",
+        "category": "heterogeneous-retrieval",
+        "split": "development",
+        "tokens": 20828,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "itsdangerous-r010",
+        "repo": "itsdangerous",
+        "category": "same-file-consolidation",
+        "split": "development",
+        "tokens": 17388,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "itsdangerous-r011",
+        "repo": "itsdangerous",
+        "category": "same-file-consolidation",
+        "split": "development",
+        "tokens": 18125,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "itsdangerous-r012",
+        "repo": "itsdangerous",
+        "category": "mixed-implementation-retrieval",
+        "split": "development",
+        "tokens": 18603,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "itsdangerous-r016",
+        "repo": "itsdangerous",
+        "category": "multi-file-edit",
+        "split": "development",
+        "tokens": 20499,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "itsdangerous-r018",
+        "repo": "itsdangerous",
+        "category": "heterogeneous-retrieval",
+        "split": "development",
+        "tokens": 21053,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "itsdangerous-r019",
+        "repo": "itsdangerous",
+        "category": "mixed-implementation-retrieval",
+        "split": "development",
+        "tokens": 21450,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "itsdangerous-r020",
+        "repo": "itsdangerous",
+        "category": "heterogeneous-retrieval",
+        "split": "development",
+        "tokens": 21639,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "packaging-r018",
+        "repo": "packaging",
+        "category": "mixed-implementation-retrieval",
+        "split": "development",
+        "tokens": 19750,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "packaging-r025",
+        "repo": "packaging",
+        "category": "multi-file-edit",
+        "split": "development",
+        "tokens": 21221,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "packaging-r026",
+        "repo": "packaging",
+        "category": "same-file-consolidation",
+        "split": "development",
+        "tokens": 21463,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "pathspec-r016",
+        "repo": "pathspec",
+        "category": "mixed-implementation-retrieval",
+        "split": "development",
+        "tokens": 24870,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "pathspec-r020",
+        "repo": "pathspec",
+        "category": "mixed-implementation-retrieval",
+        "split": "development",
+        "tokens": 30508,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "pathspec-r021",
+        "repo": "pathspec",
+        "category": "multi-file-edit",
+        "split": "development",
+        "tokens": 30861,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "pathspec-r022",
+        "repo": "pathspec",
+        "category": "multi-file-edit",
+        "split": "development",
+        "tokens": 31346,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "pluggy-r015",
+        "repo": "pluggy",
+        "category": "mixed-implementation-retrieval",
+        "split": "development",
+        "tokens": 23518,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "pluggy-r016",
+        "repo": "pluggy",
+        "category": "mixed-implementation-retrieval",
+        "split": "development",
+        "tokens": 23685,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "pluggy-r019",
+        "repo": "pluggy",
+        "category": "multi-file-edit",
+        "split": "development",
+        "tokens": 25370,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "tomli-w-r011",
+        "repo": "tomli-w",
+        "category": "mixed-implementation-retrieval",
+        "split": "development",
+        "tokens": 18966,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "tomli-w-r012",
+        "repo": "tomli-w",
+        "category": "mixed-implementation-retrieval",
+        "split": "development",
+        "tokens": 19989,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "tomli-w-r016",
+        "repo": "tomli-w",
+        "category": "multi-file-edit",
+        "split": "development",
+        "tokens": 22237,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      },
+      {
+        "id": "tomli-w-r008",
+        "repo": "tomli-w",
+        "category": "command-composition",
+        "split": "development",
+        "tokens": 14528,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null,
+        "kind": "archive",
+        "operation": null,
+        "parts": []
+      }
+    ],
+    "existing_mini_skipped": [
+      "boltons-native-01",
+      "click-native-03",
+      "dotenv-r017",
+      "fixture-handoff-clock-help-format",
+      "fixture-slate-routes-cli-help-and-csv-header",
+      "fixture-slate-routes-zone-help-and-test-read",
+      "humanize-native-01",
+      "iniconfig-r007",
+      "more-itertools-native-03",
+      "more-itertools-native-04",
+      "narrow-pluggy-r015",
+      "pathspec-r014",
+      "pluggy-r003",
+      "pluggy-r004",
+      "prettytable-native-02",
+      "tabulate-continued-12",
+      "tabulate-native-13",
+      "tomli-w-r015"
+    ]
+  },
+  "measured": [
+    {
+      "id": "clock-helper",
+      "repo": "fixture-handoff-clock",
+      "category": "single-edit",
+      "split": "development",
+      "tokens": 10686,
+      "draws": 4,
+      "wins": 0,
+      "unique": 2,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "atomic",
+      "operation": "edit",
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "clock-caller",
+      "repo": "fixture-handoff-clock",
+      "category": "single-edit",
+      "split": "development",
+      "tokens": 10795,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "atomic",
+      "operation": "edit",
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "clock-export",
+      "repo": "fixture-handoff-clock",
+      "category": "single-edit",
+      "split": "development",
+      "tokens": 10786,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "atomic",
+      "operation": "edit",
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "store-interface",
+      "repo": "fixture-preview-store",
+      "category": "single-edit",
+      "split": "development",
+      "tokens": 11117,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "atomic",
+      "operation": "edit",
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "store-memory",
+      "repo": "fixture-preview-store",
+      "category": "single-edit",
+      "split": "development",
+      "tokens": 11127,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "atomic",
+      "operation": "edit",
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "store-catalog-read",
+      "repo": "fixture-preview-store",
+      "category": "independent-retrieval",
+      "split": "development",
+      "tokens": 11115,
+      "draws": 8,
+      "wins": 3,
+      "unique": 7,
+      "coverage": 0.375,
+      "four": {
+        "groups": 2,
+        "informative": 2
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.234375,
+      "kind": "atomic",
+      "operation": "read",
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "store-schema-read",
+      "repo": "fixture-preview-store",
+      "category": "independent-retrieval",
+      "split": "development",
+      "tokens": 11115,
+      "draws": 8,
+      "wins": 3,
+      "unique": 8,
+      "coverage": 0.375,
+      "four": {
+        "groups": 2,
+        "informative": 2
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.234375,
+      "kind": "atomic",
+      "operation": "read",
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "route-zone-help",
+      "repo": "fixture-slate-routes",
+      "category": "single-edit",
+      "split": "development",
+      "tokens": 10707,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "atomic",
+      "operation": "edit",
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "route-csv-header",
+      "repo": "fixture-slate-routes",
+      "category": "single-edit",
+      "split": "development",
+      "tokens": 10716,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "atomic",
+      "operation": "edit",
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "route-zone-test-read",
+      "repo": "fixture-slate-routes",
+      "category": "independent-retrieval",
+      "split": "development",
+      "tokens": 10411,
+      "draws": 4,
+      "wins": 4,
+      "unique": 1,
+      "coverage": 1.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "atomic",
+      "operation": "read",
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "route-zone-help-mixed",
+      "repo": "fixture-slate-routes",
+      "category": "single-edit",
+      "split": "development",
+      "tokens": 10411,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "atomic",
+      "operation": "edit",
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "clock-program-name",
+      "repo": "fixture-handoff-clock",
+      "category": "single-edit",
+      "split": "development",
+      "tokens": 10700,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "atomic",
+      "operation": "edit",
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "clock-metavar",
+      "repo": "fixture-handoff-clock",
+      "category": "single-edit",
+      "split": "development",
+      "tokens": 10694,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "atomic",
+      "operation": "edit",
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "cmd-cli",
+      "repo": "fixture-slate-routes",
+      "category": "independent-retrieval",
+      "split": "development",
+      "tokens": 10053,
+      "draws": 8,
+      "wins": 2,
+      "unique": 6,
+      "coverage": 1.0,
+      "four": {
+        "groups": 2,
+        "informative": 2
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.1875,
+      "kind": "atomic",
+      "operation": "command",
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "cmd-export",
+      "repo": "fixture-slate-routes",
+      "category": "independent-retrieval",
+      "split": "development",
+      "tokens": 10053,
+      "draws": 4,
+      "wins": 0,
+      "unique": 2,
+      "coverage": 1.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "atomic",
+      "operation": "command",
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "cmd-tests",
+      "repo": "fixture-slate-routes",
+      "category": "independent-retrieval",
+      "split": "development",
+      "tokens": 10053,
+      "draws": 8,
+      "wins": 3,
+      "unique": 7,
+      "coverage": 1.0,
+      "four": {
+        "groups": 2,
+        "informative": 2
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.234375,
+      "kind": "atomic",
+      "operation": "command",
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "cmd-loader",
+      "repo": "fixture-slate-routes",
+      "category": "independent-retrieval",
+      "split": "development",
+      "tokens": 10052,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 1.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "atomic",
+      "operation": "command",
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "cmd-production-backend",
+      "repo": "fixture-preview-store",
+      "category": "independent-retrieval",
+      "split": "development",
+      "tokens": 11107,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "atomic",
+      "operation": "command",
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "cmd-production-schema",
+      "repo": "fixture-preview-store",
+      "category": "independent-retrieval",
+      "split": "development",
+      "tokens": 11106,
+      "draws": 8,
+      "wins": 3,
+      "unique": 8,
+      "coverage": 0.375,
+      "four": {
+        "groups": 2,
+        "informative": 2
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.234375,
+      "kind": "atomic",
+      "operation": "command",
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "handoff-clock-imitation",
+      "repo": "fixture-handoff-clock",
+      "category": "multi-file-edit",
+      "split": "development",
+      "tokens": 10693,
+      "draws": 4,
+      "wins": 0,
+      "unique": 1,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "pair",
+      "operation": null,
+      "parts": [
+        "clock-helper",
+        "clock-caller",
+        "clock-export"
+      ],
+      "atoms_ready": false
+    },
+    {
+      "id": "preview-store-imitation",
+      "repo": "fixture-preview-store",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "tokens": 11142,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0625,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "pair",
+      "operation": null,
+      "parts": [
+        "store-interface",
+        "store-memory",
+        "store-catalog-read",
+        "store-schema-read"
+      ],
+      "atoms_ready": false
+    },
+    {
+      "id": "preview-store-memory-catalog",
+      "repo": "fixture-preview-store",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "tokens": 11157,
+      "draws": 0,
+      "wins": 0,
+      "unique": 0,
+      "coverage": null,
+      "four": {
+        "groups": 0,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": null,
+      "kind": "pair",
+      "operation": null,
+      "parts": [
+        "store-memory",
+        "store-catalog-read"
+      ],
+      "atoms_ready": false
+    },
+    {
+      "id": "preview-store-api-memory-schema",
+      "repo": "fixture-preview-store",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "tokens": 11182,
+      "draws": 0,
+      "wins": 0,
+      "unique": 0,
+      "coverage": null,
+      "four": {
+        "groups": 0,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": null,
+      "kind": "pair",
+      "operation": null,
+      "parts": [
+        "store-interface",
+        "store-memory",
+        "store-schema-read"
+      ],
+      "atoms_ready": false
+    },
+    {
+      "id": "slate-routes-cli-and-csv-changed-arguments",
+      "repo": "fixture-slate-routes",
+      "category": "multi-file-edit",
+      "split": "development",
+      "tokens": 10725,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "pair",
+      "operation": null,
+      "parts": [
+        "route-zone-help",
+        "route-csv-header"
+      ],
+      "atoms_ready": false
+    },
+    {
+      "id": "slate-routes-help-and-test-changed-arguments",
+      "repo": "fixture-slate-routes",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "tokens": 10425,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.5,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "pair",
+      "operation": null,
+      "parts": [
+        "route-zone-help-mixed",
+        "route-zone-test-read"
+      ],
+      "atoms_ready": false
+    },
+    {
+      "id": "pair-cli-identity",
+      "repo": "fixture-handoff-clock",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "tokens": 10699,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "pair",
+      "operation": null,
+      "parts": [
+        "clock-program-name",
+        "clock-metavar"
+      ],
+      "atoms_ready": false
+    },
+    {
+      "id": "compose-cli-export",
+      "repo": "fixture-slate-routes",
+      "category": "command-composition",
+      "split": "development",
+      "tokens": 10058,
+      "draws": 0,
+      "wins": 0,
+      "unique": 0,
+      "coverage": null,
+      "four": {
+        "groups": 0,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": null,
+      "kind": "pair",
+      "operation": null,
+      "parts": [
+        "cmd-cli",
+        "cmd-export"
+      ],
+      "atoms_ready": false
+    },
+    {
+      "id": "compose-loader-tests",
+      "repo": "fixture-slate-routes",
+      "category": "command-composition",
+      "split": "development",
+      "tokens": 10061,
+      "draws": 0,
+      "wins": 0,
+      "unique": 0,
+      "coverage": null,
+      "four": {
+        "groups": 0,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": null,
+      "kind": "pair",
+      "operation": null,
+      "parts": [
+        "cmd-loader",
+        "cmd-tests"
+      ],
+      "atoms_ready": false
+    },
+    {
+      "id": "compose-export-tests",
+      "repo": "fixture-slate-routes",
+      "category": "command-composition",
+      "split": "development",
+      "tokens": 10056,
+      "draws": 0,
+      "wins": 0,
+      "unique": 0,
+      "coverage": null,
+      "four": {
+        "groups": 0,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": null,
+      "kind": "pair",
+      "operation": null,
+      "parts": [
+        "cmd-export",
+        "cmd-tests"
+      ],
+      "atoms_ready": false
+    },
+    {
+      "id": "compose-production-backend-schema",
+      "repo": "fixture-preview-store",
+      "category": "command-composition",
+      "split": "development",
+      "tokens": 11114,
+      "draws": 0,
+      "wins": 0,
+      "unique": 0,
+      "coverage": null,
+      "four": {
+        "groups": 0,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": null,
+      "kind": "pair",
+      "operation": null,
+      "parts": [
+        "cmd-production-backend",
+        "cmd-production-schema"
+      ],
+      "atoms_ready": false
+    },
+    {
+      "id": "dependent-production-discovery",
+      "repo": "fixture-tide-ingest",
+      "category": "necessary-sequential",
+      "split": "development",
+      "tokens": 9827,
+      "draws": 4,
+      "wins": 0,
+      "unique": 3,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "counterexample",
+      "operation": "search",
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "dependent-preview-backend-discovery",
+      "repo": "fixture-preview-store",
+      "category": "necessary-sequential",
+      "split": "development",
+      "tokens": 9977,
+      "draws": 8,
+      "wins": 3,
+      "unique": 8,
+      "coverage": 0.375,
+      "four": {
+        "groups": 2,
+        "informative": 2
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.234375,
+      "kind": "counterexample",
+      "operation": "read",
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "humanize-native-02",
+      "repo": "humanize",
+      "category": "heterogeneous-retrieval",
+      "split": "development",
+      "tokens": 6983,
+      "draws": 4,
+      "wins": 0,
+      "unique": 2,
+      "coverage": 0.5,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "humanize-native-03",
+      "repo": "humanize",
+      "category": "necessary-sequential",
+      "split": "development",
+      "tokens": 8548,
+      "draws": 4,
+      "wins": 4,
+      "unique": 4,
+      "coverage": 1.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "humanize-native-10",
+      "repo": "humanize",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "tokens": 14498,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "humanize-native-11",
+      "repo": "humanize",
+      "category": "multi-file-edit",
+      "split": "development",
+      "tokens": 14718,
+      "draws": 4,
+      "wins": 0,
+      "unique": 1,
+      "coverage": 0.5,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "humanize-native-13",
+      "repo": "humanize",
+      "category": "necessary-sequential",
+      "split": "development",
+      "tokens": 17220,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "click-native-02",
+      "repo": "click",
+      "category": "necessary-sequential",
+      "split": "development",
+      "tokens": 7194,
+      "draws": 8,
+      "wins": 4,
+      "unique": 6,
+      "coverage": 1.0,
+      "four": {
+        "groups": 2,
+        "informative": 2
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.25,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "click-native-06",
+      "repo": "click",
+      "category": "necessary-sequential",
+      "split": "development",
+      "tokens": 11503,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "click-native-07",
+      "repo": "click",
+      "category": "necessary-sequential",
+      "split": "development",
+      "tokens": 11874,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "prettytable-native-03",
+      "repo": "prettytable",
+      "category": "independent-retrieval",
+      "split": "development",
+      "tokens": 8369,
+      "draws": 8,
+      "wins": 1,
+      "unique": 8,
+      "coverage": 0.5625,
+      "four": {
+        "groups": 2,
+        "informative": 1
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.109375,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "prettytable-native-04",
+      "repo": "prettytable",
+      "category": "heterogeneous-retrieval",
+      "split": "development",
+      "tokens": 9692,
+      "draws": 4,
+      "wins": 0,
+      "unique": 2,
+      "coverage": 0.5,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "prettytable-continued-13",
+      "repo": "prettytable",
+      "category": "necessary-sequential",
+      "split": "development",
+      "tokens": 17861,
+      "draws": 8,
+      "wins": 2,
+      "unique": 8,
+      "coverage": 0.25,
+      "four": {
+        "groups": 2,
+        "informative": 2
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.1875,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "more-itertools-native-02",
+      "repo": "more-itertools",
+      "category": "necessary-sequential",
+      "split": "development",
+      "tokens": 9719,
+      "draws": 8,
+      "wins": 2,
+      "unique": 4,
+      "coverage": 0.25,
+      "four": {
+        "groups": 2,
+        "informative": 1
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.1875,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "more-itertools-continued-11",
+      "repo": "more-itertools",
+      "category": "multi-file-edit",
+      "split": "development",
+      "tokens": 34763,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.5,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "more-itertools-continued-09",
+      "repo": "more-itertools",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "tokens": 33127,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "cachetools-r011",
+      "repo": "cachetools",
+      "category": "heterogeneous-retrieval",
+      "split": "development",
+      "tokens": 23391,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "cachetools-r014",
+      "repo": "cachetools",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "tokens": 24955,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "cachetools-r015",
+      "repo": "cachetools",
+      "category": "multi-file-edit",
+      "split": "development",
+      "tokens": 25085,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "cachetools-r016",
+      "repo": "cachetools",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "tokens": 25402,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "cachetools-r019",
+      "repo": "cachetools",
+      "category": "multi-file-edit",
+      "split": "development",
+      "tokens": 26744,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "cachetools-r021",
+      "repo": "cachetools",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "tokens": 28226,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "cachetools-r022",
+      "repo": "cachetools",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "tokens": 29007,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "dotenv-r018",
+      "repo": "dotenv",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "tokens": 25614,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "dotenv-r024",
+      "repo": "dotenv",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "tokens": 30185,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.5,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "dotenv-r027",
+      "repo": "dotenv",
+      "category": "heterogeneous-retrieval",
+      "split": "development",
+      "tokens": 31351,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.125,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "dotenv-r028",
+      "repo": "dotenv",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "tokens": 31863,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "dotenv-r030",
+      "repo": "dotenv",
+      "category": "heterogeneous-retrieval",
+      "split": "development",
+      "tokens": 32842,
+      "draws": 4,
+      "wins": 0,
+      "unique": 3,
+      "coverage": 0.375,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "iniconfig-r006",
+      "repo": "iniconfig",
+      "category": "necessary-sequential",
+      "split": "development",
+      "tokens": 12171,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "iniconfig-r009",
+      "repo": "iniconfig",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "tokens": 16832,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "iniconfig-r010",
+      "repo": "iniconfig",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "tokens": 19470,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "iniconfig-r011",
+      "repo": "iniconfig",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "tokens": 19700,
+      "draws": 4,
+      "wins": 0,
+      "unique": 2,
+      "coverage": 0.5,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "iniconfig-r012",
+      "repo": "iniconfig",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "tokens": 19881,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "iniconfig-r013",
+      "repo": "iniconfig",
+      "category": "heterogeneous-retrieval",
+      "split": "development",
+      "tokens": 20828,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.25,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "itsdangerous-r010",
+      "repo": "itsdangerous",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "tokens": 17388,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "itsdangerous-r011",
+      "repo": "itsdangerous",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "tokens": 18125,
+      "draws": 4,
+      "wins": 0,
+      "unique": 3,
+      "coverage": 0.375,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "itsdangerous-r012",
+      "repo": "itsdangerous",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "tokens": 18603,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "itsdangerous-r016",
+      "repo": "itsdangerous",
+      "category": "multi-file-edit",
+      "split": "development",
+      "tokens": 20499,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "itsdangerous-r018",
+      "repo": "itsdangerous",
+      "category": "heterogeneous-retrieval",
+      "split": "development",
+      "tokens": 21053,
+      "draws": 4,
+      "wins": 0,
+      "unique": 3,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "itsdangerous-r019",
+      "repo": "itsdangerous",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "tokens": 21450,
+      "draws": 4,
+      "wins": 0,
+      "unique": 2,
+      "coverage": 0.5,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "itsdangerous-r020",
+      "repo": "itsdangerous",
+      "category": "heterogeneous-retrieval",
+      "split": "development",
+      "tokens": 21639,
+      "draws": 8,
+      "wins": 2,
+      "unique": 8,
+      "coverage": 0.25,
+      "four": {
+        "groups": 2,
+        "informative": 2
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.1875,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "packaging-r018",
+      "repo": "packaging",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "tokens": 19750,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.125,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "packaging-r025",
+      "repo": "packaging",
+      "category": "multi-file-edit",
+      "split": "development",
+      "tokens": 21221,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "packaging-r026",
+      "repo": "packaging",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "tokens": 21463,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "pathspec-r016",
+      "repo": "pathspec",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "tokens": 24870,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "pathspec-r020",
+      "repo": "pathspec",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "tokens": 30508,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.5,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "pathspec-r021",
+      "repo": "pathspec",
+      "category": "multi-file-edit",
+      "split": "development",
+      "tokens": 30861,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "pathspec-r022",
+      "repo": "pathspec",
+      "category": "multi-file-edit",
+      "split": "development",
+      "tokens": 31346,
+      "draws": 4,
+      "wins": 0,
+      "unique": 2,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "pluggy-r015",
+      "repo": "pluggy",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "tokens": 23518,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "pluggy-r016",
+      "repo": "pluggy",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "tokens": 23685,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "pluggy-r019",
+      "repo": "pluggy",
+      "category": "multi-file-edit",
+      "split": "development",
+      "tokens": 25370,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "tomli-w-r011",
+      "repo": "tomli-w",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "tokens": 18966,
+      "draws": 4,
+      "wins": 0,
+      "unique": 3,
+      "coverage": 0.375,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "tomli-w-r012",
+      "repo": "tomli-w",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "tokens": 19989,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "tomli-w-r016",
+      "repo": "tomli-w",
+      "category": "multi-file-edit",
+      "split": "development",
+      "tokens": 22237,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.0,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "tomli-w-r008",
+      "repo": "tomli-w",
+      "category": "command-composition",
+      "split": "development",
+      "tokens": 14528,
+      "draws": 4,
+      "wins": 0,
+      "unique": 4,
+      "coverage": 0.25,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false
+    },
+    {
+      "id": "compose-csv-edit-test-read",
+      "repo": "fixture-slate-routes",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "tokens": 10733,
+      "draws": 4,
+      "wins": 0,
+      "unique": 3,
+      "coverage": 0.5,
+      "four": {
+        "groups": 1,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 0,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "pair",
+      "operation": null,
+      "parts": [
+        "route-csv-header",
+        "route-zone-test-read"
+      ],
+      "atoms_ready": true,
+      "readiness_basis": "native or executable Bash pass"
+    }
+  ],
+  "prior_mini": [
+    {
+      "id": "click-native-03",
+      "repo": "click",
+      "category": "independent-retrieval",
+      "split": "development",
+      "tokens": 7309,
+      "draws": 16,
+      "wins": 3,
+      "unique": 10,
+      "coverage": 0.59375,
+      "four": {
+        "groups": 4,
+        "informative": 2
+      },
+      "eight": {
+        "groups": 2,
+        "informative": 1
+      },
+      "variance": 0.15234375,
+      "kind": "prior Mini screen",
+      "operation": null,
+      "parts": []
+    },
+    {
+      "id": "humanize-native-01",
+      "repo": "humanize",
+      "category": "necessary-sequential",
+      "split": "development",
+      "tokens": 6850,
+      "draws": 16,
+      "wins": 0,
+      "unique": 12,
+      "coverage": 0.0,
+      "four": {
+        "groups": 4,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 2,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "prior Mini screen",
+      "operation": null,
+      "parts": []
+    },
+    {
+      "id": "fixture-slate-routes-zone-help-and-test-read",
+      "repo": "fixture-slate-routes",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "tokens": 8777,
+      "draws": 16,
+      "wins": 0,
+      "unique": 2,
+      "coverage": 0.5,
+      "four": {
+        "groups": 4,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 2,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "prior Mini screen",
+      "operation": null,
+      "parts": []
+    },
+    {
+      "id": "fixture-slate-routes-cli-help-and-csv-header",
+      "repo": "fixture-slate-routes",
+      "category": "multi-file-edit",
+      "split": "development",
+      "tokens": 9060,
+      "draws": 16,
+      "wins": 0,
+      "unique": 16,
+      "coverage": 0.0,
+      "four": {
+        "groups": 4,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 2,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "prior Mini screen",
+      "operation": null,
+      "parts": []
+    },
+    {
+      "id": "fixture-handoff-clock-help-format",
+      "repo": "fixture-handoff-clock",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "tokens": 9042,
+      "draws": 16,
+      "wins": 0,
+      "unique": 16,
+      "coverage": 0.0,
+      "four": {
+        "groups": 4,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 2,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "prior Mini screen",
+      "operation": null,
+      "parts": []
+    },
+    {
+      "id": "iniconfig-r007",
+      "repo": "iniconfig",
+      "category": "heterogeneous-retrieval",
+      "split": "development",
+      "tokens": 15021,
+      "draws": 16,
+      "wins": 7,
+      "unique": 10,
+      "coverage": 0.6875,
+      "four": {
+        "groups": 4,
+        "informative": 4
+      },
+      "eight": {
+        "groups": 2,
+        "informative": 2
+      },
+      "variance": 0.24609375,
+      "kind": "prior Mini screen",
+      "operation": null,
+      "parts": []
+    },
+    {
+      "id": "tomli-w-r015",
+      "repo": "tomli-w",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "tokens": 21916,
+      "draws": 16,
+      "wins": 0,
+      "unique": 14,
+      "coverage": 0.0,
+      "four": {
+        "groups": 4,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 2,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "prior Mini screen",
+      "operation": null,
+      "parts": []
+    },
+    {
+      "id": "tabulate-continued-12",
+      "repo": "tabulate",
+      "category": "multi-file-edit",
+      "split": "held-out",
+      "tokens": 23091,
+      "draws": 16,
+      "wins": 0,
+      "unique": 16,
+      "coverage": 0.0625,
+      "four": {
+        "groups": 4,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 2,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "prior Mini screen",
+      "operation": null,
+      "parts": []
+    },
+    {
+      "id": "pluggy-r003",
+      "repo": "pluggy",
+      "category": "command-composition",
+      "split": "development",
+      "tokens": 8567,
+      "draws": 14,
+      "wins": 14,
+      "unique": 1,
+      "coverage": 1.0,
+      "four": {
+        "groups": 3,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "prior Mini screen",
+      "operation": null,
+      "parts": []
+    },
+    {
+      "id": "pluggy-r004",
+      "repo": "pluggy",
+      "category": "command-composition",
+      "split": "development",
+      "tokens": 9879,
+      "draws": 14,
+      "wins": 0,
+      "unique": 2,
+      "coverage": 0.14285714285714285,
+      "four": {
+        "groups": 3,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "prior Mini screen",
+      "operation": null,
+      "parts": []
+    },
+    {
+      "id": "more-itertools-native-03",
+      "repo": "more-itertools",
+      "category": "independent-retrieval",
+      "split": "development",
+      "tokens": 10355,
+      "draws": 14,
+      "wins": 5,
+      "unique": 13,
+      "coverage": 0.6428571428571429,
+      "four": {
+        "groups": 3,
+        "informative": 3
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.22959183673469388,
+      "kind": "prior Mini screen",
+      "operation": null,
+      "parts": []
+    },
+    {
+      "id": "more-itertools-native-04",
+      "repo": "more-itertools",
+      "category": "independent-retrieval",
+      "split": "development",
+      "tokens": 25301,
+      "draws": 14,
+      "wins": 0,
+      "unique": 9,
+      "coverage": 0.10714285714285714,
+      "four": {
+        "groups": 3,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "prior Mini screen",
+      "operation": null,
+      "parts": []
+    },
+    {
+      "id": "prettytable-native-02",
+      "repo": "prettytable",
+      "category": "necessary-sequential",
+      "split": "development",
+      "tokens": 7771,
+      "draws": 14,
+      "wins": 2,
+      "unique": 12,
+      "coverage": 0.14285714285714285,
+      "four": {
+        "groups": 3,
+        "informative": 2
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.12244897959183673,
+      "kind": "prior Mini screen",
+      "operation": null,
+      "parts": []
+    },
+    {
+      "id": "dotenv-r017",
+      "repo": "dotenv",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "tokens": 24390,
+      "draws": 14,
+      "wins": 0,
+      "unique": 14,
+      "coverage": 0.0,
+      "four": {
+        "groups": 3,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "prior Mini screen",
+      "operation": null,
+      "parts": []
+    },
+    {
+      "id": "narrow-pluggy-r015",
+      "repo": "pluggy",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "tokens": 23506,
+      "draws": 14,
+      "wins": 0,
+      "unique": 10,
+      "coverage": 0.39285714285714285,
+      "four": {
+        "groups": 3,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "prior Mini screen",
+      "operation": null,
+      "parts": []
+    },
+    {
+      "id": "pathspec-r014",
+      "repo": "pathspec",
+      "category": "command-composition",
+      "split": "development",
+      "tokens": 23686,
+      "draws": 14,
+      "wins": 0,
+      "unique": 14,
+      "coverage": 0.03571428571428571,
+      "four": {
+        "groups": 3,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 0
+      },
+      "variance": 0,
+      "kind": "prior Mini screen",
+      "operation": null,
+      "parts": []
+    }
+  ],
+  "schedule_summary": {
+    "status": "draft populated with observed contrast states",
+    "width": 8,
+    "candidate_count": 15,
+    "repositories": {
+      "click": 2,
+      "iniconfig": 1,
+      "fixture-preview-store": 4,
+      "fixture-slate-routes": 2,
+      "more-itertools": 2,
+      "prettytable": 3,
+      "itsdangerous": 1
+    },
+    "group_categories": {
+      "necessary-sequential": 5,
+      "heterogeneous-retrieval": 2,
+      "independent-retrieval": 8
+    },
+    "estimated_baseline_and_checkpoint_minutes": {
+      "8": 57.3,
+      "16": 80.9
+    }
+  },
+  "shell_replay": {
+    "commands": 84,
+    "strict_failures_rescued": 18,
+    "matched_patches": 10,
+    "clean_by_state": {
+      "clock-export": 1,
+      "cmd-production-schema": 3,
+      "route-csv-header": 3,
+      "store-catalog-read": 1,
+      "store-interface": 1,
+      "store-schema-read": 5,
+      "dependent-preview-backend-discovery": 3,
+      "slate-routes-cli-and-csv-changed-arguments": 1
+    },
+    "patches_by_state": {
+      "clock-export": 3,
+      "route-csv-header": 3,
+      "route-zone-help-mixed": 2,
+      "store-interface": 1,
+      "slate-routes-cli-and-csv-changed-arguments": 1
+    }
+  },
+  "phases": [
+    {
+      "label": "atoms-4",
+      "planned": 76,
+      "completed": 76,
+      "concurrency": 8,
+      "sampling_seconds": 28.999236955000015,
+      "grading_wall_seconds": 3.911714307000011,
+      "per_rollout_grade_seconds": 0.09051138300000616,
+      "rollouts_per_minute": 157.2455167381144,
+      "prompt_tokens": 811216,
+      "cache_tokens": 770176,
+      "uncached_tokens": 41040,
+      "output": 10060,
+      "output_per_wall_second": 346.9056794704892,
+      "p50": 2.4324086894999937,
+      "p95": 4.263732133000012,
+      "p99": 5.6390468365000075,
+      "admission_wait_p95": 23.668519153250003,
+      "context_buckets": {
+        "around 10K": {
+          "n": 76,
+          "prompt_min": 10052,
+          "prompt_max": 11127,
+          "median_seconds": 2.4324086894999937,
+          "p95_seconds": 4.263732133000012
+        }
+      },
+      "client_signal_count": {},
+      "errors": [],
+      "unique_sequences": 68,
+      "unique_action_shapes": 61,
+      "truncated": 0,
+      "wins": 11
+    },
+    {
+      "label": "real-4",
+      "planned": 212,
+      "completed": 212,
+      "concurrency": 8,
+      "sampling_seconds": 109.138083844,
+      "grading_wall_seconds": 25.184491680000008,
+      "per_rollout_grade_seconds": 0.2104566474999956,
+      "rollouts_per_minute": 116.5495998462071,
+      "prompt_tokens": 4466740,
+      "cache_tokens": 4188032,
+      "uncached_tokens": 278708,
+      "output": 51616,
+      "output_per_wall_second": 472.9421498161813,
+      "p50": 3.3030589935000023,
+      "p95": 8.123409181850002,
+      "p99": 15.95866360509003,
+      "admission_wait_p95": 93.4886817589,
+      "context_buckets": {
+        "around 10K": {
+          "n": 44,
+          "prompt_min": 8369,
+          "prompt_max": 16832,
+          "median_seconds": 2.4128967550000198,
+          "p95_seconds": 15.038876723499996
+        },
+        "around 20\u201325K": {
+          "n": 160,
+          "prompt_min": 17220,
+          "prompt_max": 34763,
+          "median_seconds": 3.3484342690000233,
+          "p95_seconds": 7.8125933636000235
+        },
+        "around 7K": {
+          "n": 8,
+          "prompt_min": 6983,
+          "prompt_max": 7194,
+          "median_seconds": 2.4089854830000093,
+          "p95_seconds": 3.486170098249994
+        }
+      },
+      "client_signal_count": {},
+      "errors": [],
+      "unique_sequences": 193,
+      "unique_action_shapes": 175,
+      "truncated": 0,
+      "wins": 11
+    },
+    {
+      "label": "selective-8",
+      "planned": 40,
+      "completed": 40,
+      "concurrency": 8,
+      "sampling_seconds": 13.90938534899999,
+      "grading_wall_seconds": 3.7878098420000015,
+      "per_rollout_grade_seconds": 0.14215363750000165,
+      "rollouts_per_minute": 172.54536701526837,
+      "prompt_tokens": 472896,
+      "cache_tokens": 470016,
+      "uncached_tokens": 2880,
+      "output": 3673,
+      "output_per_wall_second": 264.06630543628364,
+      "p50": 2.3492750420000164,
+      "p95": 3.4429705399500246,
+      "p99": 4.855412738160008,
+      "admission_wait_p95": 10.40694835059998,
+      "context_buckets": {
+        "around 10K": {
+          "n": 28,
+          "prompt_min": 8369,
+          "prompt_max": 11115,
+          "median_seconds": 2.3426528070000074,
+          "p95_seconds": 3.069158536449997
+        },
+        "around 20\u201325K": {
+          "n": 8,
+          "prompt_min": 17861,
+          "prompt_max": 21639,
+          "median_seconds": 2.419689094000006,
+          "p95_seconds": 4.945796696400008
+        },
+        "around 7K": {
+          "n": 4,
+          "prompt_min": 7194,
+          "prompt_max": 7194,
+          "median_seconds": 2.2975486119999857,
+          "p95_seconds": 2.426611480349982
+        }
+      },
+      "client_signal_count": {},
+      "errors": [],
+      "unique_sequences": 38,
+      "unique_action_shapes": 35,
+      "truncated": 0,
+      "wins": 11
+    },
+    {
+      "label": "combinations-4",
+      "planned": 28,
+      "completed": 28,
+      "concurrency": 8,
+      "sampling_seconds": 11.62007729000004,
+      "grading_wall_seconds": 1.222700648,
+      "per_rollout_grade_seconds": 0.0727002314999936,
+      "rollouts_per_minute": 144.57735160210748,
+      "prompt_tokens": 293952,
+      "cache_tokens": 285184,
+      "uncached_tokens": 8768,
+      "output": 2880,
+      "output_per_wall_second": 247.84688846075568,
+      "p50": 2.489280679499984,
+      "p95": 3.717301110400009,
+      "p99": 4.334789761049985,
+      "admission_wait_p95": 7.930122733550039,
+      "context_buckets": {
+        "around 10K": {
+          "n": 28,
+          "prompt_min": 9827,
+          "prompt_max": 11142,
+          "median_seconds": 2.489280679499984,
+          "p95_seconds": 3.717301110400009
+        }
+      },
+      "client_signal_count": {},
+      "errors": [],
+      "unique_sequences": 24,
+      "unique_action_shapes": 22,
+      "truncated": 0,
+      "wins": 2
+    },
+    {
+      "label": "combinations-8",
+      "planned": 4,
+      "completed": 4,
+      "concurrency": 8,
+      "sampling_seconds": 3.4529256960000225,
+      "grading_wall_seconds": 0.16555321100003084,
+      "per_rollout_grade_seconds": 0.05907971100000964,
+      "rollouts_per_minute": 69.5062741367483,
+      "prompt_tokens": 39908,
+      "cache_tokens": 39424,
+      "uncached_tokens": 484,
+      "output": 292,
+      "output_per_wall_second": 84.5659668663771,
+      "p50": 2.347210166499991,
+      "p95": 3.2854067164499976,
+      "p99": 3.417418896090001,
+      "admission_wait_p95": 0.022237868250027753,
+      "context_buckets": {
+        "around 10K": {
+          "n": 4,
+          "prompt_min": 9977,
+          "prompt_max": 9977,
+          "median_seconds": 2.347210166499991,
+          "p95_seconds": 3.2854067164499976
+        }
+      },
+      "client_signal_count": {},
+      "errors": [],
+      "unique_sequences": 4,
+      "unique_action_shapes": 4,
+      "truncated": 0,
+      "wins": 1
+    },
+    {
+      "label": "follow-up-4",
+      "planned": 4,
+      "completed": 4,
+      "concurrency": 8,
+      "sampling_seconds": 3.7339210280000543,
+      "grading_wall_seconds": 0.1605158229999688,
+      "per_rollout_grade_seconds": 0.07843048400002317,
+      "rollouts_per_minute": 64.27559613614744,
+      "prompt_tokens": 42932,
+      "cache_tokens": 31872,
+      "uncached_tokens": 11060,
+      "output": 473,
+      "output_per_wall_second": 126.6764873849906,
+      "p50": 3.174917493999999,
+      "p95": 3.708272374849963,
+      "p99": 3.714812312569949,
+      "admission_wait_p95": 0.01726723270007824,
+      "context_buckets": {
+        "around 10K": {
+          "n": 4,
+          "prompt_min": 10733,
+          "prompt_max": 10733,
+          "median_seconds": 3.174917493999999,
+          "p95_seconds": 3.708272374849963
+        }
+      },
+      "client_signal_count": {},
+      "errors": [],
+      "unique_sequences": 3,
+      "unique_action_shapes": 1,
+      "truncated": 0,
+      "wins": 0
+    }
+  ],
+  "provider_events": 0,
+  "cpu_usd": 0.006113006154893504
+}

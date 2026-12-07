@@ -1,0 +1,3180 @@
+{
+  "status": "draft populated with observed contrast states",
+  "authorization": "review before training",
+  "max_updates": 50,
+  "max_width": 8,
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "prompt_sha256": "d6616b761bb5e17cb6381129a5781034e82cb8cc624a386aa4df935cb059585a",
+  "effort": 0.7,
+  "max_output": 2304,
+  "loss": "stable_reinforce",
+  "kl_estimator": "k3",
+  "kl_coeff": 0.01,
+  "learning_rate": 4e-05,
+  "lora_rank": 16,
+  "trained_layers": [
+    "attention",
+    "MLP"
+  ],
+  "unembedding_frozen": true,
+  "train_token_rate_usd_per_million": 0,
+  "group_size_default": 4,
+  "rare_success_group_size": 8,
+  "refresh": "once per update; later measure short frozen epochs if needed",
+  "flat_handling": "zero group advantages, skip training contribution; rescreen targeted replacements and never discard draws",
+  "checkpoints": {
+    "steps": [
+      10,
+      25,
+      50
+    ],
+    "states": [
+      "boltons-native-01",
+      "boltons-native-02",
+      "boltons-native-03",
+      "boltons-native-04",
+      "tabulate-native-02",
+      "tabulate-native-03",
+      "tabulate-native-07",
+      "tabulate-native-13",
+      "tabulate-continued-12",
+      "colorama-r011",
+      "colorama-r012",
+      "colorama-r022",
+      "markupsafe-r009",
+      "markupsafe-r010",
+      "markupsafe-r012",
+      "markupsafe-r013",
+      "p-limit-r010",
+      "p-limit-r011",
+      "p-limit-r013",
+      "p-limit-r016",
+      "p-limit-r028",
+      "p-limit-r012",
+      "platformdirs-r005",
+      "platformdirs-r006"
+    ],
+    "excluded_invalid_held_targets": [
+      "markupsafe-r005"
+    ],
+    "fresh_draws_per_state": 4,
+    "separate_from_training": true,
+    "gate": "Allow further steps only after checking complete coverage, same-file conflicts and correct dependency stops."
+  },
+  "held_repositories": [
+    "boltons",
+    "colorama",
+    "markupsafe",
+    "p-limit",
+    "platformdirs",
+    "tabulate"
+  ],
+  "candidate_rows": [
+    {
+      "id": "click-native-02",
+      "repo": "click",
+      "category": "necessary-sequential",
+      "split": "development",
+      "tokens": 7194,
+      "draws": 8,
+      "wins": 4,
+      "unique": 6,
+      "coverage": 1.0,
+      "four": {
+        "groups": 2,
+        "informative": 2
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.25,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false,
+      "success": 0.5,
+      "rollouts": 4
+    },
+    {
+      "id": "iniconfig-r007",
+      "repo": "iniconfig",
+      "category": "heterogeneous-retrieval",
+      "split": "development",
+      "tokens": 15021,
+      "draws": 16,
+      "wins": 7,
+      "unique": 10,
+      "coverage": 0.6875,
+      "four": {
+        "groups": 4,
+        "informative": 4
+      },
+      "eight": {
+        "groups": 2,
+        "informative": 2
+      },
+      "variance": 0.24609375,
+      "kind": "prior Mini screen",
+      "operation": null,
+      "parts": [],
+      "success": 0.4375,
+      "rollouts": 4
+    },
+    {
+      "id": "dependent-preview-backend-discovery",
+      "repo": "fixture-preview-store",
+      "category": "necessary-sequential",
+      "split": "development",
+      "tokens": 9977,
+      "draws": 8,
+      "wins": 3,
+      "unique": 8,
+      "coverage": 0.375,
+      "four": {
+        "groups": 2,
+        "informative": 2
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.234375,
+      "kind": "counterexample",
+      "operation": "read",
+      "parts": [],
+      "atoms_ready": false,
+      "success": 0.375,
+      "rollouts": 4
+    },
+    {
+      "id": "cmd-tests",
+      "repo": "fixture-slate-routes",
+      "category": "independent-retrieval",
+      "split": "development",
+      "tokens": 10053,
+      "draws": 8,
+      "wins": 3,
+      "unique": 7,
+      "coverage": 1.0,
+      "four": {
+        "groups": 2,
+        "informative": 2
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.234375,
+      "kind": "atomic",
+      "operation": "command",
+      "parts": [],
+      "atoms_ready": false,
+      "success": 0.375,
+      "rollouts": 4
+    },
+    {
+      "id": "cmd-production-schema",
+      "repo": "fixture-preview-store",
+      "category": "independent-retrieval",
+      "split": "development",
+      "tokens": 11106,
+      "draws": 8,
+      "wins": 3,
+      "unique": 8,
+      "coverage": 0.375,
+      "four": {
+        "groups": 2,
+        "informative": 2
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.234375,
+      "kind": "atomic",
+      "operation": "command",
+      "parts": [],
+      "atoms_ready": false,
+      "success": 0.375,
+      "rollouts": 4
+    },
+    {
+      "id": "store-catalog-read",
+      "repo": "fixture-preview-store",
+      "category": "independent-retrieval",
+      "split": "development",
+      "tokens": 11115,
+      "draws": 8,
+      "wins": 3,
+      "unique": 7,
+      "coverage": 0.375,
+      "four": {
+        "groups": 2,
+        "informative": 2
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.234375,
+      "kind": "atomic",
+      "operation": "read",
+      "parts": [],
+      "atoms_ready": false,
+      "success": 0.375,
+      "rollouts": 4
+    },
+    {
+      "id": "store-schema-read",
+      "repo": "fixture-preview-store",
+      "category": "independent-retrieval",
+      "split": "development",
+      "tokens": 11115,
+      "draws": 8,
+      "wins": 3,
+      "unique": 8,
+      "coverage": 0.375,
+      "four": {
+        "groups": 2,
+        "informative": 2
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.234375,
+      "kind": "atomic",
+      "operation": "read",
+      "parts": [],
+      "atoms_ready": false,
+      "success": 0.375,
+      "rollouts": 4
+    },
+    {
+      "id": "more-itertools-native-03",
+      "repo": "more-itertools",
+      "category": "independent-retrieval",
+      "split": "development",
+      "tokens": 10355,
+      "draws": 14,
+      "wins": 5,
+      "unique": 13,
+      "coverage": 0.6428571428571429,
+      "four": {
+        "groups": 3,
+        "informative": 3
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.22959183673469388,
+      "kind": "prior Mini screen",
+      "operation": null,
+      "parts": [],
+      "success": 0.35714285714285715,
+      "rollouts": 4
+    },
+    {
+      "id": "more-itertools-native-02",
+      "repo": "more-itertools",
+      "category": "necessary-sequential",
+      "split": "development",
+      "tokens": 9719,
+      "draws": 8,
+      "wins": 2,
+      "unique": 4,
+      "coverage": 0.25,
+      "four": {
+        "groups": 2,
+        "informative": 1
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.1875,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false,
+      "success": 0.25,
+      "rollouts": 4
+    },
+    {
+      "id": "cmd-cli",
+      "repo": "fixture-slate-routes",
+      "category": "independent-retrieval",
+      "split": "development",
+      "tokens": 10053,
+      "draws": 8,
+      "wins": 2,
+      "unique": 6,
+      "coverage": 1.0,
+      "four": {
+        "groups": 2,
+        "informative": 2
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.1875,
+      "kind": "atomic",
+      "operation": "command",
+      "parts": [],
+      "atoms_ready": false,
+      "success": 0.25,
+      "rollouts": 4
+    },
+    {
+      "id": "prettytable-continued-13",
+      "repo": "prettytable",
+      "category": "necessary-sequential",
+      "split": "development",
+      "tokens": 17861,
+      "draws": 8,
+      "wins": 2,
+      "unique": 8,
+      "coverage": 0.25,
+      "four": {
+        "groups": 2,
+        "informative": 2
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.1875,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false,
+      "success": 0.25,
+      "rollouts": 4
+    },
+    {
+      "id": "itsdangerous-r020",
+      "repo": "itsdangerous",
+      "category": "heterogeneous-retrieval",
+      "split": "development",
+      "tokens": 21639,
+      "draws": 8,
+      "wins": 2,
+      "unique": 8,
+      "coverage": 0.25,
+      "four": {
+        "groups": 2,
+        "informative": 2
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.1875,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false,
+      "success": 0.25,
+      "rollouts": 4
+    },
+    {
+      "id": "click-native-03",
+      "repo": "click",
+      "category": "independent-retrieval",
+      "split": "development",
+      "tokens": 7309,
+      "draws": 16,
+      "wins": 3,
+      "unique": 10,
+      "coverage": 0.59375,
+      "four": {
+        "groups": 4,
+        "informative": 2
+      },
+      "eight": {
+        "groups": 2,
+        "informative": 1
+      },
+      "variance": 0.15234375,
+      "kind": "prior Mini screen",
+      "operation": null,
+      "parts": [],
+      "success": 0.1875,
+      "rollouts": 8
+    },
+    {
+      "id": "prettytable-native-02",
+      "repo": "prettytable",
+      "category": "necessary-sequential",
+      "split": "development",
+      "tokens": 7771,
+      "draws": 14,
+      "wins": 2,
+      "unique": 12,
+      "coverage": 0.14285714285714285,
+      "four": {
+        "groups": 3,
+        "informative": 2
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.12244897959183673,
+      "kind": "prior Mini screen",
+      "operation": null,
+      "parts": [],
+      "success": 0.14285714285714285,
+      "rollouts": 8
+    },
+    {
+      "id": "prettytable-native-03",
+      "repo": "prettytable",
+      "category": "independent-retrieval",
+      "split": "development",
+      "tokens": 8369,
+      "draws": 8,
+      "wins": 1,
+      "unique": 8,
+      "coverage": 0.5625,
+      "four": {
+        "groups": 2,
+        "informative": 1
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.109375,
+      "kind": "archive",
+      "operation": null,
+      "parts": [],
+      "atoms_ready": false,
+      "success": 0.125,
+      "rollouts": 8
+    }
+  ],
+  "proposed_steps": [
+    {
+      "step": 1,
+      "problems": [
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 2,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 3,
+      "problems": [
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 4,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 5,
+      "problems": [
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 6,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 7,
+      "problems": [
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 8,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 9,
+      "problems": [
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 10,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        }
+      ],
+      "checkpoint_eval": true
+    },
+    {
+      "step": 11,
+      "problems": [
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 12,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 13,
+      "problems": [
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 14,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 15,
+      "problems": [
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 16,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 17,
+      "problems": [
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 18,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 19,
+      "problems": [
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 20,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 21,
+      "problems": [
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 22,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 23,
+      "problems": [
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 24,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 25,
+      "problems": [
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        }
+      ],
+      "checkpoint_eval": true
+    },
+    {
+      "step": 26,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 27,
+      "problems": [
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 28,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 29,
+      "problems": [
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 30,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 31,
+      "problems": [
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 32,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 33,
+      "problems": [
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 34,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 35,
+      "problems": [
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 36,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 37,
+      "problems": [
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 38,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 39,
+      "problems": [
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 40,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 41,
+      "problems": [
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 42,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 43,
+      "problems": [
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 44,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 45,
+      "problems": [
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 46,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 47,
+      "problems": [
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 48,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 49,
+      "problems": [
+        {
+          "id": "dependent-preview-backend-discovery",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-production-schema",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-03",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "more-itertools-native-02",
+          "rollouts": 4,
+          "repo": "more-itertools",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "cmd-cli",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-continued-13",
+          "rollouts": 4,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "itsdangerous-r020",
+          "rollouts": 4,
+          "repo": "itsdangerous",
+          "category": "heterogeneous-retrieval"
+        }
+      ],
+      "checkpoint_eval": false
+    },
+    {
+      "step": 50,
+      "problems": [
+        {
+          "id": "store-catalog-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "store-schema-read",
+          "rollouts": 4,
+          "repo": "fixture-preview-store",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "click-native-03",
+          "rollouts": 8,
+          "repo": "click",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "prettytable-native-02",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "prettytable-native-03",
+          "rollouts": 8,
+          "repo": "prettytable",
+          "category": "independent-retrieval"
+        },
+        {
+          "id": "click-native-02",
+          "rollouts": 4,
+          "repo": "click",
+          "category": "necessary-sequential"
+        },
+        {
+          "id": "iniconfig-r007",
+          "rollouts": 4,
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval"
+        },
+        {
+          "id": "cmd-tests",
+          "rollouts": 4,
+          "repo": "fixture-slate-routes",
+          "category": "independent-retrieval"
+        }
+      ],
+      "checkpoint_eval": true
+    }
+  ],
+  "distinct_repos": 7,
+  "usage_counts": {
+    "click-native-02": 28,
+    "iniconfig-r007": 28,
+    "dependent-preview-backend-discovery": 25,
+    "cmd-tests": 28,
+    "cmd-production-schema": 25,
+    "more-itertools-native-03": 27,
+    "more-itertools-native-02": 27,
+    "cmd-cli": 27,
+    "store-catalog-read": 25,
+    "store-schema-read": 25,
+    "prettytable-continued-13": 27,
+    "itsdangerous-r020": 27,
+    "click-native-03": 27,
+    "prettytable-native-02": 27,
+    "prettytable-native-03": 27
+  }
+}
