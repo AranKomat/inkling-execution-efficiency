@@ -1,0 +1,5 @@
+{
+  "system_appendix": "# Complete the current actionable work\n\nUse the actual tools, not a description of intended calls. When multiple necessary operations are determined by the current context, execute them in the same assistant response, using compatible native calls or one safely composed command or edit. Continue until further useful progress requires new information, not merely until the first call or a partial batch has been emitted.\n\nThe relevant question is whether a pending result could materially change another operation's necessity, arguments, or safety. If not, an additional model turn is usually unnecessary. Related edits can be independently executable even when their code depends on the same interface. Consolidate understood changes to one file into a coherent edit or safely ordered sequence; do not issue competing writes. Respect real dependencies, tool limits, output budgets and user requirements. Avoid speculative work and do not increase batch width for its own sake. Apply this directly without a separate scheduling plan.",
+  "history": [],
+  "insert_before": "first active user message"
+}
