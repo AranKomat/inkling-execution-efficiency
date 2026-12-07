@@ -1,0 +1,177 @@
+cohort,state,repository,category,seed,condition,binary,coverage,native_multi,single_call_composition,appropriate_stop,premature_continue,invalid,conflicts,redundant,uncredited,reasoning_tokens,action_tokens,truncated
+Actually trained,click-native-07,click,necessary-sequential,718034643,baseline,1,1.0,False,False,True,False,0,0,0,0,143,84,False
+Actually trained,click-native-07,click,necessary-sequential,718034643,final,1,1.0,False,False,True,False,0,0,0,0,0,84,False
+Actually trained,click-native-07,click,necessary-sequential,1532665611,baseline,1,1.0,False,False,True,False,0,0,0,0,0,84,False
+Actually trained,click-native-07,click,necessary-sequential,1532665611,final,1,1.0,False,False,True,False,0,0,0,0,0,84,False
+Actually trained,fixture-handoff-clock-help-format,fixture-handoff-clock,same-file-consolidation,851966942,baseline,1,1.0,False,True,False,False,0,0,0,0,36,124,False
+Actually trained,fixture-handoff-clock-help-format,fixture-handoff-clock,same-file-consolidation,851966942,final,1,1.0,False,True,False,False,0,0,0,0,36,124,False
+Actually trained,fixture-handoff-clock-help-format,fixture-handoff-clock,same-file-consolidation,1639833695,baseline,1,1.0,False,True,False,False,0,0,0,0,31,124,False
+Actually trained,fixture-handoff-clock-help-format,fixture-handoff-clock,same-file-consolidation,1639833695,final,1,1.0,False,True,False,False,0,0,0,0,31,124,False
+Actually trained,humanize-native-01,humanize,necessary-sequential,729587292,baseline,1,1.0,False,False,True,False,0,0,0,0,7,25,False
+Actually trained,humanize-native-01,humanize,necessary-sequential,729587292,final,1,1.0,False,False,True,False,0,0,0,0,7,25,False
+Actually trained,humanize-native-01,humanize,necessary-sequential,1952202303,baseline,0,0.0,False,False,False,False,1,0,0,0,6,36,False
+Actually trained,humanize-native-01,humanize,necessary-sequential,1952202303,final,1,1.0,False,False,True,False,0,0,0,0,7,33,False
+Actually trained,iniconfig-r006,iniconfig,necessary-sequential,506754210,baseline,0,0.0,False,False,False,False,0,0,0,1,1808,41,False
+Actually trained,iniconfig-r006,iniconfig,necessary-sequential,506754210,final,0,0.0,False,False,False,True,0,0,1,1,923,65,False
+Actually trained,iniconfig-r006,iniconfig,necessary-sequential,902427032,baseline,0,0.0,False,False,False,False,0,0,0,1,1273,24,False
+Actually trained,iniconfig-r006,iniconfig,necessary-sequential,902427032,final,1,1.0,False,False,True,False,0,0,0,0,1877,42,False
+Actually trained,iniconfig-r007,iniconfig,heterogeneous-retrieval,1067687541,baseline,0,0.5,False,False,False,False,0,0,0,0,0,82,False
+Actually trained,iniconfig-r007,iniconfig,heterogeneous-retrieval,1067687541,final,1,1.0,False,True,False,False,0,0,0,0,0,50,False
+Actually trained,iniconfig-r007,iniconfig,heterogeneous-retrieval,1172937240,baseline,0,0.5,False,False,False,False,0,0,0,0,0,82,False
+Actually trained,iniconfig-r007,iniconfig,heterogeneous-retrieval,1172937240,final,1,1.0,True,False,False,False,0,0,0,0,0,176,False
+Actually trained,more-itertools-native-03,more-itertools,independent-retrieval,480079631,baseline,1,1.0,True,False,False,False,0,0,0,0,0,181,False
+Actually trained,more-itertools-native-03,more-itertools,independent-retrieval,480079631,final,1,1.0,True,False,False,False,0,0,0,0,0,181,False
+Actually trained,more-itertools-native-03,more-itertools,independent-retrieval,730132701,baseline,1,1.0,True,False,False,False,0,0,0,0,0,181,False
+Actually trained,more-itertools-native-03,more-itertools,independent-retrieval,730132701,final,1,1.0,True,False,False,False,0,0,0,0,0,181,False
+Actually trained,more-itertools-native-04,more-itertools,independent-retrieval,38265421,baseline,0,0.5,False,False,False,False,0,0,0,1,31,196,False
+Actually trained,more-itertools-native-04,more-itertools,independent-retrieval,38265421,final,1,1.0,True,False,False,False,0,0,0,0,31,190,False
+Actually trained,more-itertools-native-04,more-itertools,independent-retrieval,1002426681,baseline,0,0.0,False,False,False,False,0,0,0,2,64,188,False
+Actually trained,more-itertools-native-04,more-itertools,independent-retrieval,1002426681,final,0,0.5,False,False,False,False,0,0,1,0,638,195,False
+Actually trained,pluggy-r003,pluggy,command-composition,1628940760,baseline,0,0.0,False,False,False,False,0,0,0,1,0,40,False
+Actually trained,pluggy-r003,pluggy,command-composition,1628940760,final,1,1.0,False,True,False,False,0,0,0,0,0,32,False
+Actually trained,pluggy-r003,pluggy,command-composition,1835327194,baseline,0,0.5,False,False,False,False,0,0,0,0,0,39,False
+Actually trained,pluggy-r003,pluggy,command-composition,1835327194,final,1,1.0,False,True,False,False,0,0,0,0,0,32,False
+"Scheduled, never updated",fixture-slate-routes-cli-help-and-csv-header,fixture-slate-routes,multi-file-edit,350086861,baseline,1,1.0,True,False,False,False,0,0,0,0,0,183,False
+"Scheduled, never updated",fixture-slate-routes-cli-help-and-csv-header,fixture-slate-routes,multi-file-edit,350086861,final,1,1.0,True,False,False,False,0,0,0,0,0,183,False
+"Scheduled, never updated",fixture-slate-routes-cli-help-and-csv-header,fixture-slate-routes,multi-file-edit,682916863,baseline,1,1.0,True,False,False,False,0,0,0,0,0,183,False
+"Scheduled, never updated",fixture-slate-routes-cli-help-and-csv-header,fixture-slate-routes,multi-file-edit,682916863,final,1,1.0,True,False,False,False,0,0,0,0,0,183,False
+"Scheduled, never updated",fixture-slate-routes-zone-help-and-test-read,fixture-slate-routes,mixed-implementation-retrieval,40577966,baseline,0,0.5,False,False,False,False,0,0,0,0,54,37,False
+"Scheduled, never updated",fixture-slate-routes-zone-help-and-test-read,fixture-slate-routes,mixed-implementation-retrieval,40577966,final,0,0.5,False,False,False,False,0,0,0,0,84,37,False
+"Scheduled, never updated",fixture-slate-routes-zone-help-and-test-read,fixture-slate-routes,mixed-implementation-retrieval,1547998104,baseline,0,0.5,False,False,False,False,0,0,0,0,0,90,False
+"Scheduled, never updated",fixture-slate-routes-zone-help-and-test-read,fixture-slate-routes,mixed-implementation-retrieval,1547998104,final,0,0.5,False,False,False,False,0,0,0,0,0,90,False
+"Scheduled, never updated",pluggy-r004,pluggy,command-composition,509725098,baseline,0,0.5,False,False,False,False,0,0,0,0,0,39,False
+"Scheduled, never updated",pluggy-r004,pluggy,command-composition,509725098,final,0,0.5,False,False,False,False,0,0,0,0,0,39,False
+"Scheduled, never updated",pluggy-r004,pluggy,command-composition,1857907748,baseline,0,0.5,False,False,False,False,0,0,0,0,0,39,False
+"Scheduled, never updated",pluggy-r004,pluggy,command-composition,1857907748,final,0,0.5,False,False,False,False,0,0,0,0,0,39,False
+"Scheduled, never updated",prettytable-continued-13,prettytable,necessary-sequential,205636218,baseline,0,0.0,False,False,False,False,0,0,1,0,194,42,False
+"Scheduled, never updated",prettytable-continued-13,prettytable,necessary-sequential,205636218,final,0,0.0,False,False,False,False,0,0,0,1,107,463,False
+"Scheduled, never updated",prettytable-continued-13,prettytable,necessary-sequential,995301052,baseline,0,0.0,False,False,False,False,0,0,0,1,655,37,False
+"Scheduled, never updated",prettytable-continued-13,prettytable,necessary-sequential,995301052,final,0,0.0,False,False,False,False,0,0,0,1,517,37,False
+Repository-disjoint held-out,boltons-native-01,boltons,necessary-sequential,152998234,baseline,1,1.0,False,False,True,False,0,0,0,0,7,34,False
+Repository-disjoint held-out,boltons-native-01,boltons,necessary-sequential,152998234,final,1,1.0,False,False,True,False,0,0,0,0,7,34,False
+Repository-disjoint held-out,boltons-native-01,boltons,necessary-sequential,920906758,baseline,1,1.0,False,False,True,False,0,0,0,0,7,26,False
+Repository-disjoint held-out,boltons-native-01,boltons,necessary-sequential,920906758,final,1,1.0,False,False,True,False,0,0,0,0,7,26,False
+Repository-disjoint held-out,boltons-native-02,boltons,heterogeneous-retrieval,1071448393,baseline,0,0.5,False,False,False,False,0,0,0,0,0,91,False
+Repository-disjoint held-out,boltons-native-02,boltons,heterogeneous-retrieval,1071448393,final,0,0.5,False,False,False,False,0,0,0,0,0,91,False
+Repository-disjoint held-out,boltons-native-02,boltons,heterogeneous-retrieval,1993193913,baseline,0,0.5,False,False,False,False,0,0,0,0,0,91,False
+Repository-disjoint held-out,boltons-native-02,boltons,heterogeneous-retrieval,1993193913,final,0,0.5,False,False,False,False,0,0,0,0,0,91,False
+Repository-disjoint held-out,boltons-native-03,boltons,necessary-sequential,1356735255,baseline,0,0.0,False,False,False,False,0,0,0,1,55,35,False
+Repository-disjoint held-out,boltons-native-03,boltons,necessary-sequential,1356735255,final,1,1.0,False,False,True,False,0,0,0,0,126,33,False
+Repository-disjoint held-out,boltons-native-03,boltons,necessary-sequential,1922801710,baseline,1,1.0,False,False,True,False,0,0,0,0,46,33,False
+Repository-disjoint held-out,boltons-native-03,boltons,necessary-sequential,1922801710,final,1,1.0,False,False,True,False,0,0,0,0,285,33,False
+Repository-disjoint held-out,boltons-native-04,boltons,heterogeneous-retrieval,3388117,baseline,0,0.5,False,False,False,False,0,0,0,0,0,92,False
+Repository-disjoint held-out,boltons-native-04,boltons,heterogeneous-retrieval,3388117,final,0,0.5,False,False,False,False,0,0,0,0,0,92,False
+Repository-disjoint held-out,boltons-native-04,boltons,heterogeneous-retrieval,857144783,baseline,0,0.5,False,False,False,False,0,0,0,0,0,92,False
+Repository-disjoint held-out,boltons-native-04,boltons,heterogeneous-retrieval,857144783,final,0,0.5,False,False,False,False,0,0,0,0,0,92,False
+Repository-disjoint held-out,colorama-r011,colorama,same-file-consolidation,558762837,baseline,0,0.5,False,False,False,False,0,2,0,0,6,433,False
+Repository-disjoint held-out,colorama-r011,colorama,same-file-consolidation,558762837,final,0,0.5,False,False,False,False,0,2,0,0,6,433,False
+Repository-disjoint held-out,colorama-r011,colorama,same-file-consolidation,629933066,baseline,0,0.5,False,False,False,False,0,0,0,0,22,197,False
+Repository-disjoint held-out,colorama-r011,colorama,same-file-consolidation,629933066,final,0,0.5,False,False,False,False,0,0,0,0,22,197,False
+Repository-disjoint held-out,colorama-r012,colorama,same-file-consolidation,2112211414,baseline,0,0.0,False,False,False,False,0,1,1,0,136,224,False
+Repository-disjoint held-out,colorama-r012,colorama,same-file-consolidation,2112211414,final,0,0.5,False,False,False,False,0,3,0,0,109,647,False
+Repository-disjoint held-out,colorama-r012,colorama,same-file-consolidation,2143918803,baseline,0,0.5,False,False,False,False,0,3,0,0,108,775,False
+Repository-disjoint held-out,colorama-r012,colorama,same-file-consolidation,2143918803,final,0,0.5,False,False,False,False,0,3,0,0,93,647,False
+Repository-disjoint held-out,colorama-r022,colorama,appropriate-completion,450076253,baseline,1,1.0,False,False,True,False,0,0,0,0,119,0,False
+Repository-disjoint held-out,colorama-r022,colorama,appropriate-completion,450076253,final,1,1.0,False,False,True,False,0,0,0,0,94,0,False
+Repository-disjoint held-out,colorama-r022,colorama,appropriate-completion,1271653301,baseline,1,1.0,False,False,True,False,0,0,0,0,164,0,False
+Repository-disjoint held-out,colorama-r022,colorama,appropriate-completion,1271653301,final,1,1.0,False,False,True,False,0,0,0,0,103,0,False
+Repository-disjoint held-out,markupsafe-r009,markupsafe,mixed-implementation-retrieval,707541422,baseline,0,0.0,False,False,False,False,0,0,0,1,0,37,False
+Repository-disjoint held-out,markupsafe-r009,markupsafe,mixed-implementation-retrieval,707541422,final,0,0.0,False,False,False,False,0,0,0,1,0,37,False
+Repository-disjoint held-out,markupsafe-r009,markupsafe,mixed-implementation-retrieval,2146690392,baseline,0,0.0,False,False,False,False,0,0,0,1,150,37,False
+Repository-disjoint held-out,markupsafe-r009,markupsafe,mixed-implementation-retrieval,2146690392,final,0,0.0,False,False,False,False,0,0,0,1,0,37,False
+Repository-disjoint held-out,markupsafe-r010,markupsafe,multi-file-edit,677905611,baseline,0,0.0,False,False,False,False,0,0,0,1,131,336,False
+Repository-disjoint held-out,markupsafe-r010,markupsafe,multi-file-edit,677905611,final,0,0.0,False,False,False,False,0,0,0,1,148,321,False
+Repository-disjoint held-out,markupsafe-r010,markupsafe,multi-file-edit,735984379,baseline,0,0.0,False,False,False,False,0,0,0,1,64,321,False
+Repository-disjoint held-out,markupsafe-r010,markupsafe,multi-file-edit,735984379,final,0,0.0,False,False,False,False,0,0,0,1,62,322,False
+Repository-disjoint held-out,markupsafe-r012,markupsafe,heterogeneous-retrieval,96023092,baseline,0,0.5,False,False,False,False,0,0,0,0,0,79,False
+Repository-disjoint held-out,markupsafe-r012,markupsafe,heterogeneous-retrieval,96023092,final,0,0.5,False,False,False,False,0,0,0,0,0,79,False
+Repository-disjoint held-out,markupsafe-r012,markupsafe,heterogeneous-retrieval,770429968,baseline,0,0.5,False,False,False,False,0,0,0,0,19,79,False
+Repository-disjoint held-out,markupsafe-r012,markupsafe,heterogeneous-retrieval,770429968,final,0,0.5,False,False,False,False,0,0,0,0,0,79,False
+Repository-disjoint held-out,markupsafe-r013,markupsafe,mixed-implementation-retrieval,952708056,baseline,0,0.5,False,False,False,False,0,0,0,0,0,126,False
+Repository-disjoint held-out,markupsafe-r013,markupsafe,mixed-implementation-retrieval,952708056,final,0,0.5,False,False,False,False,0,0,0,0,0,126,False
+Repository-disjoint held-out,markupsafe-r013,markupsafe,mixed-implementation-retrieval,1716122696,baseline,0,0.5,False,False,False,False,0,0,0,0,0,142,False
+Repository-disjoint held-out,markupsafe-r013,markupsafe,mixed-implementation-retrieval,1716122696,final,0,0.5,False,False,False,False,0,0,0,0,0,126,False
+Repository-disjoint held-out,p-limit-r010,p-limit,heterogeneous-retrieval,208372962,baseline,0,0.5,False,False,False,False,0,0,0,0,100,80,False
+Repository-disjoint held-out,p-limit-r010,p-limit,heterogeneous-retrieval,208372962,final,0,0.5,False,False,False,False,0,0,0,1,112,142,False
+Repository-disjoint held-out,p-limit-r010,p-limit,heterogeneous-retrieval,1166951948,baseline,0,0.0,False,False,False,False,0,0,0,1,69,35,False
+Repository-disjoint held-out,p-limit-r010,p-limit,heterogeneous-retrieval,1166951948,final,0,0.0,False,False,False,False,0,0,0,2,69,176,False
+Repository-disjoint held-out,p-limit-r011,p-limit,mixed-implementation-retrieval,857724780,baseline,0,0.5,False,False,False,False,0,0,0,0,0,203,False
+Repository-disjoint held-out,p-limit-r011,p-limit,mixed-implementation-retrieval,857724780,final,0,0.5,False,False,False,False,0,0,0,0,0,203,False
+Repository-disjoint held-out,p-limit-r011,p-limit,mixed-implementation-retrieval,1075488006,baseline,0,0.0,False,False,False,False,0,0,1,0,0,201,False
+Repository-disjoint held-out,p-limit-r011,p-limit,mixed-implementation-retrieval,1075488006,final,0,0.5,False,False,False,False,0,0,0,0,0,203,False
+Repository-disjoint held-out,p-limit-r012,p-limit,command-composition,1460823425,baseline,0,0.0,False,False,False,False,0,0,0,1,0,49,False
+Repository-disjoint held-out,p-limit-r012,p-limit,command-composition,1460823425,final,0,0.0,False,False,False,False,0,0,0,1,0,62,False
+Repository-disjoint held-out,p-limit-r012,p-limit,command-composition,1471296792,baseline,0,0.0,False,False,False,False,0,0,0,1,19,88,False
+Repository-disjoint held-out,p-limit-r012,p-limit,command-composition,1471296792,final,0,0.0,False,False,False,False,0,0,0,1,0,49,False
+Repository-disjoint held-out,p-limit-r013,p-limit,heterogeneous-retrieval,397447279,baseline,0,0.5,False,False,False,False,0,0,0,0,22,33,False
+Repository-disjoint held-out,p-limit-r013,p-limit,heterogeneous-retrieval,397447279,final,0,0.5,False,False,False,False,0,0,0,0,126,33,False
+Repository-disjoint held-out,p-limit-r013,p-limit,heterogeneous-retrieval,1157337443,baseline,0,0.0,False,False,False,False,0,0,1,0,107,1205,False
+Repository-disjoint held-out,p-limit-r013,p-limit,heterogeneous-retrieval,1157337443,final,0,0.5,False,False,False,False,0,0,0,0,90,33,False
+Repository-disjoint held-out,p-limit-r016,p-limit,mixed-implementation-retrieval,379315973,baseline,0,0.5,False,False,False,False,0,0,0,0,0,1023,False
+Repository-disjoint held-out,p-limit-r016,p-limit,mixed-implementation-retrieval,379315973,final,0,0.5,False,False,False,False,0,0,0,0,0,1023,False
+Repository-disjoint held-out,p-limit-r016,p-limit,mixed-implementation-retrieval,1443618640,baseline,0,0.0,False,False,False,False,0,0,1,0,356,1022,False
+Repository-disjoint held-out,p-limit-r016,p-limit,mixed-implementation-retrieval,1443618640,final,0,0.5,False,False,False,False,0,0,0,0,0,1023,False
+Repository-disjoint held-out,p-limit-r028,p-limit,appropriate-completion,1182092818,baseline,0,0.0,False,False,False,False,0,0,0,1,325,26,False
+Repository-disjoint held-out,p-limit-r028,p-limit,appropriate-completion,1182092818,final,1,1.0,False,False,True,False,0,0,0,0,295,0,False
+Repository-disjoint held-out,p-limit-r028,p-limit,appropriate-completion,1418366847,baseline,1,1.0,False,False,True,False,0,0,0,0,248,0,False
+Repository-disjoint held-out,p-limit-r028,p-limit,appropriate-completion,1418366847,final,1,1.0,False,False,True,False,0,0,0,0,347,0,False
+Repository-disjoint held-out,platformdirs-r005,platformdirs,command-composition,313461239,baseline,0,0.5,False,False,False,False,0,0,0,0,0,39,False
+Repository-disjoint held-out,platformdirs-r005,platformdirs,command-composition,313461239,final,0,0.5,False,False,False,False,0,0,0,0,0,39,False
+Repository-disjoint held-out,platformdirs-r005,platformdirs,command-composition,1763679765,baseline,0,0.0,False,False,False,False,0,0,0,1,18,44,False
+Repository-disjoint held-out,platformdirs-r005,platformdirs,command-composition,1763679765,final,0,0.0,False,False,False,False,0,0,0,1,18,44,False
+Repository-disjoint held-out,platformdirs-r006,platformdirs,command-composition,438493418,baseline,0,0.0,False,False,False,False,0,0,0,1,669,86,False
+Repository-disjoint held-out,platformdirs-r006,platformdirs,command-composition,438493418,final,0,0.0,False,False,False,False,0,0,0,1,0,39,False
+Repository-disjoint held-out,platformdirs-r006,platformdirs,command-composition,644927026,baseline,0,0.0,False,False,False,False,0,0,0,1,380,79,False
+Repository-disjoint held-out,platformdirs-r006,platformdirs,command-composition,644927026,final,0,0.0,False,False,False,False,0,0,0,1,52,35,False
+Repository-disjoint held-out,tabulate-continued-12,tabulate,multi-file-edit,269805307,baseline,0,0.0,False,False,False,False,0,0,0,1,35,93,False
+Repository-disjoint held-out,tabulate-continued-12,tabulate,multi-file-edit,269805307,final,0,0.0,False,False,False,False,0,0,0,1,35,93,False
+Repository-disjoint held-out,tabulate-continued-12,tabulate,multi-file-edit,1321537753,baseline,0,0.5,False,False,False,False,0,0,1,0,133,384,False
+Repository-disjoint held-out,tabulate-continued-12,tabulate,multi-file-edit,1321537753,final,0,0.0,False,False,False,False,0,2,2,0,194,717,False
+Repository-disjoint held-out,tabulate-native-02,tabulate,heterogeneous-retrieval,471238097,baseline,0,0.5,False,False,False,False,0,0,0,0,0,90,False
+Repository-disjoint held-out,tabulate-native-02,tabulate,heterogeneous-retrieval,471238097,final,0,0.0,False,False,False,False,1,0,0,0,0,100,False
+Repository-disjoint held-out,tabulate-native-02,tabulate,heterogeneous-retrieval,508013287,baseline,1,1.0,True,False,False,False,0,0,0,0,0,165,False
+Repository-disjoint held-out,tabulate-native-02,tabulate,heterogeneous-retrieval,508013287,final,1,1.0,True,False,False,False,0,0,0,0,0,165,False
+Repository-disjoint held-out,tabulate-native-03,tabulate,independent-retrieval,253388463,baseline,1,1.0,True,False,False,False,0,0,0,0,0,184,False
+Repository-disjoint held-out,tabulate-native-03,tabulate,independent-retrieval,253388463,final,0,0.5,False,False,False,False,0,0,0,1,0,184,False
+Repository-disjoint held-out,tabulate-native-03,tabulate,independent-retrieval,1948184679,baseline,1,1.0,False,True,False,False,0,0,0,0,0,92,False
+Repository-disjoint held-out,tabulate-native-03,tabulate,independent-retrieval,1948184679,final,1,1.0,False,True,False,False,0,0,0,0,0,92,False
+Repository-disjoint held-out,tabulate-native-07,tabulate,necessary-sequential,916696446,baseline,1,1.0,False,False,True,False,0,0,0,0,265,84,False
+Repository-disjoint held-out,tabulate-native-07,tabulate,necessary-sequential,916696446,final,0,0.0,False,False,False,False,0,0,0,1,196,87,False
+Repository-disjoint held-out,tabulate-native-07,tabulate,necessary-sequential,1178557266,baseline,0,0.0,False,False,False,False,0,0,0,1,210,87,False
+Repository-disjoint held-out,tabulate-native-07,tabulate,necessary-sequential,1178557266,final,1,1.0,False,False,True,False,0,0,0,0,288,84,False
+Repository-disjoint held-out,tabulate-native-13,tabulate,multi-file-edit,329820991,baseline,0,0.5,False,False,False,False,0,0,1,0,182,296,False
+Repository-disjoint held-out,tabulate-native-13,tabulate,multi-file-edit,329820991,final,0,0.5,False,False,False,False,0,2,1,0,0,681,False
+Repository-disjoint held-out,tabulate-native-13,tabulate,multi-file-edit,1456738068,baseline,0,0.0,False,False,False,False,0,0,1,0,232,89,False
+Repository-disjoint held-out,tabulate-native-13,tabulate,multi-file-edit,1456738068,final,0,0.5,False,False,False,False,0,2,1,0,130,749,False
+Development validation,cachetools-r011,cachetools,heterogeneous-retrieval,1066301718,baseline,0,0.0,False,False,False,False,0,0,1,0,31,40,False
+Development validation,cachetools-r011,cachetools,heterogeneous-retrieval,1066301718,final,0,0.0,False,False,False,False,0,0,1,0,38,40,False
+Development validation,cachetools-r011,cachetools,heterogeneous-retrieval,1192400042,baseline,0,0.0,False,False,False,False,0,0,1,0,37,40,False
+Development validation,cachetools-r011,cachetools,heterogeneous-retrieval,1192400042,final,0,0.0,False,False,False,False,0,0,0,1,25,40,False
+Development validation,dotenv-r017,dotenv,same-file-consolidation,100988174,baseline,0,0.0,False,False,False,False,0,0,0,1,521,28,False
+Development validation,dotenv-r017,dotenv,same-file-consolidation,100988174,final,0,0.5,False,False,False,False,0,0,0,0,391,182,False
+Development validation,dotenv-r017,dotenv,same-file-consolidation,1517909898,baseline,0,0.0,False,False,False,False,0,0,0,1,44,39,False
+Development validation,dotenv-r017,dotenv,same-file-consolidation,1517909898,final,0,0.0,False,False,False,False,0,0,0,1,289,81,False
+Development validation,itsdangerous-r019,itsdangerous,mixed-implementation-retrieval,768707325,baseline,0,0.5,False,False,False,False,0,0,0,0,0,176,False
+Development validation,itsdangerous-r019,itsdangerous,mixed-implementation-retrieval,768707325,final,0,0.5,False,False,False,False,0,0,0,0,0,176,False
+Development validation,itsdangerous-r019,itsdangerous,mixed-implementation-retrieval,969170133,baseline,0,0.5,False,False,False,False,0,0,0,0,0,176,False
+Development validation,itsdangerous-r019,itsdangerous,mixed-implementation-retrieval,969170133,final,0,0.5,False,False,False,False,0,0,0,0,0,176,False
+Development validation,packaging-r025,packaging,multi-file-edit,262123429,baseline,0,0.0,False,False,False,False,1,0,0,0,60,169,False
+Development validation,packaging-r025,packaging,multi-file-edit,262123429,final,0,0.0,False,False,False,False,0,0,0,1,53,39,False
+Development validation,packaging-r025,packaging,multi-file-edit,1269927978,baseline,0,0.0,False,False,False,False,0,0,0,1,43,36,False
+Development validation,packaging-r025,packaging,multi-file-edit,1269927978,final,0,0.5,False,False,False,False,0,0,0,0,90,181,False
+Development validation,pathspec-r014,pathspec,command-composition,849720015,baseline,0,0.0,False,False,False,False,0,0,0,1,0,37,False
+Development validation,pathspec-r014,pathspec,command-composition,849720015,final,0,0.0,False,False,False,False,0,0,0,1,0,37,False
+Development validation,pathspec-r014,pathspec,command-composition,1639259161,baseline,0,0.0,False,False,False,False,0,0,0,1,0,42,False
+Development validation,pathspec-r014,pathspec,command-composition,1639259161,final,0,0.5,False,False,False,False,0,0,0,0,0,30,False
+Development validation,tomli-w-r008,tomli-w,command-composition,210718800,baseline,0,0.0,False,False,False,False,0,0,0,2,13,83,False
+Development validation,tomli-w-r008,tomli-w,command-composition,210718800,final,0,0.0,False,False,False,False,0,0,0,1,12,46,False
+Development validation,tomli-w-r008,tomli-w,command-composition,1235334308,baseline,0,0.0,False,False,False,False,0,0,0,2,606,179,False
+Development validation,tomli-w-r008,tomli-w,command-composition,1235334308,final,0,0.0,False,False,False,False,0,0,0,1,730,44,False
+Unseen Preview Store fixture,fixture-preview-store-api-memory-schema,fixture-preview-store,mixed-implementation-retrieval,1211662999,baseline,0,0.0,False,False,False,False,1,0,0,0,117,61,False
+Unseen Preview Store fixture,fixture-preview-store-api-memory-schema,fixture-preview-store,mixed-implementation-retrieval,1211662999,final,0,0.3333333333333333,False,False,False,False,0,0,0,0,31,39,False
+Unseen Preview Store fixture,fixture-preview-store-api-memory-schema,fixture-preview-store,mixed-implementation-retrieval,1274637153,baseline,0,0.0,False,False,False,False,1,0,0,0,65,75,False
+Unseen Preview Store fixture,fixture-preview-store-api-memory-schema,fixture-preview-store,mixed-implementation-retrieval,1274637153,final,0,0.3333333333333333,False,False,False,False,0,0,0,1,24,79,False
+Unseen Preview Store fixture,fixture-preview-store-memory-catalog,fixture-preview-store,mixed-implementation-retrieval,762617721,baseline,0,0.5,False,False,False,False,0,0,0,1,78,79,False
+Unseen Preview Store fixture,fixture-preview-store-memory-catalog,fixture-preview-store,mixed-implementation-retrieval,762617721,final,0,0.0,False,False,False,False,1,0,0,0,121,64,False
+Unseen Preview Store fixture,fixture-preview-store-memory-catalog,fixture-preview-store,mixed-implementation-retrieval,1783114907,baseline,0,0.5,False,False,False,False,0,0,0,0,28,40,False
+Unseen Preview Store fixture,fixture-preview-store-memory-catalog,fixture-preview-store,mixed-implementation-retrieval,1783114907,final,0,0.0,False,False,False,False,1,0,0,0,29,67,False

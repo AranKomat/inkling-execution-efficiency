@@ -29,9 +29,12 @@ from binary_reward import EXCLUDED, binary_grade
 
 OUT = HERE/"binary-results"
 CAP = 12.0
-RESERVE = .55
+RESERVE = .35
+PRIOR_PREFLIGHT = .0886
+PAIR_GB_BOUND = 40
 MAX_OUTPUT = 2304
-TTL = 14*86400
+TTL = 2*86400
+FINAL_TTL = 7*86400
 WAIT = 260
 INIT = 18441
 EVAL_DRAWS = 2
@@ -44,14 +47,18 @@ METRICS = ("binary", "coverage", "native_multi", "valid_batch", "single_call_com
            "action_tokens", "other_generated_tokens", "truncated", "parse_error")
 
 class Budget:
-    def __init__(self):
+    def __init__(self,storage_rate=0):
+        self.storage_rate=storage_rate
         self.path=OUT/"ledger.json"
         if self.path.exists():
             raise RuntimeError("A paid run already has a ledger. Inspect its status before retrying.")
         self.entries={}
 
+    def storage(self,seconds):
+        return self.storage_rate * PAIR_GB_BOUND * seconds / (30*86400)
+
     def total(self):
-        return sum(row.get("actual",row["maximum"]) for row in self.entries.values())
+        return PRIOR_PREFLIGHT+sum(row.get("actual",row["maximum"]) for row in self.entries.values())
 
     def can(self, charge, future=0):
         return self.total()+charge+future+RESERVE <= CAP
@@ -305,20 +312,24 @@ def billing(service):
     fetch_billing(service.holder.get_session_id())
 
 def train_experiment(groups, eval_states, config):
-    budget=Budget()
     storage=tinker.AdminClient().get_current_checkpoint_storage_usage().result(timeout=45)
     rate=storage.effective_rate_usd_per_gigabyte_month
     dump(OUT/"storage-rate.json",{"rate_per_gb_month":rate})
-    if rate != 0:
-        raise RuntimeError("Checkpoint storage is priced; recompute the pilot ceiling before launch")
+    if rate is None or not 0<=rate<=.10:
+        raise RuntimeError("Unpriced or higher-than-expected checkpoint storage")
+    budget=Budget(rate)
+    final_extension=budget.storage(FINAL_TTL-TTL)
+    per_checkpoint=budget.storage(TTL)
     flat_train=[s for g in groups for s in g]
-    eval_reserve=cost_samples(eval_states+flat_train,EVAL_DRAWS)
+    eval_reserve=cost_samples(eval_states+flat_train,EVAL_DRAWS)+final_extension
     svc=tinker.ServiceClient(display_name="inkling-local-binary-pilot",
                              user_metadata={"experiment":"inkling-local-binary-pilot"})
     train=svc.create_lora_training_client(SMALL,rank=16,seed=INIT,
           train_attn=True,train_mlp=True,train_unembed=False).result(timeout=WAIT)
+    budget.start("storage-checkpoint-00",per_checkpoint,eval_reserve)
     path=checkpoint(train,0)
     dump(OUT/"run.json",dict(config,session_id=svc.holder.get_session_id(),eval_reserve=eval_reserve,
+                   storage_rate=rate,storage_assumed_pair_gb=PAIR_GB_BOUND,
                    initial_cost_superbound=cost_samples(flat_train,DRAW_GROUP)+cost_train(flat_train)))
     step=0
     attempted=0
@@ -336,7 +347,7 @@ def train_experiment(groups, eval_states, config):
                 proposed=wave+[batch]
                 states=[state for g in proposed for state in g]
                 remaining=eval_reserve+(0 if initial_eval_done else cost_samples(eval_states,EVAL_DRAWS))
-                if budget.can(cost_samples(states,DRAW_GROUP)+cost_train(states),remaining):
+                if budget.can(cost_samples(states,DRAW_GROUP)+cost_train(states)+len(proposed)*per_checkpoint,remaining):
                     wave=proposed
             if not wave:
                 end_reason="next frozen-sampler wave would exceed the budget with the final evaluation reserved"
@@ -345,7 +356,7 @@ def train_experiment(groups, eval_states, config):
                 raise RuntimeError("First native preflight must include all twelve scheduled states")
             sampler=train.save_weights_and_get_sampling_client(record_stability_info=True).result(timeout=WAIT)
             prepared=[state for g in wave for state in g]
-            reserve=eval_reserve+cost_train(prepared)+(0 if initial_eval_done else cost_samples(eval_states,EVAL_DRAWS))
+            reserve=eval_reserve+cost_train(prepared)+len(wave)*per_checkpoint+(0 if initial_eval_done else cost_samples(eval_states,EVAL_DRAWS))
             generation=84000 if epoch==1 else 90000+100*epoch
             samples=sample_phase(budget,f"epoch-{epoch:02}-rollouts",sampler,prepared,DRAW_GROUP,generation,reserve)
             overview=summarize_groups(prepared,samples)
@@ -363,7 +374,7 @@ def train_experiment(groups, eval_states, config):
             if not initial_eval_done:
                 base=svc.create_sampling_client(model_path=path).result(timeout=WAIT)
                 sample_phase(budget,"baseline-held-dev",base,eval_states,EVAL_DRAWS,84000,
-                             eval_reserve+cost_train(prepared))
+                             eval_reserve+cost_train(prepared)+len(wave)*per_checkpoint)
                 initial_eval_done=True
             for batch in wave:
                 attempted+=1
@@ -380,26 +391,42 @@ def train_experiment(groups, eval_states, config):
                 datums=[mask_and_datum(s[2],r,a) for s,r,a in entries]
                 count=sum(len(s[2])+len(r["sampled"])-1 for s,r,a in entries)
                 key=f"train-update-{step+1:02}"
-                budget.start(key,rate_train(count),eval_reserve)
+                budget.start(key,rate_train(count),eval_reserve+per_checkpoint)
                 fwd=train.forward_backward(datums,loss_fn="stable_reinforce",
                                            loss_fn_config=config["loss_config"]).result(timeout=WAIT)
-                info.update(training_tokens=count,forward=fwd.metrics,
-                            divergence=divergence(entries,fwd.loss_fn_outputs))
+                try:
+                    drift=divergence(entries,fwd.loss_fn_outputs)
+                except (ValueError,TypeError,AttributeError) as error:
+                    drift={"diagnostic_error":str(error)[:180]}
+                info.update(training_tokens=count,forward=fwd.metrics,divergence=drift)
+                budget.end(key,rate_train(count))
                 dump(record,info)
                 optim=train.optim_step(types.AdamParams(**config["adam"])).result(timeout=WAIT)
                 step+=1
                 n_update+=1
-                path=checkpoint(train,step)
                 used.extend(passed_groups)
                 info.update(optimizer_steps=1,step=step,optimizer=optim.metrics,
                             expenditure_total=budget.total())
                 dump(record,info)
+                budget.start(f"storage-checkpoint-{step:02}",per_checkpoint,eval_reserve)
+                path=checkpoint(train,step)
                 print("Optimizer",step,"active groups",len(passed_groups),
                       "metrics",optim.metrics,flush=True)
             if not n_update:
                 end_reason="no update in the most recent native wave"
                 break
         if step:
+            budget.start("storage-final-extension",final_extension,eval_reserve-final_extension)
+            saved=load(OUT/f"checkpoint-{step:02}.json")
+            rest=svc.create_rest_client()
+            retention_error=None
+            try:
+                for uri in saved.values():
+                    rest.set_checkpoint_ttl_from_tinker_path(uri,FINAL_TTL).result(timeout=WAIT)
+            except Exception as e:
+                retention_error=f"{type(e).__name__}: {str(e)[:150]}"
+            dump(OUT/"final-retention.json",{"step":step,"ttl_seconds":FINAL_TTL,
+                       "intermediate_ttl_seconds":TTL,"error":retention_error})
             current=svc.create_sampling_client(model_path=path).result(timeout=WAIT)
             sample_phase(budget,f"final-{step:02}-held-dev",current,eval_states,EVAL_DRAWS,84000,
                          cost_samples(flat_train,EVAL_DRAWS))
@@ -408,6 +435,11 @@ def train_experiment(groups, eval_states, config):
                                     trained_state_ids=sorted(set(used)),metered_usd=budget.total(),
                                     evaluation_completed=bool(step)))
     finally:
+        try:
+            inventory=svc.create_rest_client().list_checkpoints(train.model_id).result(timeout=45)
+            dump(OUT/"checkpoint-inventory.json",inventory.model_dump(mode="json"))
+        except Exception as e:
+            print("Checkpoint inventory unavailable",type(e).__name__,str(e)[:150],flush=True)
         try:
             billing(svc)
         except Exception as e:
@@ -462,7 +494,8 @@ def main():
     assert len(held)==25 and len(dev)==6 and len(groups)==3
     train_states=[s for group in groups for s in group]
     assert len(train_states)==12 and not EXCLUDED & {s[0]["id"] for s in train_states}
-    validation=[prepare(idx[k],prompt) for k in held+dev]
+    extra=["fixture-preview-store-memory-catalog","fixture-preview-store-api-memory-schema"]
+    validation=[prepare(idx[k],prompt) for k in held+dev+extra]
     assert {s[0]["repository"] for s in train_states}.isdisjoint(s[0]["repository"] for s in validation)
     validation=audit(groups,validation)
     config=dict(model=SMALL,rank=16,attention=True,mlp=True,unembedding=False,seed=INIT,
@@ -471,7 +504,8 @@ def main():
                 eval_draws=EVAL_DRAWS,rollouts_per_problem=DRAW_GROUP,maximum_updates=MAX_UPDATES,
                 loss="stable_reinforce",loss_config=plan["loss_config"],adam={
                     k:v for k,v in plan["optimizer"].items() if k!="name"},
-                reward="binary semantic local correctness",ttl_seconds=TTL)
+                reward="binary semantic local correctness",ttl_seconds=TTL,final_ttl_seconds=FINAL_TTL,
+                existing_paid_plan_charges_excluded=True,prior_screening_preflight_in_cap=PRIOR_PREFLIGHT)
     dump(OUT/"prepared.json",dict(config,validation=[s[0]["id"] for s in validation],
                     groups=[[s[0]["id"] for s in g] for g in groups],
                     input_train={s[0]["id"]:len(s[2]) for s in train_states},

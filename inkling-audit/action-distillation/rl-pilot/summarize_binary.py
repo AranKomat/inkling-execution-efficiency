@@ -44,7 +44,7 @@ def main():
     outcome=load(OUT/"outcome.json") if (OUT/"outcome.json").exists() else {}
     ledger=load(OUT/"ledger.json") if (OUT/"ledger.json").exists() else {}
     billing=load(OUT/"billing.json") if (OUT/"billing.json").exists() else {}
-    worker=load(HERE/"binary-worker.json")
+    worker=load(HERE/("paid-worker.json" if (HERE/"paid-worker.json").exists() else "binary-worker.json"))
     audits=load(OUT/"validator-audit.json")
     failed=[r["id"] for r in audits["rows"] if not r["gold"]["binary"] or any(r["omission_passes"])]
     pre=read_phase("epoch-01-rollouts")
@@ -58,10 +58,11 @@ def main():
     baseline=read_phase("baseline-held-dev")
     matched_train=cross([r for r in pre if r["id"] in train_ids],later_train)
     matched_other_train=cross([r for r in pre if r["id"] not in train_ids],later_train)
-    fixed_dev={r["id"] for r in baseline if r["split"]=="development"}
+    fixture_ids={r["id"] for r in baseline if r["repository"].startswith("fixture-")}
+    fixed_dev={r["id"] for r in baseline if r["split"]=="development" and r["id"] not in fixture_ids}
     matched_held=cross([r for r in baseline if r["split"]=="held-out"],later_held)
     matched_dev=cross([r for r in baseline if r["id"] in fixed_dev],later_held)
-    matched_fixture=cross(read_phase("supplement-baseline"),read_phase("supplement-final"))
+    matched_fixture=cross([r for r in baseline if r["id"] in fixture_ids],later_held)
     rows=[("Actually trained",matched_train),("Scheduled, never updated",matched_other_train),
           ("Repository-disjoint held-out",matched_held),("Development validation",matched_dev),
           ("Unseen Preview Store fixture",matched_fixture)]
@@ -70,7 +71,14 @@ def main():
              "premature_continue","invalid","conflicts","redundant","uncredited","reasoning_tokens",
              "action_tokens","truncated"]
     meter=sum(x.get("actual",x["maximum"]) for x in ledger.values())
-    actual_inference=sum(x.get("actual",0) for key,x in ledger.items() if not key.startswith("train-update"))
+    actual_inference=sum(x.get("actual",0) for key,x in ledger.items()
+                         if not key.startswith(("train-update","storage-")))
+    reserved_storage=sum(x.get("actual",x["maximum"]) for key,x in ledger.items()
+                         if key.startswith("storage-"))
+    prior=record.get("prior_screening_preflight_in_cap",0)
+    inventory=load(OUT/"checkpoint-inventory.json") if (OUT/"checkpoint-inventory.json").exists() else {}
+    storage_checkpoints=inventory.get("checkpoints",[])
+    size_gb=sum((c["size_bytes"] or 0)/1e9 for c in storage_checkpoints)
     actual_training=sum(x["maximum"] for key,x in ledger.items() if key.startswith("train-update"))
     est_10_rate_card=(record["first_wave_cold_usd"]*10/3+record["matched_eval_cold_usd"]+
                       record["infra_storage_reserve"])
@@ -97,7 +105,7 @@ def main():
     ]
     lines += [f"| {g['id']} | {sum(g['rewards'])} | {len(g['rewards'])} | {g['unique_suffixes']} |" for g in first_stats]
     if pre:
-        lines += ["",f"The first native preflight retained {len(pre)} samples, with {sum(r['truncated'] for r in pre)} output truncations and {sum(bool(r['parse_error']) for r in pre)} decoding failures. It found {sum(g['variance']>0 for g in first_stats)} informative groups."]
+        lines += ["",f"The first native preflight retained {len(pre)} samples, with {sum(r['truncated'] for r in pre)} truncated and {sum(bool(r['parse_error']) for r in pre)} with decoding errors. It found {sum(g['variance']>0 for g in first_stats)} informative groups."]
     if first_stats:
         lookup={g["id"]:sum(g["rewards"]) for g in first_stats}
         retrieval=sum(g["variance"]>0 and g["category"] in
@@ -109,14 +117,21 @@ def main():
                   f"and mixed editing/retrieval passed {lookup['fixture-slate-routes-zone-help-and-test-read']}/8. "
                   "The first is a useful native contrast, while the latter two would be flat in this preflight. "
                   "Some distinct seeds returned identical suffixes. All responses remained in the dataset."]
-    lines += ["","## Training","",
-              "| Update | Wave | Informative groups | Trained rollouts | Training tokens | Gradient norm | Mean k3 KL |",
+    wave_files=sorted(OUT.glob("epoch-*-groups.json"))
+    lines += ["", "## Training", "",
+              "| Wave | Binary passes | Informative groups | Groups sampled |", "| ---: | ---: | ---: | ---: |"]
+    for i,file in enumerate(wave_files,1):
+        wave=load(file)
+        wins=sum(sum(g["rewards"]) for g in wave)
+        draws=sum(len(g["rewards"]) for g in wave)
+        lines.append(f"| {i} | {wins}/{draws} | {sum(g['variance']>0 for g in wave)} | {len(wave)} |")
+    lines += ["", "| Update | Wave | Informative groups | Trained rollouts | Training tokens | Unclipped gradient L2 | Mean k3 KL |",
               "| ---: | ---: | ---: | ---: | ---: | ---: | ---: |"]
     public_updates=[]
     for a in updates:
-        grad=next((v for k,v in a.get("optimizer",{}).items() if ("grad" in k and "norm" in k)),None)
+        grad=next((v for k,v in a.get("optimizer",{}).items() if ("grad" in k and ("norm" in k or "l2" in k))),None)
         kl=a.get("divergence",{}).get("k3_kl")
-        lines.append(f"| {a['step']} | {a['epoch']} | {a['informative']}/4 | {a['datums']} | {a.get('training_tokens',0):,} | {grad if grad is not None else '—'} | {format(kl,'.5g') if kl is not None else '—'} |")
+        lines.append(f"| {a['step']} | {a['epoch']} | {a['informative']}/4 | {a['datums']} | {a.get('training_tokens',0):,} | {round(grad,3) if grad is not None else '—'} | {format(kl,'.5g') if kl is not None else '—'} |")
         public_updates.append(a)
     training_state=("Each completed update saved a training-state and sampler checkpoint. The raw artifacts retain reward vectors, mean-centered advantages, token usage, and provider metrics."
                     if updates else "The provider rejected training-client creation, so no weights changed and no new checkpoints were saved. The base-only preflight cannot establish that the backend accepts a StableReinforce training request.")
@@ -142,6 +157,12 @@ def main():
                     w.writerow([name,record_["id"],record_["repository"],record_["category"],
                                 record_["seed"],condition]+[record_.get(k,0) for k in metrics])
     changes=[(b,a) for b,a in matched_held+matched_dev+matched_train if b["binary"]!=a["binary"]]
+    lines += ["","| Outcome per final response | Held-out baseline | Held-out final |",
+              "| --- | ---: | ---: |"]
+    if matched_held:
+        for metric in metrics:
+            vals=[statistics.mean(p[i].get(metric,0) for p in matched_held) for i in (0,1)]
+            lines.append(f"| {metric.replace('_',' ')} | {vals[0]:.3f} | {vals[1]:.3f} |")
     lines += ["","### Representative changes",""]
     for gain in (True,False):
         candidates=[(b,a) for b,a in changes if (a["binary"]>b["binary"])==gain]
@@ -155,25 +176,29 @@ def main():
     events=len(billing.get("events",[]))
     gross=billing.get("gross_provider_estimate") if events else None
     lines += ["","## Expenditure","",
-              f"Recorded rate-card estimate or unresolved reservations total **${meter:.4f}** for Tinker, plus **${infra:.4f}** for estimated DigitalOcean runtime. Sampling accounts for ${actual_inference:.4f} and training reservations account for ${actual_training:.4f}.",
+              f"Recorded rate-card estimate and unresolved reservations total **${meter:.4f}** for this run, plus **${infra:.4f}** for estimated DigitalOcean runtime and **${prior:.4f}** for the preceding base-only preflight. Sampling accounts for ${actual_inference:.4f}, training accounts for ${actual_training:.4f}, and up to ${reserved_storage:.4f} is reserved for the new checkpoints. Legacy checkpoint storage is outside the incremental pilot accounting.",
               f"The in-window billing response contained {events} session events"+(f" totaling ${gross:.4f} in estimated gross usage." if gross is not None else ".")
               +" Provider billing can lag and is separate from a settled invoice.","",
               "Scheduled training states, real held-out states and fixture variants remain separate. Small per-state sample counts make isolated gains exploratory. The public snapshot omits raw provider payloads, session identifiers, checkpoint paths, and credentials.", ""]
     (HERE/"binary-report.md").write_text("\n".join(lines))
-    if not updates:
+    if not updates and "HTTP 402" in outcome.get("why",""):
         lines += ["## Storage blocker and next decision","",
                   f"Tinker reported a zero effective storage rate and 124.16 GB across eight existing checkpoint objects. The free-plan creation limit is 100 GB or 100 checkpoints. Creating a training client returned HTTP 402. Existing checkpoints were preserved and the account storage plan was kept unchanged.",
                   f"The published paid rate of $0.10 per GB-month would apply to the entire stored inventory. At the provider's reported size this is about $12.42 per month for the existing objects alone. The cold-cache native projection is about ${est_8_rate_card:.2f} for eight updates and ${est_10_rate_card:.2f} for ten before paid storage and actual reward filtering. The ledger admits only waves that leave room for the final matched evaluation. [Tinker checkpoint storage](https://tinker-docs.thinkingmachines.ai/administration/checkpoint-storage-pricing/) · [Tinker model rates](https://tinker-docs.thinkingmachines.ai/tinker/models/models_and_pricing/)",
                   "After resolving storage access, collect fresh native rollouts in the training session. Provenance in this base-only preflight belongs to a separate session. These results diagnose base-policy exploration and cannot be used to update the new learner.",""]
         (HERE/"binary-report.md").write_text("\n".join(lines))
+    if updates:
+        lines += [f"Tinker listed {len(storage_checkpoints)} saved artifacts totaling {size_gb:.2f} decimal GB. The intended retention is 48 hours for intermediate checkpoint pairs and seven days for the final pair.", ""]
+        (HERE/"binary-report.md").write_text("\n".join(lines))
     public=dict(configuration={k:v for k,v in record.items() if k!="validation"},
                 evaluation_ids=record["validation"],native_preflight=first_stats,
                 updates=public_updates,outcome=outcome,
                 spending=dict(rate_card_tinker=meter,estimated_infrastructure=infra,
-                              provider_events=events,provider_estimated_gross=gross),
+                              provider_events=events,provider_estimated_gross=gross,prior_preflight=prior,
+                              new_checkpoint_storage_reserved=reserved_storage),
                 checkpoints=sum(1 for _ in OUT.glob("checkpoint-*.json")))
     (HERE/"binary-public-metrics.json").write_text(json.dumps(public,indent=2)+"\n")
-    print(n,len(pre),len(matched_train),len(matched_held),len(matched_dev),round(meter+infra,4))
+    print(n,len(pre),len(matched_train),len(matched_held),len(matched_dev),round(meter+infra+prior,4))
 
 
 if __name__=="__main__":
