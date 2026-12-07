@@ -11,6 +11,7 @@ Experiments on how Inkling 2 Small schedules tool calls, manages context, and ve
 | Real-repository decision harvest | The reviewed corpus covered 94 states across 18 repositories, split into 69 development and 25 repository-disjoint held-out states. Across eight ordinary draws per state, retrieval and command composition showed more reward variation than mixed implementation and retrieval. |
 | Minimal LoRA SFT | Full action-suffix supervision raised held-out operation coverage from 61.1% to 72.2%. Valid batches increased from 2/12 to 3/12, and conflicting calls increased from two to six. The experiment used 17 training examples and nine repository-disjoint validation examples. |
 | Binary-reward RL | Nine StableReinforce updates improved matched passes on trained decisions from 7/16 to 14/16. Repository-disjoint passes went from 10/48 to 11/48, with six versus fourteen conflicting calls. |
+| Mini free-tier feasibility | The 128-rollout stage sustained 163 rollouts/minute. Three disposable StableReinforce updates and an updated-sampler check completed. None of the screened implementation states passed. |
 
 ## Reports and artifacts
 
@@ -18,6 +19,7 @@ Experiments on how Inkling 2 Small schedules tool calls, manages context, and ve
 - [V3 vs. V3.1 next-action study](inkling-audit/next-action-v3.1/report.md), [native and system JSON demonstrations](inkling-audit/action-distillation/few-shot/README.md), and the [few-shot comparison](inkling-audit/action-distillation/few-shot/experiment/report.md).
 - [Continuation probability analysis](inkling-audit/action-distillation/continuation/report.md), [exploration diagnostics](inkling-audit/action-distillation/exploration/report.md), and the [trajectory harvest](inkling-audit/action-distillation/harvest/report.md). The [corpus inventory](results/harvest-inventory.json) records sources, revisions, licenses and split sizes.
 - [Action SFT results](inkling-audit/action-distillation/minimal-sft/report.md), [aggregate metrics](results/sft-aggregate.json), the [original RL pilot plan](reports/rl-pilot-plan.md), the [difficulty-selected curriculum](inkling-audit/action-distillation/curriculum/report.md), and the [nine-update binary RL pilot](inkling-audit/action-distillation/rl-pilot/trained-pilot-report.md).
+- [Mini free-tier throughput and RL feasibility](inkling-audit/action-distillation/rl-pilot/mini-report.md).
 - [Earlier MBABench pilot](reports/finance-mba-pilot.md) and [aggregate Atlas Finance and MBABench results](results/finance-aggregate.json). These are separate finance evaluations. The Atlas initial grades and Terra regrade come from different recorded cohorts and should be read separately. The MBA hard archive counts recorded rows, including a dependency-diagnostic outcome.
 
 ## Reproduce the public checks

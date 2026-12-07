@@ -1,0 +1,1986 @@
+{
+  "setup": {
+    "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+    "max_output": 2304,
+    "effort": 0.7,
+    "temperature": 0.7,
+    "rank": 16,
+    "optimizer": {
+      "learning_rate": 4e-05,
+      "beta1": 0.9,
+      "beta2": 0.95,
+      "eps": 1e-08,
+      "weight_decay": 0.0,
+      "grad_clip_norm": 1.0
+    },
+    "loss_config": {
+      "kl_coeff": 0.01,
+      "kl_estimator": "k3"
+    },
+    "rejected": [],
+    "cases": [
+      {
+        "id": "click-native-03",
+        "repo": "click",
+        "category": "independent-retrieval",
+        "split": "development",
+        "tokens": 7309,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null
+      },
+      {
+        "id": "humanize-native-01",
+        "repo": "humanize",
+        "category": "necessary-sequential",
+        "split": "development",
+        "tokens": 6850,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null
+      },
+      {
+        "id": "fixture-slate-routes-zone-help-and-test-read",
+        "repo": "fixture-slate-routes",
+        "category": "mixed-implementation-retrieval",
+        "split": "development",
+        "tokens": 8777,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null
+      },
+      {
+        "id": "fixture-slate-routes-cli-help-and-csv-header",
+        "repo": "fixture-slate-routes",
+        "category": "multi-file-edit",
+        "split": "development",
+        "tokens": 9060,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null
+      },
+      {
+        "id": "fixture-handoff-clock-help-format",
+        "repo": "fixture-handoff-clock",
+        "category": "same-file-consolidation",
+        "split": "development",
+        "tokens": 9042,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null
+      },
+      {
+        "id": "iniconfig-r007",
+        "repo": "iniconfig",
+        "category": "heterogeneous-retrieval",
+        "split": "development",
+        "tokens": 15021,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null
+      },
+      {
+        "id": "tomli-w-r015",
+        "repo": "tomli-w",
+        "category": "same-file-consolidation",
+        "split": "development",
+        "tokens": 21916,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null
+      },
+      {
+        "id": "tabulate-continued-12",
+        "repo": "tabulate",
+        "category": "multi-file-edit",
+        "split": "held-out",
+        "tokens": 23091,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null
+      },
+      {
+        "id": "pluggy-r003",
+        "repo": "pluggy",
+        "category": "command-composition",
+        "split": "development",
+        "tokens": 8567,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null
+      },
+      {
+        "id": "pluggy-r004",
+        "repo": "pluggy",
+        "category": "command-composition",
+        "split": "development",
+        "tokens": 9879,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null
+      },
+      {
+        "id": "more-itertools-native-03",
+        "repo": "more-itertools",
+        "category": "independent-retrieval",
+        "split": "development",
+        "tokens": 10355,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null
+      },
+      {
+        "id": "more-itertools-native-04",
+        "repo": "more-itertools",
+        "category": "independent-retrieval",
+        "split": "development",
+        "tokens": 25301,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null
+      },
+      {
+        "id": "prettytable-native-02",
+        "repo": "prettytable",
+        "category": "necessary-sequential",
+        "split": "development",
+        "tokens": 7771,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null
+      },
+      {
+        "id": "dotenv-r017",
+        "repo": "dotenv",
+        "category": "same-file-consolidation",
+        "split": "development",
+        "tokens": 24390,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null
+      },
+      {
+        "id": "narrow-pluggy-r015",
+        "repo": "pluggy",
+        "category": "mixed-implementation-retrieval",
+        "split": "development",
+        "tokens": 23506,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null
+      },
+      {
+        "id": "pathspec-r014",
+        "repo": "pathspec",
+        "category": "command-composition",
+        "split": "development",
+        "tokens": 23686,
+        "draws": 0,
+        "wins": 0,
+        "unique": 0,
+        "coverage": null,
+        "four": {
+          "groups": 0,
+          "informative": 0
+        },
+        "eight": {
+          "groups": 0,
+          "informative": 0
+        },
+        "variance": null
+      }
+    ],
+    "cited_documents": [
+      "https://thinkingmachines.ai/tinker/pricing/",
+      "https://tinker-docs.thinkingmachines.ai/tinker/session-metrics/",
+      "https://tinker-docs.thinkingmachines.ai/administration/checkpoint-storage-pricing/"
+    ],
+    "frozen_prompt_sha256": "d6616b761bb5e17cb6381129a5781034e82cb8cc624a386aa4df935cb059585a"
+  },
+  "outcome": {
+    "why": "completed requested free-tier probe",
+    "steps": 3,
+    "phases": [
+      {
+        "label": "sampling-016",
+        "planned": 16,
+        "completed": 16,
+        "concurrency": 4,
+        "sampling_seconds": 15.205992161000012,
+        "grading_wall_seconds": 1.7555311760000052,
+        "per_rollout_grade_seconds": 0.18971441549999213,
+        "rollouts_per_minute": 63.13300637246062,
+        "prompt_tokens": 202132,
+        "cache_tokens": 131200,
+        "uncached_tokens": 70932,
+        "output": 2648,
+        "output_per_wall_second": 174.14187591070387,
+        "p50": 2.509889076999997,
+        "p95": 4.284897345750004,
+        "p99": 5.270284566750005,
+        "admission_wait_p95": 7.875260487749998,
+        "context_buckets": {
+          "around 10K": {
+            "n": 8,
+            "prompt_min": 8777,
+            "prompt_max": 15021,
+            "median_seconds": 2.509889076999997,
+            "p95_seconds": 2.7871722942000035
+          },
+          "around 20\u201325K": {
+            "n": 4,
+            "prompt_min": 21916,
+            "prompt_max": 23091,
+            "median_seconds": 2.8525497830000006,
+            "p95_seconds": 5.177581378800001
+          },
+          "around 7K": {
+            "n": 4,
+            "prompt_min": 6850,
+            "prompt_max": 7309,
+            "median_seconds": 2.430066318499996,
+            "p95_seconds": 3.6857537018999986
+          }
+        },
+        "errors": [],
+        "unique_sequences": 14,
+        "unique_action_shapes": 14,
+        "truncated": 0,
+        "wins": 1
+      },
+      {
+        "label": "sampling-032",
+        "planned": 32,
+        "completed": 32,
+        "concurrency": 8,
+        "sampling_seconds": 11.376512224999999,
+        "grading_wall_seconds": 3.9944085529999995,
+        "per_rollout_grade_seconds": 0.18527139300000783,
+        "rollouts_per_minute": 168.7687721884376,
+        "prompt_tokens": 469042,
+        "cache_tokens": 377472,
+        "uncached_tokens": 91570,
+        "output": 3465,
+        "output_per_wall_second": 304.574893558821,
+        "p50": 2.300692926499991,
+        "p95": 4.321710437900014,
+        "p99": 4.3454693139699945,
+        "admission_wait_p95": 9.115186367900016,
+        "context_buckets": {
+          "around 10K": {
+            "n": 14,
+            "prompt_min": 8567,
+            "prompt_max": 15021,
+            "median_seconds": 2.352013268500002,
+            "p95_seconds": 3.619454437950007
+          },
+          "around 20\u201325K": {
+            "n": 12,
+            "prompt_min": 21916,
+            "prompt_max": 25301,
+            "median_seconds": 2.2562361774999857,
+            "p95_seconds": 4.2733614577499885
+          },
+          "around 7K": {
+            "n": 6,
+            "prompt_min": 6850,
+            "prompt_max": 7771,
+            "median_seconds": 2.3798544634999956,
+            "p95_seconds": 3.8977887170000187
+          }
+        },
+        "errors": [],
+        "unique_sequences": 29,
+        "unique_action_shapes": 28,
+        "truncated": 0,
+        "wins": 2
+      },
+      {
+        "label": "sampling-064",
+        "planned": 64,
+        "completed": 64,
+        "concurrency": 8,
+        "sampling_seconds": 22.200398036999985,
+        "grading_wall_seconds": 7.133493739000016,
+        "per_rollout_grade_seconds": 0.177381795499997,
+        "rollouts_per_minute": 172.96987169329654,
+        "prompt_tokens": 938084,
+        "cache_tokens": 933888,
+        "uncached_tokens": 4196,
+        "output": 8199,
+        "output_per_wall_second": 369.31770260764023,
+        "p50": 2.3700084235000247,
+        "p95": 3.6215431981999995,
+        "p99": 4.956974481770008,
+        "admission_wait_p95": 17.767078068799986,
+        "context_buckets": {
+          "around 10K": {
+            "n": 28,
+            "prompt_min": 8567,
+            "prompt_max": 15021,
+            "median_seconds": 2.418996094999997,
+            "p95_seconds": 3.046339480999992
+          },
+          "around 20\u201325K": {
+            "n": 24,
+            "prompt_min": 21916,
+            "prompt_max": 25301,
+            "median_seconds": 2.3405168544999952,
+            "p95_seconds": 4.490477514300009
+          },
+          "around 7K": {
+            "n": 12,
+            "prompt_min": 6850,
+            "prompt_max": 7771,
+            "median_seconds": 2.3494340715000135,
+            "p95_seconds": 3.0484024577499955
+          }
+        },
+        "errors": [],
+        "unique_sequences": 54,
+        "unique_action_shapes": 48,
+        "truncated": 0,
+        "wins": 7
+      },
+      {
+        "label": "sampling-128",
+        "planned": 128,
+        "completed": 128,
+        "concurrency": 8,
+        "sampling_seconds": 47.06997108999997,
+        "grading_wall_seconds": 14.259545009000021,
+        "per_rollout_grade_seconds": 0.19132337450000136,
+        "rollouts_per_minute": 163.1613494156494,
+        "prompt_tokens": 1876168,
+        "cache_tokens": 1867776,
+        "uncached_tokens": 8392,
+        "output": 16500,
+        "output_per_wall_second": 350.54196163518424,
+        "p50": 2.3185246994999886,
+        "p95": 4.504981644900002,
+        "p99": 7.451226582160029,
+        "admission_wait_p95": 39.048932004549975,
+        "context_buckets": {
+          "around 10K": {
+            "n": 56,
+            "prompt_min": 8567,
+            "prompt_max": 15021,
+            "median_seconds": 2.3136370134999993,
+            "p95_seconds": 3.5714116502500275
+          },
+          "around 20\u201325K": {
+            "n": 48,
+            "prompt_min": 21916,
+            "prompt_max": 25301,
+            "median_seconds": 2.447068583999993,
+            "p95_seconds": 5.411488020149993
+          },
+          "around 7K": {
+            "n": 24,
+            "prompt_min": 6850,
+            "prompt_max": 7771,
+            "median_seconds": 2.241688716500022,
+            "p95_seconds": 2.4880125821000094
+          }
+        },
+        "errors": [],
+        "unique_sequences": 99,
+        "unique_action_shapes": 86,
+        "truncated": 0,
+        "wins": 21
+      }
+    ],
+    "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free"
+  },
+  "screen": [
+    {
+      "id": "click-native-03",
+      "repo": "click",
+      "category": "independent-retrieval",
+      "split": "development",
+      "tokens": 7309,
+      "draws": 16,
+      "wins": 3,
+      "unique": 10,
+      "coverage": 0.59375,
+      "four": {
+        "groups": 4,
+        "informative": 2
+      },
+      "eight": {
+        "groups": 2,
+        "informative": 1
+      },
+      "variance": 0.15234375
+    },
+    {
+      "id": "humanize-native-01",
+      "repo": "humanize",
+      "category": "necessary-sequential",
+      "split": "development",
+      "tokens": 6850,
+      "draws": 16,
+      "wins": 0,
+      "unique": 12,
+      "coverage": 0.0,
+      "four": {
+        "groups": 4,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 2,
+        "informative": 0
+      },
+      "variance": 0
+    },
+    {
+      "id": "fixture-slate-routes-zone-help-and-test-read",
+      "repo": "fixture-slate-routes",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "tokens": 8777,
+      "draws": 16,
+      "wins": 0,
+      "unique": 2,
+      "coverage": 0.5,
+      "four": {
+        "groups": 4,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 2,
+        "informative": 0
+      },
+      "variance": 0
+    },
+    {
+      "id": "fixture-slate-routes-cli-help-and-csv-header",
+      "repo": "fixture-slate-routes",
+      "category": "multi-file-edit",
+      "split": "development",
+      "tokens": 9060,
+      "draws": 16,
+      "wins": 0,
+      "unique": 16,
+      "coverage": 0.0,
+      "four": {
+        "groups": 4,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 2,
+        "informative": 0
+      },
+      "variance": 0
+    },
+    {
+      "id": "fixture-handoff-clock-help-format",
+      "repo": "fixture-handoff-clock",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "tokens": 9042,
+      "draws": 16,
+      "wins": 0,
+      "unique": 16,
+      "coverage": 0.0,
+      "four": {
+        "groups": 4,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 2,
+        "informative": 0
+      },
+      "variance": 0
+    },
+    {
+      "id": "iniconfig-r007",
+      "repo": "iniconfig",
+      "category": "heterogeneous-retrieval",
+      "split": "development",
+      "tokens": 15021,
+      "draws": 16,
+      "wins": 7,
+      "unique": 10,
+      "coverage": 0.6875,
+      "four": {
+        "groups": 4,
+        "informative": 4
+      },
+      "eight": {
+        "groups": 2,
+        "informative": 2
+      },
+      "variance": 0.24609375
+    },
+    {
+      "id": "tomli-w-r015",
+      "repo": "tomli-w",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "tokens": 21916,
+      "draws": 16,
+      "wins": 0,
+      "unique": 14,
+      "coverage": 0.0,
+      "four": {
+        "groups": 4,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 2,
+        "informative": 0
+      },
+      "variance": 0
+    },
+    {
+      "id": "tabulate-continued-12",
+      "repo": "tabulate",
+      "category": "multi-file-edit",
+      "split": "held-out",
+      "tokens": 23091,
+      "draws": 16,
+      "wins": 0,
+      "unique": 16,
+      "coverage": 0.0625,
+      "four": {
+        "groups": 4,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 2,
+        "informative": 0
+      },
+      "variance": 0
+    },
+    {
+      "id": "pluggy-r003",
+      "repo": "pluggy",
+      "category": "command-composition",
+      "split": "development",
+      "tokens": 8567,
+      "draws": 14,
+      "wins": 14,
+      "unique": 1,
+      "coverage": 1.0,
+      "four": {
+        "groups": 3,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 0
+      },
+      "variance": 0
+    },
+    {
+      "id": "pluggy-r004",
+      "repo": "pluggy",
+      "category": "command-composition",
+      "split": "development",
+      "tokens": 9879,
+      "draws": 14,
+      "wins": 0,
+      "unique": 2,
+      "coverage": 0.14285714285714285,
+      "four": {
+        "groups": 3,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 0
+      },
+      "variance": 0
+    },
+    {
+      "id": "more-itertools-native-03",
+      "repo": "more-itertools",
+      "category": "independent-retrieval",
+      "split": "development",
+      "tokens": 10355,
+      "draws": 14,
+      "wins": 5,
+      "unique": 13,
+      "coverage": 0.6428571428571429,
+      "four": {
+        "groups": 3,
+        "informative": 3
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.22959183673469388
+    },
+    {
+      "id": "more-itertools-native-04",
+      "repo": "more-itertools",
+      "category": "independent-retrieval",
+      "split": "development",
+      "tokens": 25301,
+      "draws": 14,
+      "wins": 0,
+      "unique": 9,
+      "coverage": 0.10714285714285714,
+      "four": {
+        "groups": 3,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 0
+      },
+      "variance": 0
+    },
+    {
+      "id": "prettytable-native-02",
+      "repo": "prettytable",
+      "category": "necessary-sequential",
+      "split": "development",
+      "tokens": 7771,
+      "draws": 14,
+      "wins": 2,
+      "unique": 12,
+      "coverage": 0.14285714285714285,
+      "four": {
+        "groups": 3,
+        "informative": 2
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 1
+      },
+      "variance": 0.12244897959183673
+    },
+    {
+      "id": "dotenv-r017",
+      "repo": "dotenv",
+      "category": "same-file-consolidation",
+      "split": "development",
+      "tokens": 24390,
+      "draws": 14,
+      "wins": 0,
+      "unique": 14,
+      "coverage": 0.0,
+      "four": {
+        "groups": 3,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 0
+      },
+      "variance": 0
+    },
+    {
+      "id": "narrow-pluggy-r015",
+      "repo": "pluggy",
+      "category": "mixed-implementation-retrieval",
+      "split": "development",
+      "tokens": 23506,
+      "draws": 14,
+      "wins": 0,
+      "unique": 10,
+      "coverage": 0.39285714285714285,
+      "four": {
+        "groups": 3,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 0
+      },
+      "variance": 0
+    },
+    {
+      "id": "pathspec-r014",
+      "repo": "pathspec",
+      "category": "command-composition",
+      "split": "development",
+      "tokens": 23686,
+      "draws": 14,
+      "wins": 0,
+      "unique": 14,
+      "coverage": 0.03571428571428571,
+      "four": {
+        "groups": 3,
+        "informative": 0
+      },
+      "eight": {
+        "groups": 1,
+        "informative": 0
+      },
+      "variance": 0
+    }
+  ],
+  "updates": [
+    {
+      "step": 1,
+      "period": {
+        "label": "training-01-rollouts",
+        "planned": 32,
+        "completed": 32,
+        "concurrency": 8,
+        "sampling_seconds": 11.590418694999983,
+        "grading_wall_seconds": 4.8749940540000125,
+        "per_rollout_grade_seconds": 0.28611018099999797,
+        "rollouts_per_minute": 165.65406742625038,
+        "prompt_tokens": 323648,
+        "cache_tokens": 291072,
+        "uncached_tokens": 32576,
+        "output": 2976,
+        "output_per_wall_second": 256.7638045106881,
+        "p50": 2.322433801499983,
+        "p95": 4.079113689199999,
+        "p99": 4.665400992449992,
+        "admission_wait_p95": 9.24128660964998,
+        "context_buckets": {
+          "around 10K": {
+            "n": 16,
+            "prompt_min": 10355,
+            "prompt_max": 15021,
+            "median_seconds": 2.3523787164999987,
+            "p95_seconds": 4.6516730342499955
+          },
+          "around 7K": {
+            "n": 16,
+            "prompt_min": 7309,
+            "prompt_max": 7771,
+            "median_seconds": 2.2704101049999963,
+            "p95_seconds": 3.585919296500009
+          }
+        },
+        "errors": [],
+        "unique_sequences": 25,
+        "unique_action_shapes": 25,
+        "truncated": 0,
+        "wins": 7
+      },
+      "sampler_refresh_seconds": 47.73871000499997,
+      "trained_rollouts": 24,
+      "tokens": 263943,
+      "forward_seconds": 6.566575384999965,
+      "optimizer_seconds": 11.090995811000028,
+      "forward_metrics": {
+        "loss:sum": 2.9452767968177795,
+        "clock_cycle:unique": 3836254.0,
+        "clock_cycle:unique_1": 3836254.0,
+        "e_max_violation:max": 14.997090339660645,
+        "e_min_violation:mean": -0.986773669719696,
+        "e_frac_with_tokens:mean": 0.9913737177848816,
+        "e_frac_oversubscribed:mean": 0.3297526240348816,
+        "e_max_violation:mean": 6.978951930999756
+      },
+      "optim_metrics": {
+        "unclipped_grad_l2:mean": 344.7910461425781
+      },
+      "drift": {
+        "tokens": 2487,
+        "mean_log_ratio": 0.0,
+        "mean_absolute_log_ratio": 0.0,
+        "p95_absolute_log_ratio": 0.0,
+        "k3_kl": 0.0
+      },
+      "groups": [
+        {
+          "id": "iniconfig-r007",
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval",
+          "split": "development",
+          "tokens": 15021,
+          "draws": 8,
+          "wins": 1,
+          "unique": 5,
+          "coverage": 0.5625,
+          "four": {
+            "groups": 2,
+            "informative": 1
+          },
+          "eight": {
+            "groups": 1,
+            "informative": 1
+          },
+          "variance": 0.109375
+        },
+        {
+          "id": "more-itertools-native-03",
+          "repo": "more-itertools",
+          "category": "independent-retrieval",
+          "split": "development",
+          "tokens": 10355,
+          "draws": 8,
+          "wins": 5,
+          "unique": 7,
+          "coverage": 0.8125,
+          "four": {
+            "groups": 2,
+            "informative": 2
+          },
+          "eight": {
+            "groups": 1,
+            "informative": 1
+          },
+          "variance": 0.234375
+        },
+        {
+          "id": "click-native-03",
+          "repo": "click",
+          "category": "independent-retrieval",
+          "split": "development",
+          "tokens": 7309,
+          "draws": 8,
+          "wins": 1,
+          "unique": 7,
+          "coverage": 0.5625,
+          "four": {
+            "groups": 2,
+            "informative": 1
+          },
+          "eight": {
+            "groups": 1,
+            "informative": 1
+          },
+          "variance": 0.109375
+        },
+        {
+          "id": "prettytable-native-02",
+          "repo": "prettytable",
+          "category": "necessary-sequential",
+          "split": "development",
+          "tokens": 7771,
+          "draws": 8,
+          "wins": 0,
+          "unique": 6,
+          "coverage": 0.0,
+          "four": {
+            "groups": 2,
+            "informative": 0
+          },
+          "eight": {
+            "groups": 1,
+            "informative": 0
+          },
+          "variance": 0
+        }
+      ],
+      "rewards": [
+        {
+          "id": "iniconfig-r007",
+          "seed": 398008625,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "iniconfig-r007",
+          "seed": 830784909,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "iniconfig-r007",
+          "seed": 1650296615,
+          "reward": 1,
+          "advantage": 0.875
+        },
+        {
+          "id": "iniconfig-r007",
+          "seed": 1281243578,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "iniconfig-r007",
+          "seed": 1558070205,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "iniconfig-r007",
+          "seed": 1704264059,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "iniconfig-r007",
+          "seed": 389262481,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "iniconfig-r007",
+          "seed": 1941495258,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "more-itertools-native-03",
+          "seed": 2005012371,
+          "reward": 1,
+          "advantage": 0.375
+        },
+        {
+          "id": "more-itertools-native-03",
+          "seed": 947943289,
+          "reward": 1,
+          "advantage": 0.375
+        },
+        {
+          "id": "more-itertools-native-03",
+          "seed": 1490002851,
+          "reward": 0,
+          "advantage": -0.625
+        },
+        {
+          "id": "more-itertools-native-03",
+          "seed": 31822670,
+          "reward": 0,
+          "advantage": -0.625
+        },
+        {
+          "id": "more-itertools-native-03",
+          "seed": 2013312862,
+          "reward": 1,
+          "advantage": 0.375
+        },
+        {
+          "id": "more-itertools-native-03",
+          "seed": 1037565740,
+          "reward": 1,
+          "advantage": 0.375
+        },
+        {
+          "id": "more-itertools-native-03",
+          "seed": 1907796127,
+          "reward": 0,
+          "advantage": -0.625
+        },
+        {
+          "id": "more-itertools-native-03",
+          "seed": 883712019,
+          "reward": 1,
+          "advantage": 0.375
+        },
+        {
+          "id": "click-native-03",
+          "seed": 930845158,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "click-native-03",
+          "seed": 1078784316,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "click-native-03",
+          "seed": 1600918944,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "click-native-03",
+          "seed": 313009659,
+          "reward": 1,
+          "advantage": 0.875
+        },
+        {
+          "id": "click-native-03",
+          "seed": 707563341,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "click-native-03",
+          "seed": 2015336121,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "click-native-03",
+          "seed": 991896939,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "click-native-03",
+          "seed": 206342059,
+          "reward": 0,
+          "advantage": -0.125
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "period": {
+        "label": "training-02-rollouts",
+        "planned": 32,
+        "completed": 32,
+        "concurrency": 8,
+        "sampling_seconds": 12.77564363800002,
+        "grading_wall_seconds": 5.127115225000011,
+        "per_rollout_grade_seconds": 0.2947116175000133,
+        "rollouts_per_minute": 150.28597027308513,
+        "prompt_tokens": 323648,
+        "cache_tokens": 291072,
+        "uncached_tokens": 32576,
+        "output": 3078,
+        "output_per_wall_second": 240.92719609403957,
+        "p50": 2.4053694535000147,
+        "p95": 4.451330854350024,
+        "p99": 4.508789342270005,
+        "admission_wait_p95": 9.787640812050006,
+        "context_buckets": {
+          "around 10K": {
+            "n": 16,
+            "prompt_min": 10355,
+            "prompt_max": 15021,
+            "median_seconds": 2.5180875325000045,
+            "p95_seconds": 4.4365966977500335
+          },
+          "around 7K": {
+            "n": 16,
+            "prompt_min": 7309,
+            "prompt_max": 7771,
+            "median_seconds": 2.353380321000003,
+            "p95_seconds": 4.433269696999986
+          }
+        },
+        "errors": [],
+        "unique_sequences": 24,
+        "unique_action_shapes": 24,
+        "truncated": 0,
+        "wins": 7
+      },
+      "sampler_refresh_seconds": 20.19676280599998,
+      "trained_rollouts": 24,
+      "tokens": 264129,
+      "forward_seconds": 12.243898494999996,
+      "optimizer_seconds": 6.313461387000018,
+      "forward_metrics": {
+        "loss:sum": -2.955168664455414,
+        "e_max_violation:mean": 6.986337184906006,
+        "e_max_violation:max": 14.998062133789062,
+        "e_min_violation:mean": -0.9874820709228516,
+        "clock_cycle:unique": 3836265.0,
+        "clock_cycle:unique_1": 3836265.0,
+        "e_frac_oversubscribed:mean": 0.3289388120174408,
+        "e_frac_with_tokens:mean": 0.99169921875
+      },
+      "optim_metrics": {
+        "unclipped_grad_l2:mean": 240.02810668945312
+      },
+      "drift": {
+        "tokens": 2673,
+        "mean_log_ratio": 0.0,
+        "mean_absolute_log_ratio": 0.0,
+        "p95_absolute_log_ratio": 0.0,
+        "k3_kl": 0.0
+      },
+      "groups": [
+        {
+          "id": "iniconfig-r007",
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval",
+          "split": "development",
+          "tokens": 15021,
+          "draws": 8,
+          "wins": 1,
+          "unique": 6,
+          "coverage": 0.5625,
+          "four": {
+            "groups": 2,
+            "informative": 1
+          },
+          "eight": {
+            "groups": 1,
+            "informative": 1
+          },
+          "variance": 0.109375
+        },
+        {
+          "id": "more-itertools-native-03",
+          "repo": "more-itertools",
+          "category": "independent-retrieval",
+          "split": "development",
+          "tokens": 10355,
+          "draws": 8,
+          "wins": 3,
+          "unique": 8,
+          "coverage": 0.6875,
+          "four": {
+            "groups": 2,
+            "informative": 2
+          },
+          "eight": {
+            "groups": 1,
+            "informative": 1
+          },
+          "variance": 0.234375
+        },
+        {
+          "id": "click-native-03",
+          "repo": "click",
+          "category": "independent-retrieval",
+          "split": "development",
+          "tokens": 7309,
+          "draws": 8,
+          "wins": 3,
+          "unique": 6,
+          "coverage": 0.6875,
+          "four": {
+            "groups": 2,
+            "informative": 2
+          },
+          "eight": {
+            "groups": 1,
+            "informative": 1
+          },
+          "variance": 0.234375
+        },
+        {
+          "id": "prettytable-native-02",
+          "repo": "prettytable",
+          "category": "necessary-sequential",
+          "split": "development",
+          "tokens": 7771,
+          "draws": 8,
+          "wins": 0,
+          "unique": 4,
+          "coverage": 0.0,
+          "four": {
+            "groups": 2,
+            "informative": 0
+          },
+          "eight": {
+            "groups": 1,
+            "informative": 0
+          },
+          "variance": 0
+        }
+      ],
+      "rewards": [
+        {
+          "id": "iniconfig-r007",
+          "seed": 477723235,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "iniconfig-r007",
+          "seed": 488963791,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "iniconfig-r007",
+          "seed": 1359142054,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "iniconfig-r007",
+          "seed": 279468174,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "iniconfig-r007",
+          "seed": 876858387,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "iniconfig-r007",
+          "seed": 1355168032,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "iniconfig-r007",
+          "seed": 1480433403,
+          "reward": 1,
+          "advantage": 0.875
+        },
+        {
+          "id": "iniconfig-r007",
+          "seed": 504828250,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "more-itertools-native-03",
+          "seed": 1672423673,
+          "reward": 0,
+          "advantage": -0.375
+        },
+        {
+          "id": "more-itertools-native-03",
+          "seed": 1213761785,
+          "reward": 1,
+          "advantage": 0.625
+        },
+        {
+          "id": "more-itertools-native-03",
+          "seed": 1314780187,
+          "reward": 1,
+          "advantage": 0.625
+        },
+        {
+          "id": "more-itertools-native-03",
+          "seed": 1914619523,
+          "reward": 0,
+          "advantage": -0.375
+        },
+        {
+          "id": "more-itertools-native-03",
+          "seed": 1377163404,
+          "reward": 0,
+          "advantage": -0.375
+        },
+        {
+          "id": "more-itertools-native-03",
+          "seed": 1355032656,
+          "reward": 0,
+          "advantage": -0.375
+        },
+        {
+          "id": "more-itertools-native-03",
+          "seed": 963013323,
+          "reward": 0,
+          "advantage": -0.375
+        },
+        {
+          "id": "more-itertools-native-03",
+          "seed": 683620479,
+          "reward": 1,
+          "advantage": 0.625
+        },
+        {
+          "id": "click-native-03",
+          "seed": 404541165,
+          "reward": 1,
+          "advantage": 0.625
+        },
+        {
+          "id": "click-native-03",
+          "seed": 362129030,
+          "reward": 0,
+          "advantage": -0.375
+        },
+        {
+          "id": "click-native-03",
+          "seed": 288488669,
+          "reward": 0,
+          "advantage": -0.375
+        },
+        {
+          "id": "click-native-03",
+          "seed": 1067070757,
+          "reward": 1,
+          "advantage": 0.625
+        },
+        {
+          "id": "click-native-03",
+          "seed": 2089288115,
+          "reward": 0,
+          "advantage": -0.375
+        },
+        {
+          "id": "click-native-03",
+          "seed": 1469862308,
+          "reward": 1,
+          "advantage": 0.625
+        },
+        {
+          "id": "click-native-03",
+          "seed": 2017822511,
+          "reward": 0,
+          "advantage": -0.375
+        },
+        {
+          "id": "click-native-03",
+          "seed": 257992973,
+          "reward": 0,
+          "advantage": -0.375
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "period": {
+        "label": "training-03-rollouts",
+        "planned": 32,
+        "completed": 32,
+        "concurrency": 8,
+        "sampling_seconds": 13.698967174000018,
+        "grading_wall_seconds": 4.704477871999984,
+        "per_rollout_grade_seconds": 0.2771101744999953,
+        "rollouts_per_minute": 140.15655162997018,
+        "prompt_tokens": 323648,
+        "cache_tokens": 291072,
+        "uncached_tokens": 32576,
+        "output": 3110,
+        "output_per_wall_second": 227.0244143589621,
+        "p50": 2.4144732000000033,
+        "p95": 4.576922968500009,
+        "p99": 4.776785234189998,
+        "admission_wait_p95": 10.394484060250047,
+        "context_buckets": {
+          "around 10K": {
+            "n": 16,
+            "prompt_min": 10355,
+            "prompt_max": 15021,
+            "median_seconds": 2.4144732000000033,
+            "p95_seconds": 4.714538587750013
+          },
+          "around 7K": {
+            "n": 16,
+            "prompt_min": 7309,
+            "prompt_max": 7771,
+            "median_seconds": 2.7879986234999876,
+            "p95_seconds": 3.582704947499991
+          }
+        },
+        "errors": [],
+        "unique_sequences": 26,
+        "unique_action_shapes": 26,
+        "truncated": 0,
+        "wins": 10
+      },
+      "sampler_refresh_seconds": 12.059089427999993,
+      "trained_rollouts": 32,
+      "tokens": 326726,
+      "forward_seconds": 11.940400555999986,
+      "optimizer_seconds": 11.169686965999972,
+      "forward_metrics": {
+        "loss:sum": 0.09845584630966187,
+        "e_max_violation:mean": 7.17124080657959,
+        "e_max_violation:max": 14.996474266052246,
+        "e_min_violation:mean": -0.9868646860122681,
+        "clock_cycle:unique": 3836274.0,
+        "clock_cycle:unique_1": 3836274.0,
+        "e_frac_oversubscribed:mean": 0.3273112177848816,
+        "e_frac_with_tokens:mean": 0.9915364980697632
+      },
+      "optim_metrics": {
+        "unclipped_grad_l2:mean": 295.9094543457031
+      },
+      "drift": {
+        "tokens": 3110,
+        "mean_log_ratio": 0.0,
+        "mean_absolute_log_ratio": 0.0,
+        "p95_absolute_log_ratio": 0.0,
+        "k3_kl": 0.0
+      },
+      "groups": [
+        {
+          "id": "iniconfig-r007",
+          "repo": "iniconfig",
+          "category": "heterogeneous-retrieval",
+          "split": "development",
+          "tokens": 15021,
+          "draws": 8,
+          "wins": 1,
+          "unique": 5,
+          "coverage": 0.5625,
+          "four": {
+            "groups": 2,
+            "informative": 1
+          },
+          "eight": {
+            "groups": 1,
+            "informative": 1
+          },
+          "variance": 0.109375
+        },
+        {
+          "id": "more-itertools-native-03",
+          "repo": "more-itertools",
+          "category": "independent-retrieval",
+          "split": "development",
+          "tokens": 10355,
+          "draws": 8,
+          "wins": 5,
+          "unique": 7,
+          "coverage": 0.8125,
+          "four": {
+            "groups": 2,
+            "informative": 2
+          },
+          "eight": {
+            "groups": 1,
+            "informative": 1
+          },
+          "variance": 0.234375
+        },
+        {
+          "id": "click-native-03",
+          "repo": "click",
+          "category": "independent-retrieval",
+          "split": "development",
+          "tokens": 7309,
+          "draws": 8,
+          "wins": 1,
+          "unique": 7,
+          "coverage": 0.5,
+          "four": {
+            "groups": 2,
+            "informative": 1
+          },
+          "eight": {
+            "groups": 1,
+            "informative": 1
+          },
+          "variance": 0.109375
+        },
+        {
+          "id": "prettytable-native-02",
+          "repo": "prettytable",
+          "category": "necessary-sequential",
+          "split": "development",
+          "tokens": 7771,
+          "draws": 8,
+          "wins": 3,
+          "unique": 7,
+          "coverage": 0.375,
+          "four": {
+            "groups": 2,
+            "informative": 2
+          },
+          "eight": {
+            "groups": 1,
+            "informative": 1
+          },
+          "variance": 0.234375
+        }
+      ],
+      "rewards": [
+        {
+          "id": "iniconfig-r007",
+          "seed": 386154131,
+          "reward": 1,
+          "advantage": 0.875
+        },
+        {
+          "id": "iniconfig-r007",
+          "seed": 339160708,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "iniconfig-r007",
+          "seed": 1047752799,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "iniconfig-r007",
+          "seed": 1327229514,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "iniconfig-r007",
+          "seed": 895311880,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "iniconfig-r007",
+          "seed": 1415897452,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "iniconfig-r007",
+          "seed": 1941376518,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "iniconfig-r007",
+          "seed": 2102098962,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "more-itertools-native-03",
+          "seed": 665604750,
+          "reward": 0,
+          "advantage": -0.625
+        },
+        {
+          "id": "more-itertools-native-03",
+          "seed": 1360179770,
+          "reward": 1,
+          "advantage": 0.375
+        },
+        {
+          "id": "more-itertools-native-03",
+          "seed": 699030500,
+          "reward": 1,
+          "advantage": 0.375
+        },
+        {
+          "id": "more-itertools-native-03",
+          "seed": 752909053,
+          "reward": 1,
+          "advantage": 0.375
+        },
+        {
+          "id": "more-itertools-native-03",
+          "seed": 1183909268,
+          "reward": 0,
+          "advantage": -0.625
+        },
+        {
+          "id": "more-itertools-native-03",
+          "seed": 730822571,
+          "reward": 0,
+          "advantage": -0.625
+        },
+        {
+          "id": "more-itertools-native-03",
+          "seed": 1788302703,
+          "reward": 1,
+          "advantage": 0.375
+        },
+        {
+          "id": "more-itertools-native-03",
+          "seed": 1037617223,
+          "reward": 1,
+          "advantage": 0.375
+        },
+        {
+          "id": "click-native-03",
+          "seed": 256771270,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "click-native-03",
+          "seed": 1992154458,
+          "reward": 1,
+          "advantage": 0.875
+        },
+        {
+          "id": "click-native-03",
+          "seed": 1540566824,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "click-native-03",
+          "seed": 285338014,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "click-native-03",
+          "seed": 1597689568,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "click-native-03",
+          "seed": 1955147035,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "click-native-03",
+          "seed": 1107448511,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "click-native-03",
+          "seed": 180307761,
+          "reward": 0,
+          "advantage": -0.125
+        },
+        {
+          "id": "prettytable-native-02",
+          "seed": 837641160,
+          "reward": 0,
+          "advantage": -0.375
+        },
+        {
+          "id": "prettytable-native-02",
+          "seed": 102924522,
+          "reward": 1,
+          "advantage": 0.625
+        },
+        {
+          "id": "prettytable-native-02",
+          "seed": 1405639101,
+          "reward": 0,
+          "advantage": -0.375
+        },
+        {
+          "id": "prettytable-native-02",
+          "seed": 1185804495,
+          "reward": 1,
+          "advantage": 0.625
+        },
+        {
+          "id": "prettytable-native-02",
+          "seed": 696682124,
+          "reward": 0,
+          "advantage": -0.375
+        },
+        {
+          "id": "prettytable-native-02",
+          "seed": 564533173,
+          "reward": 0,
+          "advantage": -0.375
+        },
+        {
+          "id": "prettytable-native-02",
+          "seed": 1119883775,
+          "reward": 1,
+          "advantage": 0.625
+        },
+        {
+          "id": "prettytable-native-02",
+          "seed": 400137710,
+          "reward": 0,
+          "advantage": -0.375
+        }
+      ]
+    }
+  ],
+  "updated_sampler": {
+    "refresh_seconds": 10.992683175000025,
+    "wave": {
+      "label": "verify-updated-sampler",
+      "planned": 8,
+      "completed": 8,
+      "concurrency": 4,
+      "sampling_seconds": 6.888556503000018,
+      "grading_wall_seconds": 1.4195987450000302,
+      "per_rollout_grade_seconds": 0.33840857550001147,
+      "rollouts_per_minute": 69.6807814221973,
+      "prompt_tokens": 80912,
+      "cache_tokens": 49920,
+      "uncached_tokens": 30992,
+      "output": 800,
+      "output_per_wall_second": 116.13463570366216,
+      "p50": 3.39219229050002,
+      "p95": 4.240168883200061,
+      "p99": 4.545451933440098,
+      "admission_wait_p95": 4.24675793825005,
+      "context_buckets": {
+        "around 10K": {
+          "n": 4,
+          "prompt_min": 10355,
+          "prompt_max": 15021,
+          "median_seconds": 3.471675298999969,
+          "p95_seconds": 4.458228204800087
+        },
+        "around 7K": {
+          "n": 4,
+          "prompt_min": 7309,
+          "prompt_max": 7771,
+          "median_seconds": 2.820841384000005,
+          "p95_seconds": 3.3966989118500353
+        }
+      },
+      "errors": [],
+      "unique_sequences": 8,
+      "unique_action_shapes": 8,
+      "truncated": 0,
+      "wins": 1
+    },
+    "observed_step": 3
+  },
+  "server_trace": {
+    "tracks": [
+      {
+        "name": "in_flight_sample_requests",
+        "points": 96,
+        "minimum": 4.0,
+        "maximum": 332.0,
+        "positive_points": 96
+      },
+      {
+        "name": "rate_limit_events_per_sec",
+        "points": 157,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "positive_points": 0
+      },
+      {
+        "name": "training_utilization",
+        "points": 3,
+        "minimum": 0.0,
+        "maximum": 33.815143746666664,
+        "positive_points": 2
+      }
+    ],
+    "span_kinds": [
+      {
+        "kind": "completed sample span",
+        "events": 16,
+        "mean_seconds": 1.808572304,
+        "max_seconds": 2.223929088
+      },
+      {
+        "kind": "forward/backward",
+        "events": 6,
+        "mean_seconds": 8.910423850666666,
+        "max_seconds": 11.19171328
+      },
+      {
+        "kind": "optimizer",
+        "events": 3,
+        "mean_seconds": 5.103992482666667,
+        "max_seconds": 9.842018304
+      },
+      {
+        "kind": "other",
+        "events": 2,
+        "mean_seconds": 18.282179956,
+        "max_seconds": 36.564358912
+      },
+      {
+        "kind": "sample in-flight marker",
+        "events": 332,
+        "mean_seconds": 1e-06,
+        "max_seconds": 1e-06
+      },
+      {
+        "kind": "sampler refresh",
+        "events": 3,
+        "mean_seconds": 25.135273984,
+        "max_seconds": 45.189462784
+      }
+    ],
+    "queue_arg_keys": []
+  },
+  "matched_group_sizes": [
+    {
+      "group": 4,
+      "groups": 44,
+      "informative": 9
+    },
+    {
+      "group": 8,
+      "groups": 22,
+      "informative": 5
+    }
+  ],
+  "storage_before": {
+    "rate": 0.1,
+    "count": 8,
+    "gb": 124.16248064301908
+  },
+  "storage_after": {
+    "rate": 0.1,
+    "count": 8,
+    "gb": 124.16248064301908
+  },
+  "billing": {
+    "event_count": 0,
+    "estimated_gross": 0
+  },
+  "worker_estimated_usd": 0.006100681559051407,
+  "projections": [
+    {
+      "updates": 25,
+      "group": 8,
+      "rollouts": 800,
+      "sampling_seconds": 294.18731931249977,
+      "replay_seconds": 89.12215630625013,
+      "forward_seconds": 256.2572869666662,
+      "optimizer_and_refresh_seconds": 904.7392200249998,
+      "evaluation_seconds": 122.65903219799998,
+      "cpu_usd": 0.016535366855224592
+    },
+    {
+      "updates": 50,
+      "group": 8,
+      "rollouts": 1600,
+      "sampling_seconds": 588.3746386249995,
+      "replay_seconds": 178.24431261250027,
+      "forward_seconds": 512.5145739333324,
+      "optimizer_and_refresh_seconds": 1809.4784400499996,
+      "evaluation_seconds": 122.65903219799998,
+      "cpu_usd": 0.031854024254951804
+    },
+    {
+      "updates": 100,
+      "group": 8,
+      "rollouts": 3200,
+      "sampling_seconds": 1176.749277249999,
+      "replay_seconds": 356.48862522500053,
+      "forward_seconds": 1025.0291478666647,
+      "optimizer_and_refresh_seconds": 3618.956880099999,
+      "evaluation_seconds": 122.65903219799998,
+      "cpu_usd": 0.062491339054406216
+    },
+    {
+      "updates": 50,
+      "group": 4,
+      "rollouts": 800,
+      "sampling_seconds": 294.18731931249977,
+      "replay_seconds": 89.12215630625013,
+      "forward_seconds": 256.2572869666662,
+      "optimizer_and_refresh_seconds": 1809.4784400499996,
+      "evaluation_seconds": 122.65903219799998,
+      "cpu_usd": 0.02550987728497257
+    }
+  ]
+}
