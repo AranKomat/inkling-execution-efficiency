@@ -116,20 +116,23 @@ def load_template(path):
     return {"messages": [*system, user], "tools": payload["tools"]}
 
 
-def perform(output, task, arm, template, key, budget, cap, draw=None):
+def perform(output, task, arm, template, key, budget, cap, draw=None, *,
+            prepare=materialize, assemble=append_system, execute=dispatch,
+            request_limit=CONFIG["request_cap"], run_timeout=CONFIG["run_timeout_seconds"],
+            audit_arguments=False):
     record = (output / f"draw-{draw}" if draw is not None else output) / task["id"] / arm
     record.mkdir(parents=True)
     workspace = record / "workspace"
-    materialize(task, workspace)
+    prepare(task, workspace)
     write_json(record / "task.json", task)
-    payload = append_system(template, arm)
+    payload = assemble(template, arm)
     history = json.loads(json.dumps(payload["messages"]).replace("WORKSPACE_PATH", str(workspace)))
     start = time.monotonic()
     status = "request_limit"
     cost = 0.0
     with (record / "events.jsonl").open("w") as events:
-        for turn in range(1, CONFIG["request_cap"] + 1):
-            if time.monotonic() - start > CONFIG["run_timeout_seconds"]:
+        for turn in range(1, request_limit + 1):
+            if time.monotonic() - start > run_timeout:
                 status = "time_limit"
                 break
             estimate = ((sum(len(json.dumps(m)) for m in history) + len(json.dumps(payload["tools"])))
@@ -182,13 +185,18 @@ def perform(output, task, arm, template, key, budget, cap, draw=None):
                 break
             for call in assistant["tool_calls"]:
                 name = call["function"]["name"]
+                tool_start = time.monotonic()
                 try:
-                    result = dispatch(workspace, name, json.loads(call["function"]["arguments"]), task["target"])
+                    result = execute(workspace, name, json.loads(call["function"]["arguments"]), task["target"])
                     outcome = "completed"
                 except (ValueError, OSError, KeyError, IndexError, re.error) as error:
                     result, outcome = f"{type(error).__name__}: {error}", "error"
                 history.append({"role": "tool", "tool_call_id": call["id"], "content": result})
-                events.write(json.dumps({"type":"tool_use","tool":name,"status":outcome,"output":result}) + "\n")
+                event = {"type": "tool_use", "tool": name, "status": outcome, "output": result}
+                if audit_arguments:
+                    event.update(request=turn, call_id=call["id"], arguments=call["function"]["arguments"],
+                                 seconds=time.monotonic() - tool_start)
+                events.write(json.dumps(event) + "\n")
     result = {"wall_seconds": time.monotonic() - start, "exit_code": 0 if status == "stop" else 1,
               "task_id": task["id"], "arm": arm, "status": status, "fixture_only": False,
               "harness": "serial-artifact-agent", "generation_cost": cost, "draw": draw}

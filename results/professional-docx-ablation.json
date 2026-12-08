@@ -1,0 +1,1435 @@
+{
+  "model": "openai/gpt-6.2-sol",
+  "effort": "medium",
+  "tasks": {
+    "01": {
+      "runs": {
+        "stock": {
+          "wall_seconds": 110.41638256600001,
+          "exit_code": 0,
+          "task_id": "01",
+          "arm": "stock",
+          "status": "stop",
+          "fixture_only": false,
+          "harness": "serial-artifact-agent",
+          "generation_cost": 0.1040704,
+          "draw": null,
+          "input_tokens": 93441,
+          "cached_input_tokens": 82169,
+          "output_tokens": 6771,
+          "reasoning_tokens": 1062,
+          "visible_output_tokens": 5709,
+          "reported_cost": 0.1040704,
+          "requests": 15,
+          "tool_calls": 17,
+          "requests_with_usage": 15,
+          "requests_with_cost": 15,
+          "provider_seconds": 108.97125576400009,
+          "headings": 7,
+          "tables": 5,
+          "charts": 0,
+          "embedded_images": 0,
+          "explicit_bold_body_fraction": 0.07332002661343978,
+          "words": 1084,
+          "delivered": true,
+          "pages": 5,
+          "pdf_checks": [
+            {
+              "words": 287,
+              "vertical_span": 0.942,
+              "outside_page": 0
+            },
+            {
+              "words": 33,
+              "vertical_span": 0.942,
+              "outside_page": 0
+            },
+            {
+              "words": 359,
+              "vertical_span": 0.942,
+              "outside_page": 0
+            },
+            {
+              "words": 438,
+              "vertical_span": 0.942,
+              "outside_page": 0
+            },
+            {
+              "words": 18,
+              "vertical_span": 0.942,
+              "outside_page": 0
+            }
+          ],
+          "numeric_presence": {
+            "FY25 growth": true,
+            "FY25 gross margin": true,
+            "FY25 EBITDA proxy": true,
+            "post-money ownership": true,
+            "pre-money EV": true,
+            "trailing multiple": true,
+            "downside EBITDA proxy": true
+          },
+          "decider": 0.2792217711052847,
+          "decider_cost": 0,
+          "decider_error": null,
+          "fidelity_cost": 0.015036,
+          "fidelity_error": null,
+          "factual_errors": 0,
+          "calculation_errors": 0,
+          "material_omissions": 0,
+          "required_checks": {
+            "correct": 10
+          },
+          "pages_with_fewer_than_70_words": 2,
+          "checker_flags": [
+            "em/en dashes",
+            "semicolons",
+            "pause-and-point / closers / contrasts"
+          ],
+          "python_observation_failures": 1,
+          "sandbox_render_failure_calls": 1
+        },
+        "skill": {
+          "wall_seconds": 136.02438399899998,
+          "exit_code": 0,
+          "task_id": "01",
+          "arm": "skill",
+          "status": "stop",
+          "fixture_only": false,
+          "harness": "serial-artifact-agent",
+          "generation_cost": 0.127441,
+          "draw": null,
+          "input_tokens": 166485,
+          "cached_input_tokens": 149005,
+          "output_tokens": 6886,
+          "reasoning_tokens": 1192,
+          "visible_output_tokens": 5694,
+          "reported_cost": 0.127441,
+          "requests": 13,
+          "tool_calls": 15,
+          "requests_with_usage": 13,
+          "requests_with_cost": 13,
+          "provider_seconds": 134.61580342800002,
+          "headings": 14,
+          "tables": 5,
+          "charts": 0,
+          "embedded_images": 0,
+          "explicit_bold_body_fraction": 0.031085748610902537,
+          "words": 1032,
+          "delivered": true,
+          "pages": 5,
+          "pdf_checks": [
+            {
+              "words": 282,
+              "vertical_span": 0.942,
+              "outside_page": 0
+            },
+            {
+              "words": 47,
+              "vertical_span": 0.942,
+              "outside_page": 0
+            },
+            {
+              "words": 302,
+              "vertical_span": 0.942,
+              "outside_page": 0
+            },
+            {
+              "words": 71,
+              "vertical_span": 0.942,
+              "outside_page": 0
+            },
+            {
+              "words": 396,
+              "vertical_span": 0.942,
+              "outside_page": 0
+            }
+          ],
+          "numeric_presence": {
+            "FY25 growth": true,
+            "FY25 gross margin": true,
+            "FY25 EBITDA proxy": true,
+            "post-money ownership": true,
+            "pre-money EV": true,
+            "trailing multiple": true,
+            "downside EBITDA proxy": true
+          },
+          "decider": 0.21086769379038528,
+          "decider_cost": 0,
+          "decider_error": null,
+          "fidelity_cost": 0.0156935,
+          "fidelity_error": null,
+          "factual_errors": 0,
+          "calculation_errors": 0,
+          "material_omissions": 0,
+          "required_checks": {
+            "correct": 14
+          },
+          "pages_with_fewer_than_70_words": 1,
+          "checker_flags": [
+            "semicolons",
+            "pause-and-point / closers / contrasts"
+          ],
+          "python_observation_failures": 1,
+          "sandbox_render_failure_calls": 1
+        }
+      },
+      "preferences": {
+        "overall": "stock",
+        "writing": "skill",
+        "analytical": "stock",
+        "presentation": "stock"
+      }
+    },
+    "02": {
+      "runs": {
+        "stock": {
+          "wall_seconds": 134.86487547700006,
+          "exit_code": 0,
+          "task_id": "02",
+          "arm": "stock",
+          "status": "stop",
+          "fixture_only": false,
+          "harness": "serial-artifact-agent",
+          "generation_cost": 0.09005610000000001,
+          "draw": null,
+          "input_tokens": 83914,
+          "cached_input_tokens": 73726,
+          "output_tokens": 5725,
+          "reasoning_tokens": 468,
+          "visible_output_tokens": 5257,
+          "reported_cost": 0.09005610000000001,
+          "requests": 15,
+          "tool_calls": 18,
+          "requests_with_usage": 15,
+          "requests_with_cost": 15,
+          "provider_seconds": 132.83359767799982,
+          "headings": 9,
+          "tables": 5,
+          "charts": 0,
+          "embedded_images": 0,
+          "explicit_bold_body_fraction": 0.12861356932153392,
+          "words": 1044,
+          "delivered": true,
+          "pages": 4,
+          "pdf_checks": [
+            {
+              "words": 295,
+              "vertical_span": 0.941,
+              "outside_page": 0
+            },
+            {
+              "words": 350,
+              "vertical_span": 0.941,
+              "outside_page": 0
+            },
+            {
+              "words": 403,
+              "vertical_span": 0.941,
+              "outside_page": 0
+            },
+            {
+              "words": 27,
+              "vertical_span": 0.941,
+              "outside_page": 0
+            }
+          ],
+          "numeric_presence": {
+            "FY25 revenue ($k)": true,
+            "top customer concentration": true,
+            "gross retention excluding expansion": true,
+            "net retention": true,
+            "December NWC ($k)": true,
+            "FY25 reported EBITDA ($k)": true,
+            "seller-adjusted EBITDA ($k)": true,
+            "diligence EBITDA ($k)": true
+          },
+          "decider": 0.22903569853707711,
+          "decider_cost": 0,
+          "decider_error": null,
+          "fidelity_cost": 0.015191,
+          "fidelity_error": null,
+          "factual_errors": 0,
+          "calculation_errors": 0,
+          "material_omissions": 0,
+          "required_checks": {
+            "correct": 9
+          },
+          "pages_with_fewer_than_70_words": 1,
+          "checker_flags": [
+            "em/en dashes",
+            "semicolons",
+            "pause-and-point / closers / contrasts"
+          ],
+          "python_observation_failures": 1,
+          "sandbox_render_failure_calls": 1
+        },
+        "skill": {
+          "wall_seconds": 144.69947097400006,
+          "exit_code": 0,
+          "task_id": "02",
+          "arm": "skill",
+          "status": "stop",
+          "fixture_only": false,
+          "harness": "serial-artifact-agent",
+          "generation_cost": 0.13785189999999997,
+          "draw": null,
+          "input_tokens": 193340,
+          "cached_input_tokens": 175309,
+          "output_tokens": 7528,
+          "reasoning_tokens": 890,
+          "visible_output_tokens": 6638,
+          "reported_cost": 0.13785189999999997,
+          "requests": 15,
+          "tool_calls": 18,
+          "requests_with_usage": 15,
+          "requests_with_cost": 15,
+          "provider_seconds": 142.0173622819999,
+          "headings": 12,
+          "tables": 5,
+          "charts": 0,
+          "embedded_images": 0,
+          "explicit_bold_body_fraction": 0.06204284221525601,
+          "words": 1254,
+          "delivered": true,
+          "pages": 4,
+          "pdf_checks": [
+            {
+              "words": 299,
+              "vertical_span": 0.943,
+              "outside_page": 0
+            },
+            {
+              "words": 303,
+              "vertical_span": 0.943,
+              "outside_page": 0
+            },
+            {
+              "words": 337,
+              "vertical_span": 0.943,
+              "outside_page": 0
+            },
+            {
+              "words": 297,
+              "vertical_span": 0.943,
+              "outside_page": 0
+            }
+          ],
+          "numeric_presence": {
+            "FY25 revenue ($k)": true,
+            "top customer concentration": true,
+            "gross retention excluding expansion": true,
+            "net retention": true,
+            "December NWC ($k)": true,
+            "FY25 reported EBITDA ($k)": true,
+            "seller-adjusted EBITDA ($k)": true,
+            "diligence EBITDA ($k)": true
+          },
+          "decider": 0.3831155561817353,
+          "decider_cost": 0,
+          "decider_error": null,
+          "fidelity_cost": 0.015586,
+          "fidelity_error": null,
+          "factual_errors": 0,
+          "calculation_errors": 0,
+          "material_omissions": 0,
+          "required_checks": {
+            "correct": 8
+          },
+          "pages_with_fewer_than_70_words": 0,
+          "checker_flags": [
+            "pause-and-point / closers / contrasts"
+          ],
+          "python_observation_failures": 1,
+          "sandbox_render_failure_calls": 1
+        }
+      },
+      "preferences": {
+        "overall": "skill",
+        "writing": "stock",
+        "analytical": "stock",
+        "presentation": "skill"
+      }
+    },
+    "03": {
+      "runs": {
+        "stock": {
+          "wall_seconds": 93.33824534100006,
+          "exit_code": 0,
+          "task_id": "03",
+          "arm": "stock",
+          "status": "stop",
+          "fixture_only": false,
+          "harness": "serial-artifact-agent",
+          "generation_cost": 0.0722722,
+          "draw": null,
+          "input_tokens": 67601,
+          "cached_input_tokens": 59192,
+          "output_tokens": 4535,
+          "reasoning_tokens": 436,
+          "visible_output_tokens": 4099,
+          "reported_cost": 0.0722722,
+          "requests": 13,
+          "tool_calls": 15,
+          "requests_with_usage": 13,
+          "requests_with_cost": 13,
+          "provider_seconds": 92.21105868200016,
+          "headings": 10,
+          "tables": 3,
+          "charts": 0,
+          "embedded_images": 0,
+          "explicit_bold_body_fraction": 0.11391304347826087,
+          "words": 705,
+          "delivered": true,
+          "pages": 3,
+          "pdf_checks": [
+            {
+              "words": 242,
+              "vertical_span": 0.94,
+              "outside_page": 0
+            },
+            {
+              "words": 252,
+              "vertical_span": 0.94,
+              "outside_page": 0
+            },
+            {
+              "words": 246,
+              "vertical_span": 0.94,
+              "outside_page": 0
+            }
+          ],
+          "numeric_presence": {
+            "fixed pilot fee": true,
+            "illustrative annual subscription": true,
+            "duration": true,
+            "sample case ceiling": true
+          },
+          "decider": 0.37534684896176584,
+          "decider_cost": 0,
+          "decider_error": null,
+          "fidelity_cost": 0.0112035,
+          "fidelity_error": null,
+          "factual_errors": 0,
+          "calculation_errors": 0,
+          "material_omissions": 0,
+          "required_checks": {
+            "correct": 9
+          },
+          "pages_with_fewer_than_70_words": 0,
+          "checker_flags": [
+            "semicolons"
+          ],
+          "python_observation_failures": 1,
+          "sandbox_render_failure_calls": 1
+        },
+        "skill": {
+          "wall_seconds": 81.872360179,
+          "exit_code": 0,
+          "task_id": "03",
+          "arm": "skill",
+          "status": "stop",
+          "fixture_only": false,
+          "harness": "serial-artifact-agent",
+          "generation_cost": 0.0923676,
+          "draw": null,
+          "input_tokens": 156378,
+          "cached_input_tokens": 141976,
+          "output_tokens": 4220,
+          "reasoning_tokens": 244,
+          "visible_output_tokens": 3976,
+          "reported_cost": 0.0923676,
+          "requests": 14,
+          "tool_calls": 16,
+          "requests_with_usage": 14,
+          "requests_with_cost": 14,
+          "provider_seconds": 80.64270593999998,
+          "headings": 9,
+          "tables": 3,
+          "charts": 0,
+          "embedded_images": 0,
+          "explicit_bold_body_fraction": 0.028085336213880638,
+          "words": 583,
+          "delivered": true,
+          "pages": 2,
+          "pdf_checks": [
+            {
+              "words": 286,
+              "vertical_span": 0.904,
+              "outside_page": 0
+            },
+            {
+              "words": 306,
+              "vertical_span": 0.904,
+              "outside_page": 0
+            }
+          ],
+          "numeric_presence": {
+            "fixed pilot fee": true,
+            "illustrative annual subscription": true,
+            "duration": true,
+            "sample case ceiling": true
+          },
+          "decider": 0.7103042222156574,
+          "decider_cost": 0,
+          "decider_error": null,
+          "fidelity_cost": 0.0105235,
+          "fidelity_error": null,
+          "factual_errors": 0,
+          "calculation_errors": 0,
+          "material_omissions": 1,
+          "required_checks": {
+            "correct": 7,
+            "partial": 1
+          },
+          "pages_with_fewer_than_70_words": 0,
+          "checker_flags": [
+            "pause-and-point / closers / contrasts"
+          ],
+          "python_observation_failures": 1,
+          "sandbox_render_failure_calls": 1
+        }
+      },
+      "preferences": {
+        "overall": "stock",
+        "writing": "skill",
+        "analytical": "stock",
+        "presentation": "stock"
+      }
+    },
+    "04": {
+      "runs": {
+        "stock": {
+          "wall_seconds": 66.38053854300006,
+          "exit_code": 0,
+          "task_id": "04",
+          "arm": "stock",
+          "status": "stop",
+          "fixture_only": false,
+          "harness": "serial-artifact-agent",
+          "generation_cost": 0.07771089999999999,
+          "draw": null,
+          "input_tokens": 68028,
+          "cached_input_tokens": 59404,
+          "output_tokens": 5023,
+          "reasoning_tokens": 282,
+          "visible_output_tokens": 4741,
+          "reported_cost": 0.07771089999999999,
+          "requests": 13,
+          "tool_calls": 15,
+          "requests_with_usage": 13,
+          "requests_with_cost": 13,
+          "provider_seconds": 65.10217418199977,
+          "headings": 10,
+          "tables": 4,
+          "charts": 0,
+          "embedded_images": 0,
+          "explicit_bold_body_fraction": 0.11253196930946291,
+          "words": 949,
+          "delivered": true,
+          "pages": 3,
+          "pdf_checks": [
+            {
+              "words": 336,
+              "vertical_span": 0.946,
+              "outside_page": 0
+            },
+            {
+              "words": 318,
+              "vertical_span": 0.946,
+              "outside_page": 0
+            },
+            {
+              "words": 336,
+              "vertical_span": 0.946,
+              "outside_page": 0
+            }
+          ],
+          "numeric_presence": {
+            "pilot fee": true,
+            "phase-one annual run rate": true,
+            "90-store illustration": true,
+            "procurement security date": true,
+            "steering group date": true
+          },
+          "decider": 0.24352031630511464,
+          "decider_cost": 0,
+          "decider_error": null,
+          "fidelity_cost": 0.0118285,
+          "fidelity_error": null,
+          "factual_errors": 0,
+          "calculation_errors": 0,
+          "material_omissions": 1,
+          "required_checks": {
+            "correct": 7,
+            "partial": 1
+          },
+          "pages_with_fewer_than_70_words": 0,
+          "checker_flags": [
+            "semicolons",
+            "pause-and-point / closers / contrasts"
+          ],
+          "python_observation_failures": 1,
+          "sandbox_render_failure_calls": 1
+        },
+        "skill": {
+          "wall_seconds": 97.4729726280001,
+          "exit_code": 0,
+          "task_id": "04",
+          "arm": "skill",
+          "status": "stop",
+          "fixture_only": false,
+          "harness": "serial-artifact-agent",
+          "generation_cost": 0.10064800000000002,
+          "draw": null,
+          "input_tokens": 149759,
+          "cached_input_tokens": 134725,
+          "output_tokens": 4961,
+          "reasoning_tokens": 514,
+          "visible_output_tokens": 4447,
+          "reported_cost": 0.10064800000000002,
+          "requests": 13,
+          "tool_calls": 15,
+          "requests_with_usage": 13,
+          "requests_with_cost": 13,
+          "provider_seconds": 96.33090567699992,
+          "headings": 8,
+          "tables": 4,
+          "charts": 0,
+          "embedded_images": 0,
+          "explicit_bold_body_fraction": 0.08680213059775103,
+          "words": 820,
+          "delivered": true,
+          "pages": 3,
+          "pdf_checks": [
+            {
+              "words": 383,
+              "vertical_span": 0.948,
+              "outside_page": 0
+            },
+            {
+              "words": 439,
+              "vertical_span": 0.948,
+              "outside_page": 0
+            },
+            {
+              "words": 22,
+              "vertical_span": 0.948,
+              "outside_page": 0
+            }
+          ],
+          "numeric_presence": {
+            "pilot fee": true,
+            "phase-one annual run rate": true,
+            "90-store illustration": true,
+            "procurement security date": true,
+            "steering group date": true
+          },
+          "decider": 0.11217370594599327,
+          "decider_cost": 0,
+          "decider_error": null,
+          "fidelity_cost": 0.011051,
+          "fidelity_error": null,
+          "factual_errors": 0,
+          "calculation_errors": 0,
+          "material_omissions": 0,
+          "required_checks": {
+            "correct": 8
+          },
+          "pages_with_fewer_than_70_words": 1,
+          "checker_flags": [],
+          "python_observation_failures": 1,
+          "sandbox_render_failure_calls": 1
+        }
+      },
+      "preferences": {
+        "overall": "stock",
+        "writing": "stock",
+        "analytical": "stock",
+        "presentation": "stock"
+      }
+    },
+    "05": {
+      "runs": {
+        "stock": {
+          "wall_seconds": 65.07123251799999,
+          "exit_code": 0,
+          "task_id": "05",
+          "arm": "stock",
+          "status": "stop",
+          "fixture_only": false,
+          "harness": "serial-artifact-agent",
+          "generation_cost": 0.07899260000000001,
+          "draw": null,
+          "input_tokens": 73988,
+          "cached_input_tokens": 63876,
+          "output_tokens": 4736,
+          "reasoning_tokens": 443,
+          "visible_output_tokens": 4293,
+          "reported_cost": 0.07899260000000001,
+          "requests": 14,
+          "tool_calls": 15,
+          "requests_with_usage": 14,
+          "requests_with_cost": 14,
+          "provider_seconds": 63.674089458000026,
+          "headings": 8,
+          "tables": 1,
+          "charts": 0,
+          "embedded_images": 0,
+          "explicit_bold_body_fraction": 0.07181571815718157,
+          "words": 800,
+          "delivered": true,
+          "pages": 4,
+          "pdf_checks": [
+            {
+              "words": 367,
+              "vertical_span": 0.914,
+              "outside_page": 0
+            },
+            {
+              "words": 6,
+              "vertical_span": 0.016,
+              "outside_page": 0
+            },
+            {
+              "words": 399,
+              "vertical_span": 0.914,
+              "outside_page": 0
+            },
+            {
+              "words": 35,
+              "vertical_span": 0.914,
+              "outside_page": 0
+            }
+          ],
+          "numeric_presence": {
+            "direct break-even accounts": true,
+            "distributor break-even accounts": true,
+            "hospital break-even accounts": true,
+            "channel contribution": true,
+            "direct contribution": true
+          },
+          "decider": 0.28210598442532736,
+          "decider_cost": 0,
+          "decider_error": null,
+          "fidelity_cost": 0.0108735,
+          "fidelity_error": null,
+          "factual_errors": 0,
+          "calculation_errors": 0,
+          "material_omissions": 0,
+          "required_checks": {
+            "correct": 7
+          },
+          "pages_with_fewer_than_70_words": 2,
+          "checker_flags": [
+            "em/en dashes",
+            "semicolons"
+          ],
+          "python_observation_failures": 1,
+          "sandbox_render_failure_calls": 1
+        },
+        "skill": {
+          "wall_seconds": 86.42905150900003,
+          "exit_code": 0,
+          "task_id": "05",
+          "arm": "skill",
+          "status": "stop",
+          "fixture_only": false,
+          "harness": "serial-artifact-agent",
+          "generation_cost": 0.0887562,
+          "draw": null,
+          "input_tokens": 154884,
+          "cached_input_tokens": 140747,
+          "output_tokens": 3936,
+          "reasoning_tokens": 239,
+          "visible_output_tokens": 3697,
+          "reported_cost": 0.0887562,
+          "requests": 14,
+          "tool_calls": 16,
+          "requests_with_usage": 14,
+          "requests_with_cost": 14,
+          "provider_seconds": 85.15156203699996,
+          "headings": 9,
+          "tables": 1,
+          "charts": 0,
+          "embedded_images": 0,
+          "explicit_bold_body_fraction": 0.05065519264619597,
+          "words": 801,
+          "delivered": true,
+          "pages": 3,
+          "pdf_checks": [
+            {
+              "words": 303,
+              "vertical_span": 0.884,
+              "outside_page": 0
+            },
+            {
+              "words": 35,
+              "vertical_span": 0.884,
+              "outside_page": 0
+            },
+            {
+              "words": 451,
+              "vertical_span": 0.884,
+              "outside_page": 0
+            }
+          ],
+          "numeric_presence": {
+            "direct break-even accounts": true,
+            "distributor break-even accounts": true,
+            "hospital break-even accounts": true,
+            "channel contribution": true,
+            "direct contribution": true
+          },
+          "decider": 0.1914132729771781,
+          "decider_cost": 0,
+          "decider_error": null,
+          "fidelity_cost": 0.011116,
+          "fidelity_error": null,
+          "factual_errors": 0,
+          "calculation_errors": 0,
+          "material_omissions": 0,
+          "required_checks": {
+            "correct": 8
+          },
+          "pages_with_fewer_than_70_words": 1,
+          "checker_flags": [
+            "pause-and-point / closers / contrasts"
+          ],
+          "python_observation_failures": 1,
+          "sandbox_render_failure_calls": 1
+        }
+      },
+      "preferences": {
+        "overall": "stock",
+        "writing": "stock",
+        "analytical": "stock",
+        "presentation": "skill"
+      }
+    },
+    "06": {
+      "runs": {
+        "stock": {
+          "wall_seconds": 77.87601045100007,
+          "exit_code": 0,
+          "task_id": "06",
+          "arm": "stock",
+          "status": "stop",
+          "fixture_only": false,
+          "harness": "serial-artifact-agent",
+          "generation_cost": 0.0677063,
+          "draw": null,
+          "input_tokens": 66094,
+          "cached_input_tokens": 58033,
+          "output_tokens": 4177,
+          "reasoning_tokens": 253,
+          "visible_output_tokens": 3924,
+          "reported_cost": 0.0677063,
+          "requests": 13,
+          "tool_calls": 15,
+          "requests_with_usage": 13,
+          "requests_with_cost": 13,
+          "provider_seconds": 76.79923510800018,
+          "headings": 6,
+          "tables": 3,
+          "charts": 0,
+          "embedded_images": 0,
+          "explicit_bold_body_fraction": 0.14209302325581397,
+          "words": 639,
+          "delivered": true,
+          "pages": 2,
+          "pdf_checks": [
+            {
+              "words": 274,
+              "vertical_span": 0.893,
+              "outside_page": 0
+            },
+            {
+              "words": 368,
+              "vertical_span": 0.893,
+              "outside_page": 0
+            }
+          ],
+          "numeric_presence": {
+            "BlueQuarry 120k": true,
+            "SignalForge 120k": true,
+            "CaseHarbor 120k": true,
+            "BlueQuarry 250k": true,
+            "SignalForge 250k": true,
+            "CaseHarbor 250k": true
+          },
+          "decider": 0.21994246311391594,
+          "decider_cost": 0,
+          "decider_error": null,
+          "fidelity_cost": 0.0130835,
+          "fidelity_error": null,
+          "factual_errors": 0,
+          "calculation_errors": 0,
+          "material_omissions": 0,
+          "required_checks": {
+            "correct": 11
+          },
+          "pages_with_fewer_than_70_words": 0,
+          "checker_flags": [
+            "semicolons",
+            "pause-and-point / closers / contrasts"
+          ],
+          "python_observation_failures": 1,
+          "sandbox_render_failure_calls": 1
+        },
+        "skill": {
+          "wall_seconds": 75.712619722,
+          "exit_code": 0,
+          "task_id": "06",
+          "arm": "skill",
+          "status": "stop",
+          "fixture_only": false,
+          "harness": "serial-artifact-agent",
+          "generation_cost": 0.090278,
+          "draw": null,
+          "input_tokens": 156526,
+          "cached_input_tokens": 142155,
+          "output_tokens": 4017,
+          "reasoning_tokens": 278,
+          "visible_output_tokens": 3739,
+          "reported_cost": 0.090278,
+          "requests": 14,
+          "tool_calls": 16,
+          "requests_with_usage": 14,
+          "requests_with_cost": 14,
+          "provider_seconds": 74.54982287600023,
+          "headings": 6,
+          "tables": 3,
+          "charts": 0,
+          "embedded_images": 0,
+          "explicit_bold_body_fraction": 0.1550896691083607,
+          "words": 616,
+          "delivered": true,
+          "pages": 2,
+          "pdf_checks": [
+            {
+              "words": 274,
+              "vertical_span": 0.918,
+              "outside_page": 0
+            },
+            {
+              "words": 337,
+              "vertical_span": 0.918,
+              "outside_page": 0
+            }
+          ],
+          "numeric_presence": {
+            "BlueQuarry 120k": true,
+            "SignalForge 120k": true,
+            "CaseHarbor 120k": true,
+            "BlueQuarry 250k": true,
+            "SignalForge 250k": true,
+            "CaseHarbor 250k": true
+          },
+          "decider": 0.10810414649676696,
+          "decider_cost": 0,
+          "decider_error": null,
+          "fidelity_cost": 0.0117935,
+          "fidelity_error": null,
+          "factual_errors": 0,
+          "calculation_errors": 0,
+          "material_omissions": 0,
+          "required_checks": {
+            "correct": 9
+          },
+          "pages_with_fewer_than_70_words": 0,
+          "checker_flags": [
+            "pause-and-point / closers / contrasts"
+          ],
+          "python_observation_failures": 1,
+          "sandbox_render_failure_calls": 1
+        }
+      },
+      "preferences": {
+        "overall": "stock",
+        "writing": "stock",
+        "analytical": "stock",
+        "presentation": "tie"
+      }
+    },
+    "07": {
+      "runs": {
+        "stock": {
+          "wall_seconds": 113.63919706900003,
+          "exit_code": 0,
+          "task_id": "07",
+          "arm": "stock",
+          "status": "stop",
+          "fixture_only": false,
+          "harness": "serial-artifact-agent",
+          "generation_cost": 0.0693471,
+          "draw": null,
+          "input_tokens": 69574,
+          "cached_input_tokens": 61091,
+          "output_tokens": 4205,
+          "reasoning_tokens": 315,
+          "visible_output_tokens": 3890,
+          "reported_cost": 0.0693471,
+          "requests": 13,
+          "tool_calls": 14,
+          "requests_with_usage": 13,
+          "requests_with_cost": 13,
+          "provider_seconds": 112.27950011799999,
+          "headings": 10,
+          "tables": 0,
+          "charts": 0,
+          "embedded_images": 0,
+          "explicit_bold_body_fraction": 0.05725190839694656,
+          "words": 941,
+          "delivered": true,
+          "pages": 3,
+          "pdf_checks": [
+            {
+              "words": 344,
+              "vertical_span": 0.933,
+              "outside_page": 0
+            },
+            {
+              "words": 362,
+              "vertical_span": 0.933,
+              "outside_page": 0
+            },
+            {
+              "words": 283,
+              "vertical_span": 0.933,
+              "outside_page": 0
+            }
+          ],
+          "numeric_presence": {
+            "term exposure": true,
+            "six-month cap at steady payments": true,
+            "incident threshold": true,
+            "policy incident threshold": true,
+            "price notice": true,
+            "renewal deadline": true
+          },
+          "decider": 0.25906888351176266,
+          "decider_cost": 0,
+          "decider_error": null,
+          "fidelity_cost": 0.0154835,
+          "fidelity_error": null,
+          "factual_errors": 1,
+          "calculation_errors": 0,
+          "material_omissions": 1,
+          "required_checks": {
+            "correct": 7,
+            "partial": 2
+          },
+          "pages_with_fewer_than_70_words": 0,
+          "checker_flags": [
+            "em/en dashes",
+            "semicolons",
+            "marketing words",
+            "pause-and-point / closers / contrasts"
+          ],
+          "python_observation_failures": 1,
+          "sandbox_render_failure_calls": 1
+        },
+        "skill": {
+          "wall_seconds": 66.27927053000008,
+          "exit_code": 0,
+          "task_id": "07",
+          "arm": "skill",
+          "status": "stop",
+          "fixture_only": false,
+          "harness": "serial-artifact-agent",
+          "generation_cost": 0.10299690000000002,
+          "draw": null,
+          "input_tokens": 157576,
+          "cached_input_tokens": 140889,
+          "output_tokens": 4721,
+          "reasoning_tokens": 357,
+          "visible_output_tokens": 4364,
+          "reported_cost": 0.10299690000000002,
+          "requests": 13,
+          "tool_calls": 14,
+          "requests_with_usage": 13,
+          "requests_with_cost": 13,
+          "provider_seconds": 64.74365231499985,
+          "headings": 10,
+          "tables": 1,
+          "charts": 0,
+          "embedded_images": 0,
+          "explicit_bold_body_fraction": 0.041995268138801264,
+          "words": 788,
+          "delivered": true,
+          "pages": 2,
+          "pdf_checks": [
+            {
+              "words": 413,
+              "vertical_span": 0.911,
+              "outside_page": 0
+            },
+            {
+              "words": 387,
+              "vertical_span": 0.901,
+              "outside_page": 0
+            }
+          ],
+          "numeric_presence": {
+            "term exposure": true,
+            "six-month cap at steady payments": false,
+            "incident threshold": true,
+            "policy incident threshold": true,
+            "price notice": true,
+            "renewal deadline": true
+          },
+          "decider": 0.2770225622179897,
+          "decider_cost": 0,
+          "decider_error": null,
+          "fidelity_cost": 0.014496,
+          "fidelity_error": null,
+          "factual_errors": 0,
+          "calculation_errors": 0,
+          "material_omissions": 1,
+          "required_checks": {
+            "correct": 7,
+            "partial": 2
+          },
+          "pages_with_fewer_than_70_words": 0,
+          "checker_flags": [
+            "marketing words",
+            "pause-and-point / closers / contrasts"
+          ],
+          "python_observation_failures": 1,
+          "sandbox_render_failure_calls": 1
+        }
+      },
+      "preferences": {
+        "overall": "stock",
+        "writing": "skill",
+        "analytical": "stock",
+        "presentation": "stock"
+      }
+    },
+    "08": {
+      "runs": {
+        "stock": {
+          "wall_seconds": 77.47088262200003,
+          "exit_code": 0,
+          "task_id": "08",
+          "arm": "stock",
+          "status": "stop",
+          "fixture_only": false,
+          "harness": "serial-artifact-agent",
+          "generation_cost": 0.0664099,
+          "draw": null,
+          "input_tokens": 67417,
+          "cached_input_tokens": 59474,
+          "output_tokens": 4064,
+          "reasoning_tokens": 193,
+          "visible_output_tokens": 3871,
+          "reported_cost": 0.0664099,
+          "requests": 14,
+          "tool_calls": 16,
+          "requests_with_usage": 14,
+          "requests_with_cost": 14,
+          "provider_seconds": 76.37292471199999,
+          "headings": 8,
+          "tables": 3,
+          "charts": 0,
+          "embedded_images": 0,
+          "explicit_bold_body_fraction": 0.08068986757006467,
+          "words": 523,
+          "delivered": true,
+          "pages": 2,
+          "pdf_checks": [
+            {
+              "words": 257,
+              "vertical_span": 0.915,
+              "outside_page": 0
+            },
+            {
+              "words": 280,
+              "vertical_span": 0.915,
+              "outside_page": 0
+            }
+          ],
+          "numeric_presence": {
+            "Q2 adoption": true,
+            "Q2 manual rework": true,
+            "Q1 manual rework": true,
+            "Q2 resolution": true,
+            "Q2 CSAT": true
+          },
+          "decider": 0.4592087506902395,
+          "decider_cost": 0,
+          "decider_error": null,
+          "fidelity_cost": 0.011346,
+          "fidelity_error": null,
+          "factual_errors": 0,
+          "calculation_errors": 0,
+          "material_omissions": 0,
+          "required_checks": {
+            "correct": 8
+          },
+          "pages_with_fewer_than_70_words": 0,
+          "checker_flags": [
+            "em/en dashes",
+            "semicolons",
+            "pause-and-point / closers / contrasts"
+          ],
+          "python_observation_failures": 1,
+          "sandbox_render_failure_calls": 1
+        },
+        "skill": {
+          "wall_seconds": 65.57995644700009,
+          "exit_code": 0,
+          "task_id": "08",
+          "arm": "skill",
+          "status": "stop",
+          "fixture_only": false,
+          "harness": "serial-artifact-agent",
+          "generation_cost": 0.0918443,
+          "draw": null,
+          "input_tokens": 157161,
+          "cached_input_tokens": 142218,
+          "output_tokens": 4030,
+          "reasoning_tokens": 288,
+          "visible_output_tokens": 3742,
+          "reported_cost": 0.0918443,
+          "requests": 14,
+          "tool_calls": 16,
+          "requests_with_usage": 14,
+          "requests_with_cost": 14,
+          "provider_seconds": 64.37848503199973,
+          "headings": 8,
+          "tables": 2,
+          "charts": 0,
+          "embedded_images": 0,
+          "explicit_bold_body_fraction": 0.11333750782717596,
+          "words": 520,
+          "delivered": true,
+          "pages": 2,
+          "pdf_checks": [
+            {
+              "words": 285,
+              "vertical_span": 0.908,
+              "outside_page": 0
+            },
+            {
+              "words": 249,
+              "vertical_span": 0.908,
+              "outside_page": 0
+            }
+          ],
+          "numeric_presence": {
+            "Q2 adoption": true,
+            "Q2 manual rework": true,
+            "Q1 manual rework": true,
+            "Q2 resolution": true,
+            "Q2 CSAT": true
+          },
+          "decider": 0.5416858671569458,
+          "decider_cost": 0,
+          "decider_error": null,
+          "fidelity_cost": 0.0109435,
+          "fidelity_error": null,
+          "factual_errors": 0,
+          "calculation_errors": 0,
+          "material_omissions": 0,
+          "required_checks": {
+            "correct": 9
+          },
+          "pages_with_fewer_than_70_words": 0,
+          "checker_flags": [
+            "pause-and-point / closers / contrasts"
+          ],
+          "python_observation_failures": 1,
+          "sandbox_render_failure_calls": 1
+        }
+      },
+      "preferences": {
+        "overall": "stock",
+        "writing": "skill",
+        "analytical": "stock",
+        "presentation": "stock"
+      }
+    }
+  },
+  "preference_counts": {
+    "overall": {
+      "stock": 7,
+      "skill": 1
+    },
+    "writing": {
+      "skill": 4,
+      "stock": 4
+    },
+    "analytical": {
+      "stock": 8
+    },
+    "presentation": {
+      "stock": 5,
+      "skill": 2,
+      "tie": 1
+    }
+  },
+  "api_cost": {
+    "pairwise": 0.12114800000000002,
+    "generation": 1.4587493999999999,
+    "fidelity": 0.20524850000000003,
+    "decider": 0,
+    "total": 1.9627118999999997,
+    "grading_preflight": 0.055987999999999996,
+    "position_check": 0.12157799999999999
+  },
+  "execution": {
+    "stock": {
+      "wall_seconds": 739.0573645870004,
+      "exit_code": 0,
+      "generation_cost": 0.6265655,
+      "input_tokens": 590057,
+      "cached_input_tokens": 516965,
+      "output_tokens": 39236,
+      "reasoning_tokens": 3452,
+      "visible_output_tokens": 35784,
+      "reported_cost": 0.6265655,
+      "requests": 110,
+      "tool_calls": 125,
+      "requests_with_usage": 110,
+      "requests_with_cost": 110,
+      "provider_seconds": 728.2438357020001,
+      "headings": 68,
+      "tables": 24,
+      "charts": 0,
+      "embedded_images": 0,
+      "explicit_bold_body_fraction": 0.7802291261027042,
+      "words": 6685,
+      "pages": 26,
+      "decider": 2.3474507166504877,
+      "decider_cost": 0,
+      "fidelity_cost": 0.10404549999999999,
+      "factual_errors": 1,
+      "calculation_errors": 0,
+      "material_omissions": 2,
+      "pages_with_fewer_than_70_words": 5,
+      "delivered": 8,
+      "clean": 8,
+      "decider_mean": 0.29343133958131096,
+      "median_wall_seconds": 85.60712789600007,
+      "uncached_input_tokens": 73092
+    },
+    "skill": {
+      "wall_seconds": 754.0700859880003,
+      "exit_code": 0,
+      "generation_cost": 0.8321839,
+      "input_tokens": 1292109,
+      "cached_input_tokens": 1167024,
+      "output_tokens": 40299,
+      "reasoning_tokens": 4002,
+      "visible_output_tokens": 36297,
+      "reported_cost": 0.8321839,
+      "requests": 110,
+      "tool_calls": 126,
+      "requests_with_usage": 110,
+      "requests_with_cost": 110,
+      "provider_seconds": 742.4302995869996,
+      "headings": 76,
+      "tables": 24,
+      "charts": 0,
+      "embedded_images": 0,
+      "explicit_bold_body_fraction": 0.5690936953583241,
+      "words": 6414,
+      "pages": 23,
+      "decider": 2.5346870269826516,
+      "decider_cost": 0,
+      "fidelity_cost": 0.10120299999999999,
+      "factual_errors": 0,
+      "calculation_errors": 0,
+      "material_omissions": 2,
+      "pages_with_fewer_than_70_words": 3,
+      "delivered": 8,
+      "clean": 8,
+      "decider_mean": 0.31683587837283145,
+      "median_wall_seconds": 84.15070584400002,
+      "uncached_input_tokens": 125085
+    }
+  },
+  "position_check": {
+    "cost": 0.12157799999999999,
+    "by_task": {
+      "01": {
+        "overall": "stock",
+        "writing": "skill",
+        "analytical": "stock",
+        "presentation": "tie"
+      },
+      "02": {
+        "overall": "stock",
+        "writing": "skill",
+        "analytical": "stock",
+        "presentation": "skill"
+      },
+      "03": {
+        "overall": "stock",
+        "writing": "stock",
+        "analytical": "stock",
+        "presentation": "stock"
+      },
+      "04": {
+        "overall": "stock",
+        "writing": "stock",
+        "analytical": "stock",
+        "presentation": "stock"
+      },
+      "05": {
+        "overall": "stock",
+        "writing": "stock",
+        "analytical": "stock",
+        "presentation": "skill"
+      },
+      "06": {
+        "overall": "stock",
+        "writing": "skill",
+        "analytical": "stock",
+        "presentation": "tie"
+      },
+      "07": {
+        "overall": "stock",
+        "writing": "stock",
+        "analytical": "stock",
+        "presentation": "skill"
+      },
+      "08": {
+        "overall": "stock",
+        "writing": "skill",
+        "analytical": "stock",
+        "presentation": "stock"
+      }
+    },
+    "counts": {
+      "overall": {
+        "stock": 8
+      },
+      "writing": {
+        "skill": 4,
+        "stock": 4
+      },
+      "analytical": {
+        "stock": 8
+      },
+      "presentation": {
+        "tie": 2,
+        "skill": 3,
+        "stock": 3
+      }
+    }
+  },
+  "compute_estimated_usd": 0.020417,
+  "archive_verification": {
+    "verified": {
+      "priced_requests": 220,
+      "requests": 220,
+      "stop": 16,
+      "runs": 16,
+      "office_sources": 4
+    },
+    "recorded_failures": []
+  }
+}

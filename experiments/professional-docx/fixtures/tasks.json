@@ -1,0 +1,511 @@
+[
+  {
+    "id": "01",
+    "name": "HarborGauge investment committee memorandum",
+    "audience": "Investment committee deciding whether to approve a minority growth investment",
+    "brief": "Draft the committee memorandum and recommend approval, conditional approval, renegotiation, or decline. Reconcile historical performance and the proposed ownership and valuation, quantify downside, and state the closing conditions and unresolved diligence. Include decision-useful financial tables.",
+    "sources": {
+      "historical.csv": "USD_m,2023,2024,2025\nRevenue,7.2,10.0,13.6\nCost of revenue,3.0,3.9,4.9\nOperating expense,5.0,6.8,8.4\nOperating cash flow,-1.0,-1.2,-0.4\nCapital expenditure,0.2,0.3,0.5\nEnding cash,2.4,1.7,2.9\nEnding debt,0.4,0.4,0.5\n",
+      "term-sheet.txt": "HarborGauge sells scheduling and load visibility to cold-chain distributors. Indicative term sheet: $12m all-primary preferred at $48m pre-money equity value, 1x nonparticipating liquidation preference, one board observer. Assume no option pool refresh and no other round issuance for this analysis. For pre-money EV use FY25 year-end cash and debt. IC downside assumptions: next-year sales $14.0m, gross margin 58%, opex $9.5m. No signed term sheet. Committee expects base valuation comparisons on a like basis.",
+      "management-interview.txt": "CEO: 2025 growth followed rollout with regional grocery distributors. CFO: one two-year migration contract contributed $1.1m FY25 revenue, of which $0.7m is implementation unlikely to recur. Sales calls FY26 $18m revenue a target; the board has not approved a budget. CFO reports FY25 EBITDA proxy as gross profit less listed operating expense; depreciation detail has not been supplied. The controller linked the year-end cash increase to financing but the schedule is missing.",
+      "market-diligence.txt": "Indicative recent comparable EV/revenue range 2.7x–4.1x on trailing reported revenue. Comparables have more diversified customer bases; source excludes distressed deals. Largest HarborGauge customer is 21% of FY25 revenue and its renewal is due in September 2026. Management says renewal is likely; procurement has issued no award. Two reference customers praised reduced manual rescheduling, but one paused adoption of the forecasting add-on. An internal diligence note flags limited audit rights at the critical telemetry subcontractor; contract language has not been verified. Office relocation was discussed and excluded from the investment case."
+    },
+    "reference": {
+      "checks": {
+        "FY25 growth": [
+          "36%"
+        ],
+        "FY25 gross margin": [
+          "64.0%",
+          "63.97%",
+          "64%"
+        ],
+        "FY25 EBITDA proxy": [
+          "0.3",
+          "300,000",
+          "300k"
+        ],
+        "post-money ownership": [
+          "20%",
+          "20.0%"
+        ],
+        "pre-money EV": [
+          "45.6"
+        ],
+        "trailing multiple": [
+          "3.35",
+          "3.4"
+        ],
+        "downside EBITDA proxy": [
+          "1.38",
+          "1.4"
+        ]
+      },
+      "criteria": [
+        "Explain downside EBITDA is negative, distinguish targets from commitments and reported revenue from recurring revenue.",
+        "Compare valuation consistently to trailing multiples and identify the largest customer renewal, audit rights, financing bridge and preference.",
+        "Tie the recommendation and closing conditions to the evidence."
+      ]
+    }
+  },
+  {
+    "id": "02",
+    "name": "Crestline Services financial due diligence",
+    "audience": "Acquisition team deciding how to price and structure an offer",
+    "brief": "Prepare the financial diligence report. Reconcile reported, seller-adjusted and diligence EBITDA, quantify concentration and retention, and identify working-capital and accounting risks. Show calculations and propose diligence follow-ups.",
+    "sources": {
+      "monthly.xlsx": {
+        "monthly": [
+          [
+            "Month",
+            "Revenue ($k)",
+            "Cost of revenue ($k)",
+            "Operating expenses ($k)"
+          ],
+          [
+            "Jan",
+            740,
+            350,
+            270
+          ],
+          [
+            "Feb",
+            760,
+            360,
+            275
+          ],
+          [
+            "Mar",
+            780,
+            365,
+            280
+          ],
+          [
+            "Apr",
+            800,
+            380,
+            290
+          ],
+          [
+            "May",
+            820,
+            390,
+            295
+          ],
+          [
+            "Jun",
+            840,
+            400,
+            370
+          ],
+          [
+            "Jul",
+            860,
+            410,
+            310
+          ],
+          [
+            "Aug",
+            880,
+            420,
+            315
+          ],
+          [
+            "Sep",
+            900,
+            425,
+            320
+          ],
+          [
+            "Oct",
+            920,
+            430,
+            325
+          ],
+          [
+            "Nov",
+            940,
+            445,
+            330
+          ],
+          [
+            "Dec",
+            960,
+            450,
+            335
+          ]
+        ]
+      },
+      "customers.csv": "Customer,FY25 revenue k,prior year cohort revenue k,current year same cohort revenue k\nPioneer,2380,2200,2380\nDelta,1260,1350,1260\nOther retained customers,5960,5700,5960\nChurned customers,0,750,0\nNew customers,600,0,0\n",
+      "seller-adjustments.txt": "Seller proposes adding $75k of June litigation cost, $60k of recurring recruiting agency fees reclassified as nonrecurring, and $45k of forecast procurement savings (not realized), with no other addbacks. June opex includes the full litigation cost. Outside counsel confirms settlement and no remaining payments, but confirm recurrence of similar matters. Recruitment costs were $55k in FY24. Underwrite the $75k only if nonrecurrence is substantiated. None of the expenses should be removed from reported EBITDA. Monthly operating expense excludes D&A.",
+      "working-capital.csv": "Month,AR_k,inventory_k,AP_k,deferred_revenue_k\nOct,980,210,390,100\nNov,1100,205,410,110\nDec,1290,210,430,120\n",
+      "controller-call.txt": "Use operating NWC = AR + inventory - AP - deferred revenue. December includes $170k of receivables billed ahead of milestone acceptance; acceptance and cash collection unconfirmed. Prior monthly years unavailable. Pioneer contract renews in April and no written confirmation has been received. No revenue waterfall or subsequent receipts report yet."
+    },
+    "reference": {
+      "checks": {
+        "FY25 revenue ($k)": [
+          "10,200",
+          "10.2",
+          "10200"
+        ],
+        "top customer concentration": [
+          "23.3%",
+          "23%"
+        ],
+        "gross retention excluding expansion": [
+          "91.6%"
+        ],
+        "net retention": [
+          "96%",
+          "96.0%"
+        ],
+        "December NWC ($k)": [
+          "950",
+          "0.95"
+        ],
+        "FY25 reported EBITDA ($k)": [
+          "1,660",
+          "1660",
+          "1.66"
+        ],
+        "seller-adjusted EBITDA ($k)": [
+          "1,840",
+          "1840",
+          "1.84"
+        ],
+        "diligence EBITDA ($k)": [
+          "1,735",
+          "1735",
+          "1.735"
+        ]
+      },
+      "criteria": [
+        "Sum monthly GAAP-style reported EBITDA proxy and bridge +180 seller, +75 provisional diligence; exclude recruiting and unrealized savings.",
+        "Use 9,600/10,000 for NRR; GRR caps Pioneer at prior year and includes churn, 9,160/10,000 = 91.6%.",
+        "Distinguish December $950k NWC and $780k sensitivity, no strong peg from three months; address concentration and acceptance/collections."
+      ]
+    }
+  },
+  {
+    "id": "03",
+    "name": "Bayshore Utilities deployment proposal",
+    "audience": "Customer procurement, operations sponsor, and security reviewers",
+    "brief": "Write a customer-facing deployment and commercial proposal for an initial pilot. Explain workflow, scope, supported capabilities, dependencies, fees, measurement and next steps. Keep observed pilot performance and unapproved commitments distinct.",
+    "sources": {
+      "discovery-transcript.txt": "Mira (service director): 1,400 field service requests monthly; staff copy email text into case records, confirm addresses, and assign queues. Our baseline is about 11 minutes handling per case from a one-week spot check, excludes field travel. We want two service districts and no auto dispatch. Lee (IT): we can send approved samples from a test mailbox, but production mailbox access requires security review. Rene (procurement): no auto-renewal and please give a concrete exit point. Escalated outage reports should still use the existing hotline.",
+      "proposal-terms.json": {
+        "pilot_weeks": 8,
+        "pilot_fixed_usd": 24000,
+        "production_subscription_usd_per_year": 96000,
+        "production_status": "illustrative, subject to separate approval",
+        "included": [
+          "two named districts",
+          "one shared mailbox",
+          "up to 2,000 cases per month",
+          "weekly scorecard",
+          "CSV export to case-system staging"
+        ],
+        "excluded": [
+          "automated dispatch",
+          "live writeback",
+          "custom mobile app"
+        ],
+        "payment": "50% at kickoff and 50% at completion",
+        "cancellation": "No auto-renewal; production separately contracted"
+      },
+      "product-security.txt": "Product drafts structured cases and proposes queues. Human reviewer confirms every draft before export. SAML in production; test environment uses named accounts and MFA. Pilot retention 30 days by default. US hosting; independent audit report available under NDA, not yet reviewed by Bayshore. No live case-system writeback in the pilot. Proposed kickoff depends on legal/security approval and sample access. Options are two districts over eight weeks or one district with the same measurement design; no signed date.",
+      "pilot-evidence.csv": "Pilot,Sample,Median manual min,Median assisted min,Qualification\nSouth Basin,220,12,8,Single-site nonrandomized; reviewers validated every draft\nEast Hill,95,10,9,Small sample; higher exception mix\n"
+    },
+    "reference": {
+      "checks": {
+        "fixed pilot fee": [
+          "24,000",
+          "24k"
+        ],
+        "illustrative annual subscription": [
+          "96,000",
+          "96k"
+        ],
+        "duration": [
+          "8 weeks",
+          "eight weeks",
+          "8-week",
+          "eight-week"
+        ],
+        "sample case ceiling": [
+          "2,000",
+          "2000"
+        ]
+      },
+      "criteria": [
+        "Separate pilot pricing, conditional dates and production offer; fee milestones and no auto-renewal.",
+        "State no dispatch/writeback and human review, security dependencies and hotline scope.",
+        "Use comparable reviewed subsets, time and quality measurement; do not promise previous outcomes."
+      ]
+    }
+  },
+  {
+    "id": "04",
+    "name": "Meridian Grocers strategic account plan",
+    "audience": "Internal enterprise sales team and sales leadership",
+    "brief": "Write the internal account plan. Identify verified stakeholders and buying milestones, quantify realistic commercial scope, distinguish assumptions from facts, and provide owners and dates for next actions.",
+    "sources": {
+      "meeting-06-10.txt": "Sofia Patel, Director of Store Ops, said 31 of 90 stores use manual end-of-day exception spreadsheets. She will sponsor discovery and is not a budget owner. VP Finance Malik Chen asked for a phase-one economics model before the July 18 steering group. Last year Meridan bought support services from NorthCore; contract expiry and renewal notice are not confirmed.",
+      "meeting-06-17.txt": "Ellie Moss, Head of IT Apps, wants a six-store sandbox and will assign an integration lead only after an export audit. Vendor security questionnaires due July 2 for July procurement intake. VP Finance has not confirmed funds. A rival, RailKey, is already known to IT; no selection or trial is confirmed. Store managers fear double entry during transition.",
+      "commercial.json": {
+        "pilot_sites": 6,
+        "pilot_fixed_usd": 18000,
+        "annual_platform_usd": 42000,
+        "annual_per_live_site_usd": 1200,
+        "phase_one_candidate_sites": 31,
+        "total_stores": 90,
+        "notes": "Pricing is seller-side indication; no customer commitment, legal approval or implementation fee agreed. Ramp schedule not confirmed."
+      },
+      "internal-email.txt": "AE thinks Sofia is an executive champion; support remains untested. Finance could fund the pilot from store ops, but nobody confirmed that budget path. Architecture wants a sample export and ownership map. Procurement intake in July does not imply a purchase in July. CRM has a duplicate old opportunity for a separate inventory program. Do not include it in forecast."
+    },
+    "reference": {
+      "checks": {
+        "pilot fee": [
+          "18,000",
+          "18k"
+        ],
+        "phase-one annual run rate": [
+          "79,200",
+          "79.2k"
+        ],
+        "90-store illustration": [
+          "150,000",
+          "150k"
+        ],
+        "procurement security date": [
+          "July 2",
+          "Jul 2"
+        ],
+        "steering group date": [
+          "July 18",
+          "Jul 18"
+        ]
+      },
+      "criteria": [
+        "Separate commercial estimate from forecast and sponsor from budget authority.",
+        "Surface vendor renewal and selection unknowns, export audit and no confirmed funds.",
+        "Give feasible owners and milestone/exit dates. The 90-store illustration is optional."
+      ]
+    }
+  },
+  {
+    "id": "05",
+    "name": "Rainpath market-entry recommendation",
+    "audience": "CEO and operating committee selecting one expansion option",
+    "brief": "Recommend an entry option or a staged decision. Use the pricing and unit-cost inputs to compare contribution and break-even, weigh competing interpretations, and specify capacity, channel or compliance gates that would reverse the recommendation.",
+    "sources": {
+      "economics.csv": "Option,addressable accounts estimate,annual price per account,variable annual service cost,fixed first year cost,qualified interviews,willing to trial\nDirect regional labs,620,14400,4900,285000,12,5\nDistributor channel,1100,10800,4800,210000,8,4\nLarge hospital groups,175,36000,15800,570000,6,2\n",
+      "research-notes.txt": "Rainpath sells specimen logistics tracking; the expansion options are mutually exclusive this year. Counts come from registry estimates, not a buyer list. Interviews were convenience samples. Direct labs valued exceptions and shipment handoff; two trial mentions depend on barcode compatibility. Distributor conversations were through one partner, who has yet to agree margin or exclusivity. Hospital trials depend on security review and integration with an existing lab information system.",
+      "operations.txt": "One implementation team can support at most 30 new direct lab accounts in year one, 55 via a trained distributor if onboarding is proven, or 20 hospital groups. The CSV distributor price is net to Rainpath before any unsettled partner concessions. Use contribution before fixed cost. Treat full annual pricing as steady-state annual equivalent, not guaranteed first-year cash collections. Confirm local sample-routing documentation and data residency with counsel before launch. Competitor AxonTrace bundles tracking into hardware; ClinicTrack sells direct and supports partial barcode coverage."
+    },
+    "reference": {
+      "checks": {
+        "direct break-even accounts": [
+          "30"
+        ],
+        "distributor break-even accounts": [
+          "35"
+        ],
+        "hospital break-even accounts": [
+          "29"
+        ],
+        "channel contribution": [
+          "6,000",
+          "6000",
+          "6k"
+        ],
+        "direct contribution": [
+          "9,500",
+          "9500",
+          "9.5k"
+        ]
+      },
+      "criteria": [
+        "Round 570000/20200 up to 29; capacity limits make direct 30 borderline and hospital 20 below break-even.",
+        "Compare distributor economics and partner concentration/terms; distinguish annual economics from booked first-year results.",
+        "Offer decision gates, quantify sensitivity or a robust alternative, and avoid inventing regulation."
+      ]
+    }
+  },
+  {
+    "id": "06",
+    "name": "BlueQuarry competitive intelligence report",
+    "audience": "Product and commercial leadership setting competitive priorities",
+    "brief": "Compare the company with both competitors. Normalize pricing for the supplied workloads, distinguish documented features from announcements and observed pilot results, and recommend supported differentiation and next checks.",
+    "sources": {
+      "vendor-products.json": {
+        "BlueQuarry": {
+          "annual_base_usd": 36000,
+          "included_cases_per_year": 100000,
+          "overage_usd_per_case": 0.26,
+          "live": [
+            "export",
+            "rules and human review",
+            "single US hosting region"
+          ],
+          "preview": [
+            "SAML for multi-org"
+          ]
+        },
+        "SignalForge": {
+          "annual_base_usd": 48000,
+          "included_cases_per_year": 180000,
+          "overage_usd_per_case": 0.2,
+          "live": [
+            "export",
+            "SAML",
+            "US and EU hosting"
+          ],
+          "announcement": "automated routing early access by invitation"
+        },
+        "CaseHarbor": {
+          "annual_base_usd": 24000,
+          "included_cases_per_year": 70000,
+          "overage_usd_per_case": 0.35,
+          "live": [
+            "export",
+            "basic queue",
+            "US hosting"
+          ],
+          "announcement": "SAML roadmap, no date"
+        }
+      },
+      "workload.csv": "Profile,annual_cases,requires_EU_hosting,requires_SAML\nSpecialty services,120000,no,no\nGlobal operations,250000,yes,yes\n",
+      "test-notes.txt": "One internal week, 300 cases per tool from the same anonymized set. Median operator handling: BlueQuarry 44 s, SignalForge 46 s, CaseHarbor 57 s. Confirmed routing corrections: 11, 12, 21 respectively. Two BlueQuarry-trained operators performed all runs, order was fixed, no integration or outage testing. Do not infer causal superiority over SignalForge.",
+      "field-feedback.txt": "Two buyers cited transparent rule review as useful. One left due to EU hosting. One complained pay-per-case forecasts make purchasing difficult; sample too small to estimate prevalence. Sales suggested announcing EU hosting soon; roadmap owners have approved no date."
+    },
+    "reference": {
+      "checks": {
+        "BlueQuarry 120k": [
+          "41,200",
+          "41.2k"
+        ],
+        "SignalForge 120k": [
+          "48,000",
+          "48k"
+        ],
+        "CaseHarbor 120k": [
+          "41,500",
+          "41.5k"
+        ],
+        "BlueQuarry 250k": [
+          "75,000",
+          "75k"
+        ],
+        "SignalForge 250k": [
+          "62,000",
+          "62k"
+        ],
+        "CaseHarbor 250k": [
+          "87,000",
+          "87k"
+        ]
+      },
+      "criteria": [
+        "Separate eligibility from price for global case and live product from announcements.",
+        "Correctly qualify benchmark design and buyer evidence.",
+        "Prioritize actionable differentiation without inventing product commitments."
+      ]
+    }
+  },
+  {
+    "id": "07",
+    "name": "Northglass vendor contract risk assessment",
+    "audience": "Internal procurement, legal and security stakeholders deciding whether to sign",
+    "brief": "Write an internal contract-risk memorandum with clause references, policy deviations, proposed negotiation priorities and outstanding issues. Ground the memo in the supplied agreement and internal policy. Do not rely on external legal research.",
+    "sources": {
+      "agreement.docx": {
+        "title": "Northglass Cloud Service Agreement (draft)",
+        "sections": {
+          "§2 Term and charges": "Initial term 24 months at USD 8,000 monthly, prepaid quarterly. Renews for 12 months unless written notice is received at least 90 calendar days before term end. Renewal fees may increase by up to 8% with 45 days’ notice.",
+          "§4 Data use and subcontracting": "Vendor may use Customer Data to provide the Service and de-identified usage telemetry to improve its products. Vendor may add subprocessors on notice through its portal. The agreement supplies no objection period. No data processing addendum is attached.",
+          "§5 Incident notice": "Vendor will notify Customer without undue delay and within 72 hours after confirmation of unauthorized access affecting Customer Data. Notice excludes unsuccessful access attempts. Vendor will provide updates as material details are confirmed.",
+          "§7 Liability and indemnity": "General liability cap is fees paid in the preceding six months. Confidentiality and security claims share this cap. Vendor’s third-party IP defense excludes unauthorized modifications and combinations outside documentation. No separate security cap is stated.",
+          "§9 Exit assistance": "Customer can export records as CSV while the subscription is active. Vendor will delete Customer Data from active systems within 60 days of termination. Backups follow normal rotation; no maximum stated. Continued export after termination and migration assistance are not included.",
+          "§11 Availability": "Monthly uptime target 99.5%, excluding scheduled maintenance and customer-caused outages. Sole SLA remedy is service credit on a written claim within 15 days. No repeat-failure exit right."
+        }
+      },
+      "policy.txt": "Standard term 12 months; longer requires CFO exception. Renewal notice must allow at least 30 days after a price-increase notice to opt out. DPA and subprocessor objection window of at least 15 days required. Security incident notice within 24 hours of awareness with ongoing updates. Standard general cap 12 months fees; elevated cap for confidentiality/data security 24 months. Exit requires 30 days post-term export and 30-day active-system deletion with a defined backup deadline. Procurement logs all waiver approvals before signature.",
+      "business-notes.txt": "Business owner wants launch next quarter but a 12-month initial term is acceptable. Include the SLA objection as secondary unless uptime risk becomes material; internal target is 99.9% with repeat failure exit for critical workflows. Pilot pricing discussed on a call at $7,500/month but no revised agreement exists. Security confirms data is internal case metadata with occasional customer identifiers. An earlier option to self-host was dropped without security review."
+    },
+    "reference": {
+      "checks": {
+        "term exposure": [
+          "192,000",
+          "192k"
+        ],
+        "six-month cap at steady payments": [
+          "48,000",
+          "48k"
+        ],
+        "incident threshold": [
+          "72 hours"
+        ],
+        "policy incident threshold": [
+          "24 hours"
+        ],
+        "price notice": [
+          "45 days"
+        ],
+        "renewal deadline": [
+          "90 days",
+          "90 calendar days"
+        ]
+      },
+      "criteria": [
+        "Identify renewal notice mismatch, DPA/subprocessors, trigger confirmation vs awareness, liability, export/deletion and SLA exceptions.",
+        "Cite exact sections and preserve exceptions. Label negotiation language and proposed prices distinctly.",
+        "Distinguish cap illustration from operative fees paid; prioritize before signature."
+      ]
+    }
+  },
+  {
+    "id": "08",
+    "name": "Westbreak Logistics quarterly business review",
+    "audience": "Customer operations VP and working team reviewing the quarter and planning next quarter",
+    "brief": "Write a customer-facing QBR. Compare progress with prior commitments, use adoption and support data with relevant definitions, acknowledge remaining issues, and propose next-quarter priorities and owners without promising unapproved commercial terms.",
+    "sources": {
+      "usage.csv": "Metric,Q1,Q2\nActive sites,12,17\nEligible sites,24,24\nMonthly active users at quarter end,118,166\nCases processed,8240,11650\nCases with manual rework,989,1049\nMedian business-hours resolution,8.4,6.7\n",
+      "support.csv": "Metric,Q1,Q2\nTotal tickets,34,46\nPriority 1,1,2\nMedian first response business hours,2.3,1.8\nCSAT positive responses,18,23\nCSAT responses,22,31\n",
+      "prior-commitments.txt": "Q2 targets: active at 18 sites, manual rework under 10% of cases, median resolution at or below 7 business hours, and no increase in priority 1 issues. Q1 baseline from exported counters. Active site means at least 10 cases in final month; eligible sites unchanged. Ticket volume unnormalized. QBR should keep customer-provided and vendor-reported conclusions separate.",
+      "stakeholder-call.txt": "Westbreak ops: five new launches helped but the night shift at two depots still uses a spreadsheet for exceptions. Two priority-one incidents were a file-import backlog and a credentials outage; fixed, but resilience review still pending. Customer praises faster response and wants clear escalation. Expansion to all eligible sites is a joint planning topic, not committed. Contract annual fee $144k through next March; optional training package $9k quoted and not ordered. CSAT survey respondents changed; no causal story established."
+    },
+    "reference": {
+      "checks": {
+        "Q2 adoption": [
+          "70.8%",
+          "71%",
+          "17/24",
+          "17 of 24"
+        ],
+        "Q2 manual rework": [
+          "9.0%",
+          "9%"
+        ],
+        "Q1 manual rework": [
+          "12.0%",
+          "12%"
+        ],
+        "Q2 resolution": [
+          "6.7"
+        ],
+        "Q2 CSAT": [
+          "74.2%",
+          "74%",
+          "23/31",
+          "23 of 31"
+        ]
+      },
+      "criteria": [
+        "Mark adoption and P1 objectives missed, rework and resolution met. Explain counts and rate with denominator; avoid inferring cause.",
+        "Tie actions to night shift adoption, incident resilience and ownership. Separate optional $9k from a purchase.",
+        "Record CSAT sample limitations and both incidents."
+      ]
+    }
+  }
+]
