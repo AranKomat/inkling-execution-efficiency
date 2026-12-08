@@ -57,7 +57,11 @@ def main(frozen_path, sources, report):
                                   "completion_tokens_details": {"reasoning_tokens": 3}}}
             dump(output / "generation" / f"{key}.json", {"response": response, "seconds": 0})
         tasks, rows = evaluate_input(output, frozen, jobs, sources)
-        plan, subset = evaluation_plan(tasks, rows, config)
+        plan, default_subset = evaluation_plan(tasks, rows, config)
+        extended_plan, subset = evaluation_plan(tasks, rows, config, include_pangram=True)
+        assert not default_subset and len(plan) == 808
+        assert all(extended_plan[key] == item for key, item in plan.items())
+        assert sum(item.endswith("--pangram") for item in extended_plan) == 101
         review, key = blind_pairs(tasks, rows, config)
         assert len(review) == len(key) == 64
         assert len(rows) == 404 and len(subset) == 8
@@ -68,7 +72,7 @@ def main(frozen_path, sources, report):
         result = {"generation_requests": len(jobs), "released_prose_controls": 16,
                   "human_tweet_controls": 4, "blind_pairs_on_mock_outputs": len(review),
                   "decider_requests_on_mock_outputs": 404, "fidelity_requests_on_mock_outputs": 404,
-                  "pangram_tasks": subset, "provider_calls": 0}
+                  "pangram_requests_default": 0, "pangram_tasks_if_enabled": subset, "provider_calls": 0}
         dump(report, result)
         print(json.dumps(result, indent=2))
 

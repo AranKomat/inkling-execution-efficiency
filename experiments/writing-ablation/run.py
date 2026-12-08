@@ -188,16 +188,17 @@ def evaluate_input(output, frozen, jobs, sources):
     return tasks, rows
 
 
-def evaluation_plan(tasks, rows, config):
-    rng = random.Random(config["blind_seed"])
+def evaluation_plan(tasks, rows, config, include_pangram=False):
     pangram_tasks = set()
-    for dataset in ("slopbench", "realistic"):
-        for fmt in ("email", "social", "essay", "slack"):
-            options = [key for key, task in sorted(tasks.items())
-                       if task["dataset"] == dataset and task["format"] == fmt]
-            if dataset == "realistic" and fmt == "social":
-                options = [key for key in options if tasks[key].get("reference_type") == "human"]
-            pangram_tasks.add(rng.choice(options))
+    if include_pangram:
+        rng = random.Random(config["blind_seed"])
+        for dataset in ("slopbench", "realistic"):
+            for fmt in ("email", "social", "essay", "slack"):
+                options = [key for key, task in sorted(tasks.items())
+                           if task["dataset"] == dataset and task["format"] == fmt]
+                if dataset == "realistic" and fmt == "social":
+                    options = [key for key in options if tasks[key].get("reference_type") == "human"]
+                pangram_tasks.add(rng.choice(options))
     plan = {}
     for key, row in rows.items():
         if not row["text"] or row.get("finish_reason") in ("length", "content_filter") or row.get("error"):
@@ -257,9 +258,12 @@ def main():
     parser.add_argument("sources", type=Path)
     parser.add_argument("output", type=Path)
     parser.add_argument("--live", action="store_true")
+    parser.add_argument("--pangram", action="store_true", help="Include the optional Pangram subset in evaluation")
     parser.add_argument("--limit", type=int)
     parser.add_argument("--workers", type=int, default=4)
     args = parser.parse_args()
+    if args.pangram and args.mode != "evaluate":
+        parser.error("--pangram is only available in evaluate mode")
     if args.workers < 1 or (args.limit is not None and args.limit < 1):
         parser.error("workers and limit must be positive")
     frozen = load(args.frozen)
@@ -278,7 +282,7 @@ def main():
         generation(args.output, jobs, args.workers)
     else:
         tasks, rows = evaluate_input(args.output, frozen, jobs, args.sources)
-        plan, pangram_tasks = evaluation_plan(tasks, rows, config)
+        plan, pangram_tasks = evaluation_plan(tasks, rows, config, include_pangram=args.pangram)
         review, key = blind_pairs(tasks, rows, config)
         dump(args.output / "local-metrics.json", rows)
         dump(args.output / "blind-review.json", review)
@@ -286,7 +290,9 @@ def main():
         dump(args.output / "evaluator-plan.json", plan)
         dump(args.output / "pangram-tasks.json", pangram_tasks)
         if args.live:
-            selected = list(plan.items())[:args.limit]
+            pending = [(identifier, item) for identifier, item in plan.items()
+                       if not (args.output / "evaluation" / f"{identifier}.json").exists()]
+            selected = pending[:args.limit]
             credentials = {item["credential"]: os.environ[item["credential"]] for _, item in selected}
 
             def score(pair):
