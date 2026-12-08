@@ -275,6 +275,8 @@ td,th{border:1px solid #d4dbcf;padding:.3em .6em}
 
 def render(root, entries, blind):
     title = "Blind enterprise artifact review" if blind else "Enterprise artifact analysis"
+    if entries and all(entry.get("harness") == "serial-artifact-agent" for entry in entries.values()):
+        title += " · Replication"
     page = [f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" '
             f'content="width=device-width,initial-scale=1"><title>{title}</title><style>{STYLE}</style>'
             f'<main><h1>{title}</h1>']

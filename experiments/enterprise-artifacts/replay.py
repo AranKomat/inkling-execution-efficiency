@@ -20,7 +20,7 @@ def requests(source):
             yield payload, raw.read_bytes()
 
 
-def replay(binary, source, dest, native=False):
+def replay(binary, source, dest, native=False, provider_sse=False):
     task = json.loads((source / "task.json").read_text())
     arm = source.name
     archive = list(requests(source))
@@ -41,9 +41,6 @@ def replay(binary, source, dest, native=False):
                     self.send_error(400, "Replay archive exhausted")
                     return
                 used.add(match)
-                if match == 0 and not incoming.get("tools") and native == ("input" not in incoming):
-                    self.send_error(400, "Replay transport mismatch")
-                    return
                 raw = archive[match][1].replace(str(source / "workspace").encode(),
                                                 str(record / "workspace").encode())
                 # The Linux capture uses a different absolute path than its local archive.
@@ -52,7 +49,7 @@ def replay(binary, source, dest, native=False):
                 trace.append({"request": match + 1, "time": time.monotonic(),
                               "tools": bool(incoming.get("tools"))})
                 body = raw
-                if not native:
+                if not (native or provider_sse):
                     saved = json.loads(raw)
                     if not saved.get("choices"):
                         self.send_error(400, "Captured response has no choices")
@@ -103,6 +100,8 @@ if __name__ == "__main__":
     p.add_argument("binary", type=lambda p: str(Path(p).resolve()))
     p.add_argument("source", type=lambda p: Path(p).resolve())
     p.add_argument("output", type=lambda p: Path(p).resolve())
-    p.add_argument("--native", action="store_true")
+    modes = p.add_mutually_exclusive_group()
+    modes.add_argument("--native", action="store_true", help="Replay native Responses SSE")
+    modes.add_argument("--provider-sse", action="store_true", help="Replay provider Chat Completions SSE")
     a = p.parse_args()
-    replay(a.binary, a.source, a.output, a.native)
+    replay(a.binary, a.source, a.output, a.native, a.provider_sse)

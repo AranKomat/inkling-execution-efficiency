@@ -38,7 +38,12 @@ def summarize(root):
             "wall_seconds", "exit_code", "word_count", "requests", "tool_calls", "input_tokens",
             "cached_input_tokens", "output_tokens", "visible_output_tokens", "reasoning_tokens",
             "reported_cost", "requests_with_usage", "requests_with_cost", "source_checks")}
+        task_id, arm = key.split("/")
+        request_dir = root / task_id / arm
+        provider_seconds = sum(json.loads(path.read_text())["seconds"]
+                               for path in request_dir.glob("request-*/timing.json"))
         trials[key].update(decider=decider, fidelity=findings, fidelity_cost=cost,
+                           harness=row.get("harness", "opencode"), provider_seconds=provider_seconds,
                            delivery_watchdog=bool(row.get("delivery_watchdog")), recovered=bool(row.get("recovery")))
     task_rows = []
     for task in TASKS:
@@ -55,8 +60,10 @@ def summarize(root):
 
 
 def markdown(task_rows):
-    lines = ["# Enterprise artifact OpenCode results", "",
-             "GPT-6.2 Sol Medium ran through OpenCode 1.19.6. The treatment appended the "
+    runners = {pair[arm].get("harness", "opencode") for pair in task_rows for arm in ("stock", "skill")}
+    runner = "the synchronous artifact runner" if runners == {"serial-artifact-agent"} else "OpenCode 1.19.6"
+    lines = ["# Enterprise artifact results", "",
+             f"GPT-6.2 Sol Medium ran through {runner}. The treatment appended the "
              "pinned full Work-humanizer skill, tells file, and supplied adapter. "
              "The same GPT model performed source-grounded fidelity scoring.",
              "", "## Per-task results", "",

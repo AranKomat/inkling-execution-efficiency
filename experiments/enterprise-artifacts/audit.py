@@ -17,18 +17,34 @@ def terminal(path):
     try:
         return json.loads(text)
     except ValueError:
-        for line in reversed(text.splitlines()):
+        finish, tools, last_usage = None, {}, {}
+        for line in text.splitlines():
             if line.startswith("data: {"):
                 try:
                     event = json.loads(line[6:])
                 except ValueError:
                     continue
-                if event["type"] in ("response.completed", "response.incomplete", "response.failed"):
+                if "choices" in event:
+                    last_usage = event.get("usage") or last_usage
+                    for choice in event["choices"]:
+                        finish = choice.get("finish_reason") or finish
+                        for call in choice.get("delta", {}).get("tool_calls") or []:
+                            previous = tools.setdefault(call["index"], {"function": {}})
+                            if call.get("id"):
+                                previous["id"] = call["id"]
+                            function = call.get("function", {})
+                            if function.get("name"):
+                                previous["function"]["name"] = function["name"]
+                    continue
+                if event.get("type") in ("response.completed", "response.incomplete", "response.failed"):
                     response = event["response"]
                     calls = [x for x in response.get("output", []) if x["type"] == "function_call"]
                     return {"choices": [{"finish_reason": "tool_calls" if calls else
                                          "stop" if response.get("status") == "completed" else "incomplete",
                                          "message": {"tool_calls": [{"function": x} for x in calls]}}]}
+        if finish:
+            return {"choices": [{"finish_reason": finish, "message": {"tool_calls": list(tools.values())}}],
+                    "usage": last_usage}
     return {}
 
 
@@ -46,8 +62,15 @@ def audit(root):
         response = terminal(last / "response.raw")
         choices = response.get("choices") or [{}]
         finish = choices[0].get("finish_reason")
-        calls = [call["function"]["name"] for call in choices[0].get("message", {}).get("tool_calls") or []]
-        events = [json.loads(line) for line in (run / "events.jsonl").read_text().splitlines()]
+        calls = [call["function"].get("name", "unknown") for call in choices[0].get("message", {}).get("tool_calls") or []]
+        event_path = run / "events.jsonl"
+        events = []
+        if event_path.exists():
+            for line in event_path.read_text().splitlines():
+                try:
+                    events.append(json.loads(line))
+                except ValueError:
+                    continue
         tool_events = [e.get("part", {}) for e in events if e["type"] == "tool_use"]
         artifact = run / "workspace" / task["target"]
         delivered = artifact.is_file() and "[COPY:" not in artifact.read_text()
@@ -69,7 +92,8 @@ def audit(root):
         rows.append({"run": str(run.relative_to(root)), "task": task["id"], "phase": phase,
                      "last_request": last.name, "finish": finish, "calls": calls, "artifact": delivered,
                      "exit": result.get("exit_code"), "watchdog": read(run / "delivery-watchdog.json"),
-                     "tool_events": len(tool_events), "terminal_event": events[-1]["type"] if events else None})
+                     "tool_events": len(tool_events), "terminal_event": events[-1]["type"] if events else None,
+                     "http_status": read(last / "timing.json").get("http_status")})
     return rows
 
 
