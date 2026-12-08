@@ -1,0 +1,19 @@
+{
+  "models": {
+    "mini": "thinkingmachines/inkling-2-mini",
+    "sol": "openai/gpt-6.2-sol",
+    "opus": "anthropic/claude-opus-5.5"
+  },
+  "reasoning_effort": "medium",
+  "max_tokens": 2048,
+  "arms": ["stock", "skill", "fewshot", "combined"],
+  "blind_seed": 1208,
+  "pangram_task_count": 8,
+  "source_revisions": {
+    "slop-index": "6cc469b881efe5a3ed0c4b4becc6f420dfa7b237",
+    "work-humanizer": "0a9065791d021f3dda695f3887cb2ae4c0eacbcf",
+    "peps": "11c90dd248b4d144a8ded297c40d14685087730f",
+    "tweet_v5": "e31c49de50777fc188d217996922206bbc128463",
+    "slop_dataset": "1596dabc91f817ff877f6efbf0224d703a5a7ab5"
+  }
+}

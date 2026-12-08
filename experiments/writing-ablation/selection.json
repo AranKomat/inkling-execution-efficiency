@@ -1,0 +1,8 @@
+{
+  "slopbench": ["email.cold.001","email.decline.001","email.badnews.001","email.intro_reply.001","email.scheduling.001","email.internal.002","social.x_post.001","social.x_reply.001","social.x_thread.002","social.linkedin_lesson.001","essay.blogpost.002","essay.argumentative.002","essay.commentary.002","slack.delay.001","slack.urgent.003","slack.review.001"],
+  "tweet_evaluation": ["x_natolambert_2126698887406641386","x_steipete_2114879798434758905","x_bcherny_2125292098165612585","x_garrytan_2125239920545366347"],
+  "tweet_examples": ["x_gdb_2119561347805687848","x_hamelhusain_2125287011770925320","x_yoheinakajima_2105701296921801100","x5_srush_nlp_2110792392274067922","fxt5_amasad_2124345037408686228","x5_mattpocockuk_2125567797656977783","x5_jeremyphoward_2067757468189679764","x5_leerob_2086114926142140804","x5_charliermarsh_2124965508432998640","x5_sama_2083221585792762171"],
+  "email_examples": [[6,4692],[0,6439],[1,9132],[2,3450],[6,3129],[3,3994],[10,8508],[9,703],[4,5355],[7,9088]],
+  "chat_examples": [152,30,154,114,141,308,2,225,262,374],
+  "essay_examples": [[8,"Introduction"],[257,"Rationale"],[313,"Abstract"],[380,"Motivation"],[405,"Motivation"],[498,"Rationale"],[557,"Abstract"],[572,"Abstract"],[585,"Abstract"],[544,"Abstract"]]
+}
