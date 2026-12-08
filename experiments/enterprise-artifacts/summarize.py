@@ -38,7 +38,8 @@ def summarize(root):
             "wall_seconds", "exit_code", "word_count", "requests", "tool_calls", "input_tokens",
             "cached_input_tokens", "output_tokens", "visible_output_tokens", "reasoning_tokens",
             "reported_cost", "requests_with_usage", "requests_with_cost", "source_checks")}
-        trials[key].update(decider=decider, fidelity=findings, fidelity_cost=cost)
+        trials[key].update(decider=decider, fidelity=findings, fidelity_cost=cost,
+                           delivery_watchdog=bool(row.get("delivery_watchdog")), recovered=bool(row.get("recovery")))
     task_rows = []
     for task in TASKS:
         identifier = task["id"]
@@ -46,7 +47,7 @@ def summarize(root):
         if not all(pair):
             continue
         stock, skill = pair
-        scores = [stock["decider"], skill["decider"]]
+        scores = [row["decider"] if not row["recovered"] else None for row in (stock, skill)]
         task_rows.append(dict(id=identifier, name=task["name"], stock=stock, skill=skill,
                               decider_delta=scores[1] - scores[0] if None not in scores else None))
     write_json(root / "paired-summary.json", task_rows)
@@ -67,20 +68,21 @@ def markdown(task_rows):
         lines.append(f"| {pair['name']} | {ds} | {s['wall_seconds']:.1f} → {w['wall_seconds']:.1f} "
                      f"| {s['requests']} → {w['requests']} | {s['tool_calls']} → {w['tool_calls']} |")
     lines += ["", "## Per-arm usage", "",
-              "| Arm | Artifacts | Mean Decider | Median seconds | Requests | Tool calls | Input | Cached input | Reasoning | Other output | Generation USD | Fidelity USD |",
-              "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
+              "| Arm | Artifacts | Clean exits | Mean Decider | Median seconds | Requests | Tool calls | Input | Cached input | Reasoning | Other output | Generation USD | Fidelity USD |",
+              "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
     for arm in ("stock", "skill"):
         group = [p[arm] for p in task_rows]
         if not group:
             continue
-        valid = sum(row["word_count"] > 0 and row["exit_code"] == 0 for row in group)
-        probabilities = [row["decider"] for row in group if row["decider"] is not None]
+        valid = sum(row["word_count"] > 0 and not row["recovered"] for row in group)
+        clean = sum(row["exit_code"] == 0 for row in group)
+        probabilities = [row["decider"] for row in group if row["decider"] is not None and not row["recovered"]]
         ds = f"{mean(probabilities)*100:.1f}" if probabilities else "—"
         totals = [sum(row[field] for row in group) for field in
                   ("requests", "tool_calls", "input_tokens", "cached_input_tokens", "reasoning_tokens", "visible_output_tokens")]
         gen = sum(row["reported_cost"] for row in group)
         fidelity = sum(row["fidelity_cost"] or 0 for row in group)
-        lines.append(f"| {arm} | {valid}/{len(group)} | {ds} | {median(r['wall_seconds'] for r in group):.1f} "
+        lines.append(f"| {arm} | {valid}/{len(group)} | {clean}/{len(group)} | {ds} | {median(r['wall_seconds'] for r in group):.1f} "
                      f"| {' | '.join(map(str, totals))} | {gen:.4f} | {fidelity:.4f} |")
     paired = [p["decider_delta"] for p in task_rows if p["decider_delta"] is not None]
     if paired:

@@ -225,7 +225,7 @@ def trial(binary, root, task, arm, key):
                 exitcode = None
         result = {"wall_seconds": time.monotonic() - started, "exit_code": exitcode, "arm": arm,
                   "task_id": task["id"], "fixture_only": key is None}
-    shutil.copytree(home, record / "home", ignore=shutil.ignore_patterns("cache"))
+    shutil.copytree(home, record / "home", ignore=shutil.ignore_patterns("cache", ".npm", "node_modules"))
     temporary_home.cleanup()
     write_json(record / "run.json", result)
     return result

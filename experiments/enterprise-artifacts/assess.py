@@ -225,6 +225,10 @@ def assess(root, key):
                 continue
             trial = json.loads((record / "run.json").read_text())
             file = record / "workspace" / task["target"]
+            recovery = record / "recovery.json"
+            recovered = not file.is_file() and recovery.is_file()
+            if recovered:
+                file = record / "recovered-artifact.md"
             artifact = file.read_text(encoding="utf-8") if file.is_file() else ""
             prose, markup, notes = extract(task, artifact)
             workspace = record / "workspace"
@@ -235,6 +239,11 @@ def assess(root, key):
                     notes.append(f"Frozen source changed or missing: {filename}.")
             entry = {**trial, **completed_usage(record), "source_checks": notes, "word_count": len(prose.split()),
                      "artifact": artifact, "prose": prose, "markup": markup, "scores": {}}
+            if recovered:
+                entry["recovery"] = json.loads(recovery.read_text())
+            watchdog = record / "delivery-watchdog.json"
+            if watchdog.exists():
+                entry["delivery_watchdog"] = json.loads(watchdog.read_text())
             (record / "detector-input.txt").write_text(prose, encoding="utf-8")
             if prose and not trial.get("fixture_only"):
                 findings = checker(prose)
@@ -283,7 +292,9 @@ def render(root, entries, blind):
             entry = entries.get((i, arm), {})
             name = side if blind else ("Stock OpenCode" if arm == "stock" else "OpenCode + Work-humanizer")
             page.append(f'<section class="column"><h3>{name}</h3>')
-            if entry.get("fixture_only") or not entry.get("prose"):
+            if entry.get("recovery") and not blind:
+                page.append("<p>Recovered from the model’s unexecuted patch after a runtime stall.</p>")
+            if entry.get("fixture_only") or not entry.get("prose") or (blind and entry.get("recovery")):
                 page.append("<p>Artifact unavailable.</p>")
             elif task["target"] == "index.html":
                 page.append('<iframe sandbox title="Landing page" srcdoc="' +
@@ -304,7 +315,13 @@ def render(root, entries, blind):
             page.append("</section>")
         page.append("</div>")
         if blind:
-            page.append('<p><label>Preference <select><option value="">Skip</option><option>Prefer left</option>'
+            reviewable = all(entries.get((i, arm), {}).get("prose")
+                             and not entries[i, arm].get("recovery")
+                             and not entries[i, arm].get("fixture_only") for arm in arms)
+            disabled = "" if reviewable else " disabled"
+            if not reviewable:
+                page.append("<p>A saved artifact is missing for this pair.</p>")
+            page.append(f'<p><label>Preference <select{disabled}><option value="">Skip</option><option>Prefer left</option>'
                         '<option>Prefer right</option><option>Tie</option><option>Neither satisfactory</option>'
                         '</select></label></p><label>Notes <textarea></textarea></label>')
         page.append("</article>")
