@@ -2,6 +2,7 @@
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
+from decimal import Decimal
 import html
 from html.parser import HTMLParser
 import importlib.util
@@ -77,9 +78,10 @@ def extract(task, artifact):
     if not prose:
         notes.append("No readable prose extracted.")
     if task["id"] == "04":
+        numeric_literals = {Decimal(value) for value in re.findall(r"(?<![\w.])\d+(?:\.\d+)?", artifact)}
         for value in ("15", "70", "65", "1.00", "1.30", "1.50", "7.2"):
-            if not re.search(rf"(?<![\d.]){re.escape(value)}(?![\d.])", artifact):
-                notes.append(f"Financial figure {value} absent in its canonical notation. Check equivalents manually.")
+            if Decimal(value) not in numeric_literals:
+                notes.append(f"Financial figure {value} not found as a number. Verify the figure in context.")
     if task["id"] == "05":
         for name in task["sources"]["requirements.json"]:
             if not re.search(rf"\b{re.escape(name)}\b", artifact):

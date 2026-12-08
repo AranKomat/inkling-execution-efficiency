@@ -36,7 +36,8 @@ def main():
         for arm in ("stock", "skill"):
             key = f"{id}/{arm}"
             record = assessed.get(key, {})
-            add(key, record.get("prose", "") if not record.get("fixture_only") else "", "New enterprise pilot")
+            origin = "New enterprise pilot · recovered from unexecuted patch" if record.get("recovery") else "New enterprise pilot"
+            add(key, record.get("prose", "") if not record.get("fixture_only") else "", origin)
     for number, section in HUMAN:
         repo = args.writing / "sources/peps"
         source = subprocess.check_output(
