@@ -24,7 +24,11 @@ is restricted to OpenAI through OpenRouter without fallback.
 
 The output limit is 8,192 tokens per response. Each trial has at most
 20 requests and 10 minutes. Captures and run files are local. A failed
-trial keeps its original logs. Use a new output directory for a retry so
+trial keeps its original logs. On Linux, `watchdog.py "$OPENCODE_BIN"
+"$RUN_ROOT"` can release a stalled trial after a terminal reply or
+three idle minutes after a provider response. Interventions retain the
+exit status and a delivery marker. `recover.py "$RUN_ROOT"` can extract
+a captured but unexecuted document patch as a separately labeled draft. Use a new output directory for a retry so
 that prior evidence remains intact.
 
 ## Reproduction
