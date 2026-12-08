@@ -48,7 +48,20 @@ def main():
     })
     neon_scores = {(task["id"], arm): scores(data, f"{task['id']}--{arm}")[0]
                    for task in shared for arm in NEON_COMPARE}
-    render(output / "prose-gemini-gpt-comparison.html", shared, rows, NEON_COMPARE,
+    recovery = data / "neon-recovery"
+    comparison_rows = dict(rows)
+    if (recovery / "local-metrics.json").exists():
+        recovered = load(recovery / "local-metrics.json")
+        for identifier, row in recovered.items():
+            if "--neon--" not in identifier or row.get("finish_reason") != "stop" or not row.get("text"):
+                continue
+            comparison_rows[identifier] = dict(row, display_note="8,192-token retry after the original draft reached its cap.")
+            path = recovery / "evaluation" / f"{identifier}--decider.json"
+            if path.exists():
+                probability = load(path).get("response", {}).get("answers", {}).get("human", {}).get("noul")
+                task, model, arm = identifier.split("--")
+                neon_scores[task, f"{model}--{arm}"] = probability
+    render(output / "prose-gemini-gpt-comparison.html", shared, comparison_rows, NEON_COMPARE,
            "Prose, Gemini Neon and GPT writing comparison", decider=neon_scores)
 
 

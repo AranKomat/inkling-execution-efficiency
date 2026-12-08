@@ -127,3 +127,8 @@ comparators on the 16 shared SlopBench tasks and the two highest and two
 lowest tasks by mean Decider score across Prose and the three GPT arms.
 The extremes page can also be rendered separately using
 `neon_report.py "$WRITING_DATA" --extremes-only`.
+
+For a separate display-only pass on token-capped Neon drafts, add
+`--recover-capped` to the Neon generation and evaluation commands. Retries
+use an 8,192-token cap. The primary summary uses the original cap, and the
+HTML labels recovered drafts.

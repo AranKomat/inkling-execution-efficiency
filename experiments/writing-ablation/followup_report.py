@@ -135,6 +135,8 @@ h4{margin:0 0 10px;font-size:14px;color:var(--accent);border-bottom:1px solid va
                 probability = decider.get((identifier, variant)) if decider is not None else None
                 annotation = f" · {probability * 100:.1f}" if probability is not None else ""
                 page.append(f'<section class="draft"><h4>{escape(LABELS[variant] + annotation)}</h4>')
+                if row.get("display_note"):
+                    page.append(f'<p class="status">{escape(row["display_note"])}</p>')
                 if not complete(row):
                     status = row.get("finish_reason") or row.get("error") or "missing output"
                     page.append(f'<p class="status">Incomplete draft ({escape(str(status))})</p>')

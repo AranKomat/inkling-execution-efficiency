@@ -77,6 +77,7 @@ def main():
     parser.add_argument("data", type=Path)
     parser.add_argument("--live", action="store_true")
     parser.add_argument("--neon", action="store_true", help="Run the two Gemini 4 Neon arms")
+    parser.add_argument("--recover-capped", action="store_true", help="Retry only capped Neon drafts at 8,192 tokens")
     parser.add_argument("--limit", type=int)
     parser.add_argument("--workers", type=int, default=12)
     args = parser.parse_args()
@@ -84,6 +85,9 @@ def main():
         parser.error("generate and evaluate require --live")
     if args.workers < 1 or (args.limit is not None and args.limit < 1):
         parser.error("workers and limit must be positive")
+
+    if args.recover_capped and not args.neon:
+        parser.error("--recover-capped requires --neon")
 
     data = args.data
     sources = data / "sources"
@@ -110,6 +114,17 @@ def main():
                           skill_sha256=hashlib.sha256(content).hexdigest())
     if len(extra) != expected_count or extra.keys() & original.keys():
         raise ValueError("Unexpected follow-up matrix")
+    if args.recover_capped:
+        initial_output = output
+        output = data / "neon-recovery"
+        capped = {}
+        for identifier, payload in extra.items():
+            record = load(initial_output / "generation" / f"{identifier}.json")
+            choices = record.get("response", {}).get("choices") or [{}]
+            if choices[0].get("finish_reason") == "length":
+                capped[identifier] = {**payload, "max_tokens": 8192}
+        extra = capped
+        provenance["recovery_max_tokens"] = 8192
     dump(output / "requests.json", extra)
     dump(output / "source.json", provenance)
 
