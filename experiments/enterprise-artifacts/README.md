@@ -8,15 +8,18 @@ guide, a strategy memo, and an incident postmortem. The rubric is
 held out from both agents, and only the writing brief and source files
 are staged in each workspace.
 
-OpenCode 1.19.6 uses its built-in OpenAI provider and native OpenAI
-Responses messages. The loopback gateway records the original and
+OpenCode 1.19.6 uses its built-in OpenRouter provider with the native
+GPT prompt and GPT tool selection. The gateway buffers the provider
+Chat Completions response and relays it in OpenCode's streaming format. The loopback gateway records the original and
 transmitted JSON for each request. It lengthens the existing developer
 message only for skill-arm agent requests, preserving the whole
 original developer message. OpenCode's auxiliary title-generation
 request is captured and treated the same in both conditions. OpenCode
 gets a disposable credential-free home. Read, search, patch and task
 planning tools are available to both arms. Shell and external files,
-network retrieval and delegation are denied. GPT's provider route
+network retrieval and delegation are denied. The cloud batch used
+a clean Git workspace, disabled background watchers and snapshots,
+and disabled Bun JIT to avoid runtime stalls. GPT's provider route
 is restricted to OpenAI through OpenRouter without fallback.
 
 The output limit is 8,192 tokens per response. Each trial has at most
@@ -54,6 +57,7 @@ Keep the two smoke artifacts as the primary task-01 pair if the smoke
 passes. Repeat assessment using the same command. The assessor saves
 detector inputs, agent metrics, checker outputs, factual judgments, a
 blind preference form with a separate key, and an unblinded view.
+Run `python3 summarize.py "$PAID_SMOKE"` for the paired results.
 GPT-6.2 Sol judges all artifacts and is also the generation model.
 
 Prepare the manual detector manifest with:

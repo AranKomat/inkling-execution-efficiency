@@ -66,7 +66,8 @@ def append_system(payload, arm):
     instructions = payload.get("instructions")
     if isinstance(instructions, str) and instructions:
         return {**payload, "instructions": instructions + appendix}
-    items = [dict(item) for item in payload.get("input", [])]
+    field = "messages" if "messages" in payload else "input"
+    items = [dict(item) for item in payload.get(field, [])]
     candidates = [item for item in items if item.get("role") in ("system", "developer")]
     if not candidates:
         raise ValueError("No native OpenCode system instructions in the outgoing request")
@@ -78,7 +79,26 @@ def append_system(payload, arm):
         last["content"] = [*content[:-1], {**content[-1], "text": content[-1]["text"] + appendix}]
     else:
         raise ValueError("No appendable OpenCode system text")
-    return {**payload, "input": items}
+    return {**payload, field: items}
+
+
+def chat_events(completion):
+    """Relay a completed Chat response through OpenCode's streaming adapter."""
+    choice = completion["choices"][0]
+    message = choice["message"]
+    delta = {key: message[key] for key in ("role", "content", "reasoning", "reasoning_details", "tool_calls")
+             if message.get(key) is not None}
+    if "tool_calls" in delta:
+        delta["tool_calls"] = [{"index": i, **call} for i, call in enumerate(delta["tool_calls"])]
+    base = {"id": completion["id"], "object": "chat.completion.chunk",
+            "created": completion["created"], "model": completion["model"]}
+    events = [
+        {**base, "choices": [{"index": 0, "delta": delta, "finish_reason": None}]},
+        {**base, "choices": [{"index": 0, "delta": {}, "finish_reason": choice["finish_reason"]}],
+         "usage": completion.get("usage", {})},
+    ]
+    return ("".join("data: " + json.dumps(event) + "\n\n" for event in events) +
+            "data: [DONE]\n\n").encode()
 
 
 @contextmanager
@@ -94,7 +114,7 @@ def gateway(record, arm, key):
 
         def do_POST(self):
             nonlocal count
-            if self.path != "/v1/responses":
+            if self.path != "/v1/chat/completions":
                 self.send_error(404)
                 return
             with lock:
@@ -113,10 +133,12 @@ def gateway(record, arm, key):
                 (folder / "error.txt").write_text(str(error))
                 self.send_error(400, str(error))
                 return
-            outbound = {**outgoing, "model": CONFIG["model"],
-                        "max_output_tokens": CONFIG["output_cap"],
+            outbound = {**outgoing, "model": CONFIG["model"], "stream": False,
+                        "max_tokens": CONFIG["output_cap"],
                         "provider": {"order": ["OpenAI"], "allow_fallbacks": False,
                                      "require_parameters": True}}
+            if payload.get("tools"):
+                outbound["reasoning"] = {"effort": CONFIG["reasoning"]}
             write_json(folder / "provider.json", outbound)
             if not key:
                 body = json.dumps({"error": {"message": "Local prompt capture complete"}}).encode()
@@ -125,7 +147,7 @@ def gateway(record, arm, key):
                 self.end_headers()
                 self.wfile.write(body)
                 return
-            request = Request(OR + "/responses", json.dumps(outbound).encode(),
+            request = Request(OR + "/chat/completions", json.dumps(outbound).encode(),
                               {"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
             started = time.monotonic()
             status = 0
@@ -134,14 +156,20 @@ def gateway(record, arm, key):
                     response = urlopen(request, timeout=150)
                 except HTTPError as error:
                     response = error
-                with response, (folder / "response.raw").open("wb") as capture:
+                with response:
                     status = response.code
-                    self.send_response(status)
-                    self.send_header("Content-Type", response.headers.get("Content-Type", "application/json"))
-                    self.end_headers()
-                    while line := response.readline():
-                        capture.write(line)
-                        self.wfile.write(line)
+                    body = response.read()
+                    (folder / "response.raw").write_bytes(body)
+                if status == 200 and json.loads(body).get("choices"):
+                    body = chat_events(json.loads(body))
+                    content_type = "text/event-stream"
+                else:
+                    content_type = "application/json"
+                self.send_response(status)
+                self.send_header("Content-Type", content_type)
+                self.send_header("Content-Length", str(len(body)))
+                self.end_headers()
+                self.wfile.write(body)
             except (BrokenPipeError, ConnectionResetError, TimeoutError) as error:
                 (folder / "transport-error.txt").write_text(str(error), encoding="utf-8")
             finally:
@@ -162,32 +190,33 @@ def trial(binary, root, task, arm, key):
     record.mkdir(parents=True)
     workspace = record / "workspace"
     materialize(task, workspace)
+    subprocess.run(["git", "init", "-q", str(workspace)], check=True)
     temporary_home = TemporaryDirectory(prefix="enterprise-opencode-", dir="/tmp")
     home = Path(temporary_home.name)
     write_json(record / "task.json", task)
     env = {k: os.environ[k] for k in ("PATH", "LANG", "TMPDIR") if k in os.environ}
     env.update(HOME=str(home), XDG_CONFIG_HOME=str(home / "config"), XDG_DATA_HOME=str(home / "data"),
                XDG_CACHE_HOME=str(home / "cache"), XDG_STATE_HOME=str(home / "state"),
-               OPENAI_API_KEY="loopback-only", OPENCODE_DISABLE_AUTOUPDATE="true",
+               OPENROUTER_API_KEY="loopback-only", OPENCODE_DISABLE_AUTOUPDATE="true",
                OPENCODE_DISABLE_DEFAULT_PLUGINS="true", OPENCODE_DISABLE_LSP_DOWNLOAD="true",
-               OPENCODE_DISABLE_CLAUDE_CODE="true", OPENCODE_DISABLE_EXTERNAL_SKILLS="true")
+               OPENCODE_DISABLE_CLAUDE_CODE="true", OPENCODE_DISABLE_EXTERNAL_SKILLS="true",
+               BUN_JSC_useJIT="false", OPENCODE_DISABLE_FFF="true", OPENCODE_EXPERIMENTAL_DISABLE_FILEWATCHER="true")
     with gateway(record, arm, key) as endpoint:
         config = {
             "$schema": "https://opencode.ai/config.json",
-            "autoupdate": False, "share": "disabled", "enabled_providers": ["openai"],
-            "provider": {"openai": {"options": {"baseURL": endpoint}, "models": {
-                "gpt-6.2-sol": {"name": "GPT-6.2 Sol", "limit": {"context": 128000, "output": CONFIG["output_cap"]},
-                                "variants": {"medium": {"reasoningEffort": "medium"}}}}}},
+            "autoupdate": False, "share": "disabled", "enabled_providers": ["openrouter"],
+            "provider": {"openrouter": {"options": {"baseURL": endpoint}, "models": {
+                CONFIG["model"]: {"name": "GPT-6.2 Sol", "reasoning": True, "tool_call": True,
+                                  "limit": {"context": 128000, "output": CONFIG["output_cap"]}}}}},
             "permission": {"bash": "deny", "external_directory": "deny", "webfetch": "deny",
                            "websearch": "deny", "task": "deny", "skill": "deny", "question": "deny"},
-            "lsp": False,
+            "lsp": False, "snapshot": False,
         }
         write_json(record / "opencode.json", config)
         env["OPENCODE_CONFIG"] = str(record / "opencode.json")
         started = time.monotonic()
         with (record / "events.jsonl").open("wb") as stdout, (record / "stderr.log").open("wb") as stderr:
-            command = [binary, "run", "--format", "json", "--model", "openai/gpt-6.2-sol",
-                       "--variant", "medium", "Read TASK.md and complete the requested artifact."]
+            command = [binary, "run", "--format", "json", "--model", f"openrouter/{CONFIG['model']}", "Read TASK.md and complete the requested artifact."]
             try:
                 process = subprocess.run(command, env=env, cwd=workspace, stdout=stdout, stderr=stderr,
                                          timeout=CONFIG["run_timeout_seconds"])

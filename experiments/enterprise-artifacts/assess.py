@@ -122,7 +122,28 @@ def completed_usage(record):
         raw = path.with_name("response.raw")
         if not raw.is_file():
             continue
-        for line in raw.read_text(errors="replace").splitlines():
+        text = raw.read_text(errors="replace")
+        if text.lstrip().startswith("{"):
+            try:
+                reply = json.loads(text)
+            except json.JSONDecodeError:
+                continue
+            usage = reply.get("usage") or {}
+            if usage:
+                totals["requests_with_usage"] += 1
+                totals["requests_with_cost"] += usage.get("cost") is not None
+                output = usage.get("completion_tokens") or 0
+                reasoning = (usage.get("completion_tokens_details") or {}).get("reasoning_tokens", 0) or 0
+                totals["input_tokens"] += usage.get("prompt_tokens") or 0
+                totals["cached_input_tokens"] += (usage.get("prompt_tokens_details") or {}).get("cached_tokens") or 0
+                totals["output_tokens"] += output
+                totals["reasoning_tokens"] += reasoning
+                totals["visible_output_tokens"] += output - reasoning
+                totals["reported_cost"] += usage.get("cost") or 0
+                choice = (reply.get("choices") or [{}])[0]
+                totals["tool_calls"] += len(choice.get("message", {}).get("tool_calls") or [])
+            continue
+        for line in text.splitlines():
             if not line.startswith("data: {"):
                 continue
             try:

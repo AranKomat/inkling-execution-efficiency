@@ -6,6 +6,12 @@ from pathlib import Path
 from experiment import CONFIG, PROMPTS, HERE, append_system, verify_sources
 
 
+def system_contents(payload, field):
+    content = [item["content"] for item in payload[field] if item["role"] in ("system", "developer")]
+    return "".join(value if isinstance(value, str) else "".join(part["text"] for part in value)
+                   for value in content)
+
+
 def inspect(run, arm):
     appendix = "\n\n" + "\n\n".join((HERE / f).read_bytes().decode() for f in PROMPTS)
     agents = []
@@ -13,14 +19,15 @@ def inspect(run, arm):
         sent = json.loads(path.read_text())
         native = json.loads(path.with_name("opencode.json").read_text())
         expected = append_system(native, arm)
-        for key in ("input", "reasoning", "tools"):
+        field = "messages" if "messages" in native else "input"
+        for key in (field, "tools"):
             assert sent.get(key) == expected.get(key), (path, key)
         assert sent["model"] == CONFIG["model"], path
         if not native.get("tools"):
             continue
         assert sent["reasoning"]["effort"] == CONFIG["reasoning"], path
-        text = next(item["content"] for item in sent["input"] if item["role"] == "developer")
-        original = next(item["content"] for item in native["input"] if item["role"] == "developer")
+        text = system_contents(sent, field)
+        original = system_contents(native, field)
         assert text.count(appendix) == (arm == "skill"), path
         assert text == original + (appendix if arm == "skill" else ""), path
         agents.append(sent["tools"])
@@ -42,7 +49,7 @@ def main():
         result[pair.name] = {"stock": len(stock), "skill": len(skill)}
     assert result, "No task directories"
     print(json.dumps({"model": CONFIG["model"], "reasoning": {"effort": CONFIG["reasoning"]},
-                      "tools": [tool["name"] for tool in stock[0]], "appendix_bytes": appendix_bytes,
+                      "tools": [tool.get("function", tool)["name"] for tool in stock[0]], "appendix_bytes": appendix_bytes,
                       "verified": True, "primary_requests": result}, indent=2))
 
 
