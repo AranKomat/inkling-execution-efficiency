@@ -63,7 +63,7 @@ def materialize(task, workspace):
 def append_system(payload, arm):
     if arm == "stock" or not payload.get("tools"):
         return payload
-    appendix = "\n\n" + "\n\n".join((HERE / name).read_bytes().decode("utf-8") for name in PROMPTS)
+    appendix = "\n\n" + "\n\n".join((HERE / name).read_bytes().decode("utf-8") for name in (*PROMPTS[:-1], "AGENT-ADAPTER-genre.md" if arm == "genre" else PROMPTS[-1]))
     instructions = payload.get("instructions")
     if isinstance(instructions, str) and instructions:
         return {**payload, "instructions": instructions + appendix}

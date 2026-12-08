@@ -1,0 +1,3081 @@
+{
+  "model": "openai/gpt-6.2-sol",
+  "reasoning": "medium",
+  "dispatch_seed": 32051,
+  "trial_order": [
+    [
+      "03",
+      "skill",
+      2
+    ],
+    [
+      "06",
+      "skill",
+      2
+    ],
+    [
+      "05",
+      "stock",
+      2
+    ],
+    [
+      "03",
+      "genre",
+      1
+    ],
+    [
+      "06",
+      "stock",
+      2
+    ],
+    [
+      "03",
+      "genre",
+      2
+    ],
+    [
+      "04",
+      "stock",
+      1
+    ],
+    [
+      "08",
+      "skill",
+      1
+    ],
+    [
+      "08",
+      "stock",
+      2
+    ],
+    [
+      "04",
+      "genre",
+      2
+    ],
+    [
+      "03",
+      "stock",
+      1
+    ],
+    [
+      "05",
+      "genre",
+      1
+    ],
+    [
+      "08",
+      "stock",
+      1
+    ],
+    [
+      "04",
+      "skill",
+      1
+    ],
+    [
+      "07",
+      "stock",
+      2
+    ],
+    [
+      "03",
+      "skill",
+      1
+    ],
+    [
+      "05",
+      "skill",
+      1
+    ],
+    [
+      "06",
+      "genre",
+      2
+    ],
+    [
+      "07",
+      "skill",
+      1
+    ],
+    [
+      "06",
+      "genre",
+      1
+    ],
+    [
+      "07",
+      "genre",
+      1
+    ],
+    [
+      "07",
+      "stock",
+      1
+    ],
+    [
+      "05",
+      "skill",
+      2
+    ],
+    [
+      "07",
+      "genre",
+      2
+    ],
+    [
+      "08",
+      "skill",
+      2
+    ],
+    [
+      "04",
+      "stock",
+      2
+    ],
+    [
+      "08",
+      "genre",
+      2
+    ],
+    [
+      "04",
+      "skill",
+      2
+    ],
+    [
+      "07",
+      "skill",
+      2
+    ],
+    [
+      "06",
+      "skill",
+      1
+    ],
+    [
+      "08",
+      "genre",
+      1
+    ],
+    [
+      "05",
+      "stock",
+      1
+    ],
+    [
+      "06",
+      "stock",
+      1
+    ],
+    [
+      "04",
+      "genre",
+      1
+    ],
+    [
+      "03",
+      "stock",
+      2
+    ],
+    [
+      "05",
+      "genre",
+      2
+    ],
+    [
+      "02",
+      "genre",
+      1
+    ],
+    [
+      "02",
+      "stock",
+      1
+    ],
+    [
+      "01",
+      "genre",
+      1
+    ],
+    [
+      "02",
+      "skill",
+      1
+    ],
+    [
+      "01",
+      "skill",
+      1
+    ],
+    [
+      "01",
+      "stock",
+      1
+    ]
+  ],
+  "smoke_order": [
+    [
+      "05",
+      "stock",
+      1
+    ],
+    [
+      "05",
+      "skill",
+      1
+    ],
+    [
+      "05",
+      "genre",
+      1
+    ]
+  ],
+  "runs": [
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 245,
+      "requests": 10,
+      "tool_calls": 15,
+      "input_tokens": 41698,
+      "cached_input_tokens": 34600,
+      "reasoning_tokens": 68,
+      "visible_output_tokens": 1398,
+      "output_tokens": 1466,
+      "requests_with_usage": 10,
+      "requests_with_cost": 10,
+      "reported_cost": 0.035356,
+      "wall_seconds": 30.583912975000032,
+      "draw": 1,
+      "task": "01",
+      "arm": "stock",
+      "genre": "marketing",
+      "delivered": true,
+      "provider_seconds": 29.01921604100005,
+      "decider_cost": 0,
+      "decider": 0.6972345946104004,
+      "fidelity_cost": 0.013266,
+      "genre_cost": 0.0053385,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 1
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 1,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 226,
+      "requests": 10,
+      "tool_calls": 15,
+      "input_tokens": 107131,
+      "cached_input_tokens": 92352,
+      "reasoning_tokens": 655,
+      "visible_output_tokens": 1442,
+      "output_tokens": 2097,
+      "requests_with_usage": 10,
+      "requests_with_cost": 10,
+      "reported_cost": 0.0662407,
+      "wall_seconds": 44.56310773500002,
+      "draw": 1,
+      "task": "01",
+      "arm": "skill",
+      "genre": "marketing",
+      "delivered": true,
+      "provider_seconds": 44.52108348299993,
+      "decider_cost": 0,
+      "decider": 0.8109211965914366,
+      "fidelity_cost": 0.013761,
+      "genre_cost": 0.0052035,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 1
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 1,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 213,
+      "requests": 10,
+      "tool_calls": 15,
+      "input_tokens": 107336,
+      "cached_input_tokens": 94229,
+      "reasoning_tokens": 106,
+      "visible_output_tokens": 1406,
+      "output_tokens": 1512,
+      "requests_with_usage": 10,
+      "requests_with_cost": 10,
+      "reported_cost": 0.0572954,
+      "wall_seconds": 30.083823146000043,
+      "draw": 1,
+      "task": "01",
+      "arm": "genre",
+      "genre": "marketing",
+      "delivered": true,
+      "provider_seconds": 25.242017789999977,
+      "decider_cost": 0,
+      "decider": 0.7473794332188772,
+      "fidelity_cost": 0.013401,
+      "genre_cost": 0.0049935,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 1
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 1,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 256,
+      "requests": 7,
+      "tool_calls": 12,
+      "input_tokens": 25685,
+      "cached_input_tokens": 19957,
+      "reasoning_tokens": 69,
+      "visible_output_tokens": 1300,
+      "output_tokens": 1369,
+      "requests_with_usage": 7,
+      "requests_with_cost": 7,
+      "reported_cost": 0.0299382,
+      "wall_seconds": 29.979818499999965,
+      "draw": 1,
+      "task": "02",
+      "arm": "stock",
+      "genre": "marketing",
+      "delivered": true,
+      "provider_seconds": 28.01232578200006,
+      "decider_cost": 0,
+      "decider": 0.7536653617548559,
+      "fidelity_cost": 0.0110935,
+      "genre_cost": 0.005736,
+      "fixture_checks_passed": false,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 1
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 1,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 198,
+      "requests": 12,
+      "tool_calls": 15,
+      "input_tokens": 130627,
+      "cached_input_tokens": 117222,
+      "reasoning_tokens": 112,
+      "visible_output_tokens": 1923,
+      "output_tokens": 2035,
+      "requests_with_usage": 12,
+      "requests_with_cost": 12,
+      "reported_cost": 0.0655667,
+      "wall_seconds": 48.79970087100003,
+      "draw": 1,
+      "task": "02",
+      "arm": "skill",
+      "genre": "marketing",
+      "delivered": true,
+      "provider_seconds": 40.403390550999916,
+      "decider_cost": 0,
+      "decider": 0.7642382483160473,
+      "fidelity_cost": 0.0126335,
+      "genre_cost": 0.005576,
+      "fixture_checks_passed": false,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 1
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 196,
+      "requests": 9,
+      "tool_calls": 14,
+      "input_tokens": 96604,
+      "cached_input_tokens": 82297,
+      "reasoning_tokens": 37,
+      "visible_output_tokens": 1418,
+      "output_tokens": 1455,
+      "requests_with_usage": 9,
+      "requests_with_cost": 9,
+      "reported_cost": 0.0576407,
+      "wall_seconds": 32.908768461999955,
+      "draw": 1,
+      "task": "02",
+      "arm": "genre",
+      "genre": "marketing",
+      "delivered": true,
+      "provider_seconds": 29.338417031999995,
+      "decider_cost": 0,
+      "decider": 0.7647832044807514,
+      "fidelity_cost": 0.012016,
+      "genre_cost": 0.0052485,
+      "fixture_checks_passed": false,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 1
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 1,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 500,
+      "requests": 12,
+      "tool_calls": 15,
+      "input_tokens": 46163,
+      "cached_input_tokens": 39929,
+      "reasoning_tokens": 217,
+      "visible_output_tokens": 1679,
+      "output_tokens": 1896,
+      "requests_with_usage": 12,
+      "requests_with_cost": 12,
+      "reported_cost": 0.0384744,
+      "wall_seconds": 29.776409199,
+      "draw": 1,
+      "task": "03",
+      "arm": "stock",
+      "genre": "research",
+      "delivered": true,
+      "provider_seconds": 29.74786030100006,
+      "decider_cost": 0,
+      "decider": 0.3499534973729878,
+      "fidelity_cost": 0.0121935,
+      "genre_cost": 0.0094685,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 405,
+      "requests": 11,
+      "tool_calls": 12,
+      "input_tokens": 110448,
+      "cached_input_tokens": 98541,
+      "reasoning_tokens": 180,
+      "visible_output_tokens": 1389,
+      "output_tokens": 1569,
+      "requests_with_usage": 11,
+      "requests_with_cost": 11,
+      "reported_cost": 0.0552951,
+      "wall_seconds": 29.642934988999997,
+      "draw": 1,
+      "task": "03",
+      "arm": "skill",
+      "genre": "research",
+      "delivered": true,
+      "provider_seconds": 29.60691494499997,
+      "decider_cost": 0,
+      "decider": 0.508563157992005,
+      "fidelity_cost": 0.011991,
+      "genre_cost": 0.005026,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 1,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 515,
+      "requests": 12,
+      "tool_calls": 14,
+      "input_tokens": 123512,
+      "cached_input_tokens": 110893,
+      "reasoning_tokens": 180,
+      "visible_output_tokens": 1684,
+      "output_tokens": 1864,
+      "requests_with_usage": 12,
+      "requests_with_cost": 12,
+      "reported_cost": 0.061222799999999994,
+      "wall_seconds": 36.07016882899998,
+      "draw": 1,
+      "task": "03",
+      "arm": "genre",
+      "genre": "research",
+      "delivered": true,
+      "provider_seconds": 36.01559261400001,
+      "decider_cost": 0,
+      "decider": 0.6271686122058189,
+      "fidelity_cost": 0.0124685,
+      "genre_cost": 0.0086035,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 364,
+      "requests": 10,
+      "tool_calls": 11,
+      "input_tokens": 39086,
+      "cached_input_tokens": 33277,
+      "reasoning_tokens": 178,
+      "visible_output_tokens": 1440,
+      "output_tokens": 1618,
+      "requests_with_usage": 10,
+      "requests_with_cost": 10,
+      "reported_cost": 0.0340152,
+      "wall_seconds": 25.813569675999986,
+      "draw": 1,
+      "task": "04",
+      "arm": "stock",
+      "genre": "financial",
+      "delivered": true,
+      "provider_seconds": 25.753262790999997,
+      "decider_cost": 0,
+      "decider": 0.16608811064504483,
+      "fidelity_cost": 0.0121435,
+      "genre_cost": 0.010431,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 320,
+      "requests": 10,
+      "tool_calls": 13,
+      "input_tokens": 101284,
+      "cached_input_tokens": 89247,
+      "reasoning_tokens": 187,
+      "visible_output_tokens": 1357,
+      "output_tokens": 1544,
+      "requests_with_usage": 10,
+      "requests_with_cost": 10,
+      "reported_cost": 0.0543642,
+      "wall_seconds": 28.71364091000001,
+      "draw": 1,
+      "task": "04",
+      "arm": "skill",
+      "genre": "financial",
+      "delivered": true,
+      "provider_seconds": 28.673949077999936,
+      "decider_cost": 0,
+      "decider": 0.3412906453111305,
+      "fidelity_cost": 0.0095585,
+      "genre_cost": 0.009026,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 371,
+      "requests": 11,
+      "tool_calls": 12,
+      "input_tokens": 112910,
+      "cached_input_tokens": 100675,
+      "reasoning_tokens": 169,
+      "visible_output_tokens": 1427,
+      "output_tokens": 1596,
+      "requests_with_usage": 11,
+      "requests_with_cost": 11,
+      "reported_cost": 0.05658149999999999,
+      "wall_seconds": 35.37419771399999,
+      "draw": 1,
+      "task": "04",
+      "arm": "genre",
+      "genre": "financial",
+      "delivered": true,
+      "provider_seconds": 35.336279183999864,
+      "decider_cost": 0,
+      "decider": 0.4380166927650733,
+      "fidelity_cost": 0.013706,
+      "genre_cost": 0.0090735,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 830,
+      "requests": 9,
+      "tool_calls": 12,
+      "input_tokens": 37663,
+      "cached_input_tokens": 30957,
+      "reasoning_tokens": 76,
+      "visible_output_tokens": 1852,
+      "output_tokens": 1928,
+      "requests_with_usage": 9,
+      "requests_with_cost": 9,
+      "reported_cost": 0.0390397,
+      "wall_seconds": 45.650191872,
+      "draw": 1,
+      "task": "05",
+      "arm": "stock",
+      "genre": "PRD",
+      "delivered": true,
+      "provider_seconds": 27.68398732000002,
+      "decider_cost": 0,
+      "decider": 0.44991938970621675,
+      "fidelity_cost": 0.016771,
+      "genre_cost": 0.0063035,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 1
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 612,
+      "requests": 13,
+      "tool_calls": 15,
+      "input_tokens": 143456,
+      "cached_input_tokens": 129664,
+      "reasoning_tokens": 385,
+      "visible_output_tokens": 2270,
+      "output_tokens": 2655,
+      "requests_with_usage": 13,
+      "requests_with_cost": 13,
+      "reported_cost": 0.0739084,
+      "wall_seconds": 82.995724001,
+      "draw": 1,
+      "task": "05",
+      "arm": "skill",
+      "genre": "PRD",
+      "delivered": true,
+      "provider_seconds": 56.781796132,
+      "decider_cost": 0,
+      "decider": 0.5117666449951387,
+      "fidelity_cost": 0.0140385,
+      "genre_cost": 0.008251,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 1
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 549,
+      "requests": 12,
+      "tool_calls": 14,
+      "input_tokens": 134162,
+      "cached_input_tokens": 119481,
+      "reasoning_tokens": 535,
+      "visible_output_tokens": 2088,
+      "output_tokens": 2623,
+      "requests_with_usage": 12,
+      "requests_with_cost": 12,
+      "reported_cost": 0.0746326,
+      "wall_seconds": 70.083916507,
+      "draw": 1,
+      "task": "05",
+      "arm": "genre",
+      "genre": "PRD",
+      "delivered": true,
+      "provider_seconds": 53.519622776000006,
+      "decider_cost": 0,
+      "decider": 0.5779181083270298,
+      "fidelity_cost": 0.016251,
+      "genre_cost": 0.0052735,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 1,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 1,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 223,
+      "requests": 6,
+      "tool_calls": 8,
+      "input_tokens": 19781,
+      "cached_input_tokens": 14765,
+      "reasoning_tokens": 0,
+      "visible_output_tokens": 874,
+      "output_tokens": 874,
+      "requests_with_usage": 6,
+      "requests_with_cost": 6,
+      "reported_cost": 0.022495499999999998,
+      "wall_seconds": 14.581311051,
+      "draw": 1,
+      "task": "06",
+      "arm": "stock",
+      "genre": "technical documentation",
+      "delivered": true,
+      "provider_seconds": 14.567890181999871,
+      "decider_cost": 0,
+      "decider": 0.6997307256542934,
+      "fidelity_cost": 0.0102085,
+      "genre_cost": 0.003356,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 220,
+      "requests": 12,
+      "tool_calls": 14,
+      "input_tokens": 118286,
+      "cached_input_tokens": 106751,
+      "reasoning_tokens": 0,
+      "visible_output_tokens": 1241,
+      "output_tokens": 1241,
+      "requests_with_usage": 12,
+      "requests_with_cost": 12,
+      "reported_cost": 0.0518686,
+      "wall_seconds": 28.01230222700002,
+      "draw": 1,
+      "task": "06",
+      "arm": "skill",
+      "genre": "technical documentation",
+      "delivered": true,
+      "provider_seconds": 27.972694312999977,
+      "decider_cost": 0,
+      "decider": 0.7377720943454086,
+      "fidelity_cost": 0.009824,
+      "genre_cost": 0.002796,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 253,
+      "requests": 10,
+      "tool_calls": 11,
+      "input_tokens": 102000,
+      "cached_input_tokens": 90202,
+      "reasoning_tokens": 0,
+      "visible_output_tokens": 1247,
+      "output_tokens": 1247,
+      "requests_with_usage": 10,
+      "requests_with_cost": 10,
+      "reported_cost": 0.0509702,
+      "wall_seconds": 27.39160344000001,
+      "draw": 1,
+      "task": "06",
+      "arm": "genre",
+      "genre": "technical documentation",
+      "delivered": true,
+      "provider_seconds": 27.356816079000026,
+      "decider_cost": 0,
+      "decider": 0.8540245462966453,
+      "fidelity_cost": 0.011811,
+      "genre_cost": 0.0034485,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 1012,
+      "requests": 13,
+      "tool_calls": 16,
+      "input_tokens": 63231,
+      "cached_input_tokens": 54827,
+      "reasoning_tokens": 259,
+      "visible_output_tokens": 3263,
+      "output_tokens": 3522,
+      "requests_with_usage": 13,
+      "requests_with_cost": 13,
+      "reported_cost": 0.0616477,
+      "wall_seconds": 51.08388265299999,
+      "draw": 1,
+      "task": "07",
+      "arm": "stock",
+      "genre": "strategy",
+      "delivered": true,
+      "provider_seconds": 51.04216556000003,
+      "decider_cost": 0,
+      "decider": 0.31523531062897664,
+      "fidelity_cost": 0.0138685,
+      "genre_cost": 0.009291,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 1
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 830,
+      "requests": 13,
+      "tool_calls": 15,
+      "input_tokens": 137694,
+      "cached_input_tokens": 123882,
+      "reasoning_tokens": 440,
+      "visible_output_tokens": 2502,
+      "output_tokens": 2942,
+      "requests_with_usage": 13,
+      "requests_with_cost": 13,
+      "reported_cost": 0.0762827,
+      "wall_seconds": 55.55049888299999,
+      "draw": 1,
+      "task": "07",
+      "arm": "skill",
+      "genre": "strategy",
+      "delivered": true,
+      "provider_seconds": 55.496417971000085,
+      "decider_cost": 0,
+      "decider": 0.1427243001026636,
+      "fidelity_cost": 0.0140985,
+      "genre_cost": 0.007821,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 1,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 933,
+      "requests": 13,
+      "tool_calls": 16,
+      "input_tokens": 139608,
+      "cached_input_tokens": 125674,
+      "reasoning_tokens": 232,
+      "visible_output_tokens": 2500,
+      "output_tokens": 2732,
+      "requests_with_usage": 13,
+      "requests_with_cost": 13,
+      "reported_cost": 0.0746574,
+      "wall_seconds": 53.82151750899999,
+      "draw": 1,
+      "task": "07",
+      "arm": "genre",
+      "genre": "strategy",
+      "delivered": true,
+      "provider_seconds": 53.76701506500001,
+      "decider_cost": 0,
+      "decider": 0.2132601863753849,
+      "fidelity_cost": 0.0142335,
+      "genre_cost": 0.009726,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 414,
+      "requests": 10,
+      "tool_calls": 13,
+      "input_tokens": 37562,
+      "cached_input_tokens": 31608,
+      "reasoning_tokens": 50,
+      "visible_output_tokens": 1330,
+      "output_tokens": 1380,
+      "requests_with_usage": 10,
+      "requests_with_cost": 10,
+      "reported_cost": 0.0315528,
+      "wall_seconds": 30.972983384999992,
+      "draw": 1,
+      "task": "08",
+      "arm": "stock",
+      "genre": "postmortem",
+      "delivered": true,
+      "provider_seconds": 30.945932853000045,
+      "decider_cost": 0,
+      "decider": 0.46857214212054016,
+      "fidelity_cost": 0.011636,
+      "genre_cost": 0.004556,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 217,
+      "requests": 11,
+      "tool_calls": 14,
+      "input_tokens": 108403,
+      "cached_input_tokens": 97069,
+      "reasoning_tokens": 67,
+      "visible_output_tokens": 1161,
+      "output_tokens": 1228,
+      "requests_with_usage": 11,
+      "requests_with_cost": 11,
+      "reported_cost": 0.0502694,
+      "wall_seconds": 28.913079273999983,
+      "draw": 1,
+      "task": "08",
+      "arm": "skill",
+      "genre": "postmortem",
+      "delivered": true,
+      "provider_seconds": 28.86847227399997,
+      "decider_cost": 0,
+      "decider": 0.7958363547671506,
+      "fidelity_cost": 0.00947,
+      "genre_cost": 0.003188,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 273,
+      "requests": 12,
+      "tool_calls": 13,
+      "input_tokens": 124777,
+      "cached_input_tokens": 112729,
+      "reasoning_tokens": 105,
+      "visible_output_tokens": 1262,
+      "output_tokens": 1367,
+      "requests_with_usage": 12,
+      "requests_with_cost": 12,
+      "reported_cost": 0.05504490000000001,
+      "wall_seconds": 34.733185804000016,
+      "draw": 1,
+      "task": "08",
+      "arm": "genre",
+      "genre": "postmortem",
+      "delivered": true,
+      "provider_seconds": 34.69698413699996,
+      "decider_cost": 0,
+      "decider": 0.7308106264733338,
+      "fidelity_cost": 0.009026,
+      "genre_cost": 0.003474,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 1,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 474,
+      "requests": 8,
+      "tool_calls": 11,
+      "input_tokens": 26802,
+      "cached_input_tokens": 21404,
+      "reasoning_tokens": 166,
+      "visible_output_tokens": 1315,
+      "output_tokens": 1481,
+      "requests_with_usage": 8,
+      "requests_with_cost": 8,
+      "reported_cost": 0.030387900000000002,
+      "wall_seconds": 33.89745640800004,
+      "draw": 2,
+      "task": "03",
+      "arm": "stock",
+      "genre": "research",
+      "delivered": true,
+      "provider_seconds": 33.87799011299984,
+      "decider_cost": 0,
+      "decider": 0.32728457046380194,
+      "fidelity_cost": 0.0127085,
+      "genre_cost": 0.0054835,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 386,
+      "requests": 10,
+      "tool_calls": 11,
+      "input_tokens": 100917,
+      "cached_input_tokens": 89077,
+      "reasoning_tokens": 148,
+      "visible_output_tokens": 1363,
+      "output_tokens": 1511,
+      "requests_with_usage": 10,
+      "requests_with_cost": 10,
+      "reported_cost": 0.053602699999999996,
+      "wall_seconds": 33.95289595700001,
+      "draw": 2,
+      "task": "03",
+      "arm": "skill",
+      "genre": "research",
+      "delivered": true,
+      "provider_seconds": 33.90773773500001,
+      "decider_cost": 0,
+      "decider": 0.3212809220042403,
+      "fidelity_cost": 0.011831,
+      "genre_cost": 0.004966,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 1,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 501,
+      "requests": 12,
+      "tool_calls": 13,
+      "input_tokens": 130295,
+      "cached_input_tokens": 117097,
+      "reasoning_tokens": 293,
+      "visible_output_tokens": 1939,
+      "output_tokens": 2232,
+      "requests_with_usage": 12,
+      "requests_with_cost": 12,
+      "reported_cost": 0.06700669999999999,
+      "wall_seconds": 35.203548712000014,
+      "draw": 2,
+      "task": "03",
+      "arm": "genre",
+      "genre": "research",
+      "delivered": true,
+      "provider_seconds": 35.15074924699999,
+      "decider_cost": 0,
+      "decider": 0.5537562827577112,
+      "fidelity_cost": 0.0141085,
+      "genre_cost": 0.0084835,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 388,
+      "requests": 12,
+      "tool_calls": 15,
+      "input_tokens": 50112,
+      "cached_input_tokens": 43372,
+      "reasoning_tokens": 231,
+      "visible_output_tokens": 2135,
+      "output_tokens": 2366,
+      "requests_with_usage": 12,
+      "requests_with_cost": 12,
+      "reported_cost": 0.044741699999999995,
+      "wall_seconds": 39.077101954,
+      "draw": 2,
+      "task": "04",
+      "arm": "stock",
+      "genre": "financial",
+      "delivered": true,
+      "provider_seconds": 39.037262707000025,
+      "decider_cost": 0,
+      "decider": 0.1635186069253542,
+      "fidelity_cost": 0.0119585,
+      "genre_cost": 0.008806,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 347,
+      "requests": 10,
+      "tool_calls": 13,
+      "input_tokens": 101240,
+      "cached_input_tokens": 89242,
+      "reasoning_tokens": 143,
+      "visible_output_tokens": 1431,
+      "output_tokens": 1574,
+      "requests_with_usage": 10,
+      "requests_with_cost": 10,
+      "reported_cost": 0.05459420000000001,
+      "wall_seconds": 33.441390047,
+      "draw": 2,
+      "task": "04",
+      "arm": "skill",
+      "genre": "financial",
+      "delivered": true,
+      "provider_seconds": 33.40920113500016,
+      "decider_cost": 0,
+      "decider": 0.3111763954497542,
+      "fidelity_cost": 0.011911,
+      "genre_cost": 0.0080585,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 391,
+      "requests": 9,
+      "tool_calls": 13,
+      "input_tokens": 92747,
+      "cached_input_tokens": 80268,
+      "reasoning_tokens": 255,
+      "visible_output_tokens": 1466,
+      "output_tokens": 1721,
+      "requests_with_usage": 9,
+      "requests_with_cost": 9,
+      "reported_cost": 0.056342800000000005,
+      "wall_seconds": 27.96980249699999,
+      "draw": 2,
+      "task": "04",
+      "arm": "genre",
+      "genre": "financial",
+      "delivered": true,
+      "provider_seconds": 27.93469931299998,
+      "decider_cost": 0,
+      "decider": 0.23528285112901132,
+      "fidelity_cost": 0.011586,
+      "genre_cost": 0.0089235,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 772,
+      "requests": 11,
+      "tool_calls": 14,
+      "input_tokens": 43523,
+      "cached_input_tokens": 36934,
+      "reasoning_tokens": 208,
+      "visible_output_tokens": 1831,
+      "output_tokens": 2039,
+      "requests_with_usage": 11,
+      "requests_with_cost": 11,
+      "reported_cost": 0.04049389999999999,
+      "wall_seconds": 31.897500039999983,
+      "draw": 2,
+      "task": "05",
+      "arm": "stock",
+      "genre": "PRD",
+      "delivered": true,
+      "provider_seconds": 31.851082908999985,
+      "decider_cost": 0,
+      "decider": 0.562773098784336,
+      "fidelity_cost": 0.017306,
+      "genre_cost": 0.0069785,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 1,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 1,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 447,
+      "requests": 10,
+      "tool_calls": 12,
+      "input_tokens": 101898,
+      "cached_input_tokens": 89357,
+      "reasoning_tokens": 277,
+      "visible_output_tokens": 1361,
+      "output_tokens": 1638,
+      "requests_with_usage": 10,
+      "requests_with_cost": 10,
+      "reported_cost": 0.05642319999999999,
+      "wall_seconds": 39.672758645000016,
+      "draw": 2,
+      "task": "05",
+      "arm": "skill",
+      "genre": "PRD",
+      "delivered": true,
+      "provider_seconds": 39.63566614999996,
+      "decider_cost": 0,
+      "decider": 0.568132940373774,
+      "fidelity_cost": 0.0135585,
+      "genre_cost": 0.007541,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 1,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 676,
+      "requests": 12,
+      "tool_calls": 13,
+      "input_tokens": 124988,
+      "cached_input_tokens": 111961,
+      "reasoning_tokens": 385,
+      "visible_output_tokens": 1743,
+      "output_tokens": 2128,
+      "requests_with_usage": 12,
+      "requests_with_cost": 12,
+      "reported_cost": 0.0650116,
+      "wall_seconds": 34.67788120399996,
+      "draw": 2,
+      "task": "05",
+      "arm": "genre",
+      "genre": "PRD",
+      "delivered": true,
+      "provider_seconds": 34.63982331999995,
+      "decider_cost": 0,
+      "decider": 0.4501207286723077,
+      "fidelity_cost": 0.0173385,
+      "genre_cost": 0.007241,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 1,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 1,
+        "unsupported_claims": 0,
+        "qualification_errors": 1
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 216,
+      "requests": 11,
+      "tool_calls": 14,
+      "input_tokens": 39073,
+      "cached_input_tokens": 33910,
+      "reasoning_tokens": 0,
+      "visible_output_tokens": 1182,
+      "output_tokens": 1182,
+      "requests_with_usage": 11,
+      "requests_with_cost": 11,
+      "reported_cost": 0.028056499999999995,
+      "wall_seconds": 22.75790275700001,
+      "draw": 2,
+      "task": "06",
+      "arm": "stock",
+      "genre": "technical documentation",
+      "delivered": true,
+      "provider_seconds": 22.72239607200001,
+      "decider_cost": 0,
+      "decider": 0.7738366874056143,
+      "fidelity_cost": 0.009868,
+      "genre_cost": 0.00278,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 207,
+      "requests": 10,
+      "tool_calls": 11,
+      "input_tokens": 99506,
+      "cached_input_tokens": 88116,
+      "reasoning_tokens": 0,
+      "visible_output_tokens": 1121,
+      "output_tokens": 1121,
+      "requests_with_usage": 10,
+      "requests_with_cost": 10,
+      "reported_cost": 0.0484816,
+      "wall_seconds": 21.513489880999998,
+      "draw": 2,
+      "task": "06",
+      "arm": "skill",
+      "genre": "technical documentation",
+      "delivered": true,
+      "provider_seconds": 21.458886449999994,
+      "decider_cost": 0,
+      "decider": 0.6249846913311156,
+      "fidelity_cost": 0.010278,
+      "genre_cost": 0.00272,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 270,
+      "requests": 11,
+      "tool_calls": 14,
+      "input_tokens": 112125,
+      "cached_input_tokens": 100064,
+      "reasoning_tokens": 44,
+      "visible_output_tokens": 1356,
+      "output_tokens": 1400,
+      "requests_with_usage": 11,
+      "requests_with_cost": 11,
+      "reported_cost": 0.05408689999999999,
+      "wall_seconds": 27.287869148,
+      "draw": 2,
+      "task": "06",
+      "arm": "genre",
+      "genre": "technical documentation",
+      "delivered": true,
+      "provider_seconds": 27.238153953999984,
+      "decider_cost": 0,
+      "decider": 0.7649037871733653,
+      "fidelity_cost": 0.0109485,
+      "genre_cost": 0.003576,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 828,
+      "requests": 10,
+      "tool_calls": 13,
+      "input_tokens": 42276,
+      "cached_input_tokens": 35388,
+      "reasoning_tokens": 254,
+      "visible_output_tokens": 1865,
+      "output_tokens": 2119,
+      "requests_with_usage": 10,
+      "requests_with_cost": 10,
+      "reported_cost": 0.04185029999999999,
+      "wall_seconds": 34.14769988399999,
+      "draw": 2,
+      "task": "07",
+      "arm": "stock",
+      "genre": "strategy",
+      "delivered": true,
+      "provider_seconds": 34.121253422000024,
+      "decider_cost": 0,
+      "decider": 0.24995574244436414,
+      "fidelity_cost": 0.012121,
+      "genre_cost": 0.0057135,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 719,
+      "requests": 11,
+      "tool_calls": 12,
+      "input_tokens": 116795,
+      "cached_input_tokens": 103614,
+      "reasoning_tokens": 374,
+      "visible_output_tokens": 2190,
+      "output_tokens": 2564,
+      "requests_with_usage": 11,
+      "requests_with_cost": 11,
+      "reported_cost": 0.06893740000000001,
+      "wall_seconds": 51.42995862800001,
+      "draw": 2,
+      "task": "07",
+      "arm": "skill",
+      "genre": "strategy",
+      "delivered": true,
+      "provider_seconds": 51.38946866600003,
+      "decider_cost": 0,
+      "decider": 0.31379769964791315,
+      "fidelity_cost": 0.011686,
+      "genre_cost": 0.0084685,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 894,
+      "requests": 13,
+      "tool_calls": 15,
+      "input_tokens": 145299,
+      "cached_input_tokens": 129995,
+      "reasoning_tokens": 327,
+      "visible_output_tokens": 2725,
+      "output_tokens": 3052,
+      "requests_with_usage": 13,
+      "requests_with_cost": 13,
+      "reported_cost": 0.0815375,
+      "wall_seconds": 56.23983946000001,
+      "draw": 2,
+      "task": "07",
+      "arm": "genre",
+      "genre": "strategy",
+      "delivered": true,
+      "provider_seconds": 56.190579916000075,
+      "decider_cost": 0,
+      "decider": 0.2564761077800113,
+      "fidelity_cost": 0.0132435,
+      "genre_cost": 0.008896,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 1,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 446,
+      "requests": 13,
+      "tool_calls": 16,
+      "input_tokens": 50652,
+      "cached_input_tokens": 44636,
+      "reasoning_tokens": 69,
+      "visible_output_tokens": 1713,
+      "output_tokens": 1782,
+      "requests_with_usage": 13,
+      "requests_with_cost": 13,
+      "reported_cost": 0.0372596,
+      "wall_seconds": 40.695526545999996,
+      "draw": 2,
+      "task": "08",
+      "arm": "stock",
+      "genre": "postmortem",
+      "delivered": true,
+      "provider_seconds": 40.66254601,
+      "decider_cost": 0,
+      "decider": 0.38990763155274133,
+      "fidelity_cost": 0.010686,
+      "genre_cost": 0.004626,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 2,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 272,
+      "requests": 11,
+      "tool_calls": 14,
+      "input_tokens": 111236,
+      "cached_input_tokens": 99358,
+      "reasoning_tokens": 162,
+      "visible_output_tokens": 1416,
+      "output_tokens": 1578,
+      "requests_with_usage": 11,
+      "requests_with_cost": 11,
+      "reported_cost": 0.055315800000000005,
+      "wall_seconds": 34.52095497100001,
+      "draw": 2,
+      "task": "08",
+      "arm": "skill",
+      "genre": "postmortem",
+      "delivered": true,
+      "provider_seconds": 34.476781278000004,
+      "decider_cost": 0,
+      "decider": 0.6027600863289755,
+      "fidelity_cost": 0.009582,
+      "genre_cost": 0.00341,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 1,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    },
+    {
+      "exit_code": 0,
+      "status": "stop",
+      "word_count": 274,
+      "requests": 10,
+      "tool_calls": 13,
+      "input_tokens": 101573,
+      "cached_input_tokens": 89793,
+      "reasoning_tokens": 114,
+      "visible_output_tokens": 1169,
+      "output_tokens": 1283,
+      "requests_with_usage": 10,
+      "requests_with_cost": 10,
+      "reported_cost": 0.0511658,
+      "wall_seconds": 23.951707820999985,
+      "draw": 2,
+      "task": "08",
+      "arm": "genre",
+      "genre": "postmortem",
+      "delivered": true,
+      "provider_seconds": 23.917724612999933,
+      "decider_cost": 0,
+      "decider": 0.5087183221322077,
+      "fidelity_cost": 0.01018,
+      "genre_cost": 0.003388,
+      "fixture_checks_passed": true,
+      "genre_scores": {
+        "accuracy": 2,
+        "coverage": 2,
+        "qualifications": 2,
+        "precision": 2,
+        "reference_structure": 2,
+        "information_density": 1,
+        "register": 2,
+        "usefulness": 2
+      },
+      "fidelity_flag_counts": {
+        "material_omissions": 0,
+        "unsupported_claims": 0,
+        "qualification_errors": 0
+      }
+    }
+  ],
+  "mechanical_flagged_artifacts": {
+    "stock": {
+      "semicolons": 13,
+      "pause-and-point / closers / contrasts": 10
+    },
+    "skill": {
+      "pause-and-point / closers / contrasts": 8,
+      "marketing words": 2
+    },
+    "genre": {
+      "pause-and-point / closers / contrasts": 10,
+      "marketing words": 2
+    }
+  },
+  "cloud_estimated_usd": 0.007639,
+  "matched": {
+    "all": {
+      "skill": {
+        "decider": {
+          "n": 14,
+          "mean": 0.026241008016483967,
+          "median": 0.033348209748297664
+        },
+        "word_count": {
+          "n": 14,
+          "mean": 64.5,
+          "median": 53.5
+        },
+        "accuracy": {
+          "n": 14,
+          "mean": 0,
+          "median": 0.0
+        },
+        "coverage": {
+          "n": 14,
+          "mean": 0,
+          "median": 0.0
+        },
+        "qualifications": {
+          "n": 14,
+          "mean": 0.07142857142857142,
+          "median": 0.0
+        },
+        "precision": {
+          "n": 14,
+          "mean": 0,
+          "median": 0.0
+        },
+        "reference_structure": {
+          "n": 14,
+          "mean": 0,
+          "median": 0.0
+        },
+        "information_density": {
+          "n": 14,
+          "mean": -0.14285714285714285,
+          "median": 0.0
+        },
+        "register": {
+          "n": 14,
+          "mean": 0,
+          "median": 0.0
+        },
+        "usefulness": {
+          "n": 14,
+          "mean": 0,
+          "median": 0.0
+        }
+      },
+      "stock": {
+        "decider": {
+          "n": 14,
+          "mean": 0.09678171569414296,
+          "median": 0.09528746739156174
+        },
+        "word_count": {
+          "n": 14,
+          "mean": -47.07142857142857,
+          "median": -14.5
+        },
+        "accuracy": {
+          "n": 14,
+          "mean": 0,
+          "median": 0.0
+        },
+        "coverage": {
+          "n": 14,
+          "mean": 0,
+          "median": 0.0
+        },
+        "qualifications": {
+          "n": 14,
+          "mean": -0.07142857142857142,
+          "median": 0.0
+        },
+        "precision": {
+          "n": 14,
+          "mean": 0,
+          "median": 0.0
+        },
+        "reference_structure": {
+          "n": 14,
+          "mean": 0,
+          "median": 0.0
+        },
+        "information_density": {
+          "n": 14,
+          "mean": -0.21428571428571427,
+          "median": 0.0
+        },
+        "register": {
+          "n": 14,
+          "mean": 0,
+          "median": 0.0
+        },
+        "usefulness": {
+          "n": 14,
+          "mean": 0.07142857142857142,
+          "median": 0.0
+        }
+      }
+    },
+    "precision": {
+      "skill": {
+        "decider": {
+          "n": 12,
+          "mean": 0.035864243286552557,
+          "median": 0.06834367480230623
+        },
+        "word_count": {
+          "n": 12,
+          "mean": 76.5,
+          "median": 59.5
+        },
+        "accuracy": {
+          "n": 12,
+          "mean": 0,
+          "median": 0.0
+        },
+        "coverage": {
+          "n": 12,
+          "mean": 0,
+          "median": 0.0
+        },
+        "qualifications": {
+          "n": 12,
+          "mean": 0.08333333333333333,
+          "median": 0.0
+        },
+        "precision": {
+          "n": 12,
+          "mean": 0,
+          "median": 0.0
+        },
+        "reference_structure": {
+          "n": 12,
+          "mean": 0,
+          "median": 0.0
+        },
+        "information_density": {
+          "n": 12,
+          "mean": -0.16666666666666666,
+          "median": 0.0
+        },
+        "register": {
+          "n": 12,
+          "mean": 0,
+          "median": 0.0
+        },
+        "usefulness": {
+          "n": 12,
+          "mean": 0,
+          "median": 0.0
+        }
+      },
+      "stock": {
+        "decider": {
+          "n": 12,
+          "mean": 0.10780677819863574,
+          "median": 0.12340470460013972
+        },
+        "word_count": {
+          "n": 12,
+          "mean": -47.25,
+          "median": 5.0
+        },
+        "accuracy": {
+          "n": 12,
+          "mean": 0,
+          "median": 0.0
+        },
+        "coverage": {
+          "n": 12,
+          "mean": 0,
+          "median": 0.0
+        },
+        "qualifications": {
+          "n": 12,
+          "mean": -0.08333333333333333,
+          "median": 0.0
+        },
+        "precision": {
+          "n": 12,
+          "mean": 0,
+          "median": 0.0
+        },
+        "reference_structure": {
+          "n": 12,
+          "mean": 0,
+          "median": 0.0
+        },
+        "information_density": {
+          "n": 12,
+          "mean": -0.25,
+          "median": 0.0
+        },
+        "register": {
+          "n": 12,
+          "mean": 0,
+          "median": 0.0
+        },
+        "usefulness": {
+          "n": 12,
+          "mean": 0.08333333333333333,
+          "median": 0.0
+        }
+      }
+    },
+    "marketing": {
+      "skill": {
+        "decider": {
+          "n": 2,
+          "mean": -0.03149840360392758,
+          "median": -0.03149840360392758
+        },
+        "word_count": {
+          "n": 2,
+          "mean": -7.5,
+          "median": -7.5
+        },
+        "accuracy": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "coverage": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "qualifications": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "precision": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "reference_structure": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "information_density": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "register": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "usefulness": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        }
+      },
+      "stock": {
+        "decider": {
+          "n": 2,
+          "mean": 0.030631340667186202,
+          "median": 0.030631340667186202
+        },
+        "word_count": {
+          "n": 2,
+          "mean": -46,
+          "median": -46.0
+        },
+        "accuracy": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "coverage": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "qualifications": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "precision": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "reference_structure": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "information_density": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "register": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "usefulness": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        }
+      }
+    },
+    "research": {
+      "skill": {
+        "decider": {
+          "n": 2,
+          "mean": 0.17554040748364236,
+          "median": 0.17554040748364236
+        },
+        "word_count": {
+          "n": 2,
+          "mean": 112.5,
+          "median": 112.5
+        },
+        "accuracy": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "coverage": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "qualifications": {
+          "n": 2,
+          "mean": 1,
+          "median": 1.0
+        },
+        "precision": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "reference_structure": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "information_density": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "register": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "usefulness": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        }
+      },
+      "stock": {
+        "decider": {
+          "n": 2,
+          "mean": 0.25184341356337014,
+          "median": 0.25184341356337014
+        },
+        "word_count": {
+          "n": 2,
+          "mean": 21,
+          "median": 21.0
+        },
+        "accuracy": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "coverage": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "qualifications": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "precision": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "reference_structure": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "information_density": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "register": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "usefulness": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        }
+      }
+    },
+    "financial": {
+      "skill": {
+        "decider": {
+          "n": 2,
+          "mean": 0.010416251566599977,
+          "median": 0.010416251566599977
+        },
+        "word_count": {
+          "n": 2,
+          "mean": 47.5,
+          "median": 47.5
+        },
+        "accuracy": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "coverage": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "qualifications": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "precision": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "reference_structure": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "information_density": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "register": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "usefulness": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        }
+      },
+      "stock": {
+        "decider": {
+          "n": 2,
+          "mean": 0.1718464131618428,
+          "median": 0.1718464131618428
+        },
+        "word_count": {
+          "n": 2,
+          "mean": 5,
+          "median": 5.0
+        },
+        "accuracy": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "coverage": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "qualifications": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "precision": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "reference_structure": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "information_density": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "register": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "usefulness": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        }
+      }
+    },
+    "PRD": {
+      "skill": {
+        "decider": {
+          "n": 2,
+          "mean": -0.025930374184787608,
+          "median": -0.025930374184787608
+        },
+        "word_count": {
+          "n": 2,
+          "mean": 83,
+          "median": 83.0
+        },
+        "accuracy": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "coverage": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "qualifications": {
+          "n": 2,
+          "mean": -0.5,
+          "median": -0.5
+        },
+        "precision": {
+          "n": 2,
+          "mean": -0.5,
+          "median": -0.5
+        },
+        "reference_structure": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "information_density": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "register": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "usefulness": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        }
+      },
+      "stock": {
+        "decider": {
+          "n": 2,
+          "mean": 0.007673174254392373,
+          "median": 0.007673174254392373
+        },
+        "word_count": {
+          "n": 2,
+          "mean": -188.5,
+          "median": -188.5
+        },
+        "accuracy": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "coverage": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "qualifications": {
+          "n": 2,
+          "mean": -0.5,
+          "median": -0.5
+        },
+        "precision": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "reference_structure": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "information_density": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "register": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "usefulness": {
+          "n": 2,
+          "mean": 0.5,
+          "median": 0.5
+        }
+      }
+    },
+    "technical documentation": {
+      "skill": {
+        "decider": {
+          "n": 2,
+          "mean": 0.1280857738967432,
+          "median": 0.1280857738967432
+        },
+        "word_count": {
+          "n": 2,
+          "mean": 48,
+          "median": 48.0
+        },
+        "accuracy": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "coverage": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "qualifications": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "precision": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "reference_structure": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "information_density": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "register": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "usefulness": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        }
+      },
+      "stock": {
+        "decider": {
+          "n": 2,
+          "mean": 0.07268046020505142,
+          "median": 0.07268046020505142
+        },
+        "word_count": {
+          "n": 2,
+          "mean": 42,
+          "median": 42.0
+        },
+        "accuracy": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "coverage": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "qualifications": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "precision": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "reference_structure": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "information_density": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "register": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "usefulness": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        }
+      }
+    },
+    "strategy": {
+      "skill": {
+        "decider": {
+          "n": 2,
+          "mean": 0.006607147202409722,
+          "median": 0.006607147202409722
+        },
+        "word_count": {
+          "n": 2,
+          "mean": 139,
+          "median": 139.0
+        },
+        "accuracy": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "coverage": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "qualifications": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "precision": {
+          "n": 2,
+          "mean": 0.5,
+          "median": 0.5
+        },
+        "reference_structure": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "information_density": {
+          "n": 2,
+          "mean": -0.5,
+          "median": -0.5
+        },
+        "register": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "usefulness": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        }
+      },
+      "stock": {
+        "decider": {
+          "n": 2,
+          "mean": -0.04772737945897229,
+          "median": -0.04772737945897229
+        },
+        "word_count": {
+          "n": 2,
+          "mean": -6.5,
+          "median": -6.5
+        },
+        "accuracy": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "coverage": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "qualifications": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "precision": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "reference_structure": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "information_density": {
+          "n": 2,
+          "mean": -0.5,
+          "median": -0.5
+        },
+        "register": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "usefulness": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        }
+      }
+    },
+    "postmortem": {
+      "skill": {
+        "decider": {
+          "n": 2,
+          "mean": -0.0795337462452923,
+          "median": -0.0795337462452923
+        },
+        "word_count": {
+          "n": 2,
+          "mean": 29,
+          "median": 29.0
+        },
+        "accuracy": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "coverage": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "qualifications": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "precision": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "reference_structure": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "information_density": {
+          "n": 2,
+          "mean": -0.5,
+          "median": -0.5
+        },
+        "register": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "usefulness": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        }
+      },
+      "stock": {
+        "decider": {
+          "n": 2,
+          "mean": 0.19052458746613002,
+          "median": 0.19052458746613002
+        },
+        "word_count": {
+          "n": 2,
+          "mean": -156.5,
+          "median": -156.5
+        },
+        "accuracy": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "coverage": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "qualifications": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "precision": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "reference_structure": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "information_density": {
+          "n": 2,
+          "mean": -1,
+          "median": -1.0
+        },
+        "register": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        },
+        "usefulness": {
+          "n": 2,
+          "mean": 0,
+          "median": 0.0
+        }
+      }
+    }
+  },
+  "within_condition": [
+    {
+      "task": "03",
+      "arm": "stock",
+      "word_count_sd": 18.384776310850235,
+      "decider_sd": 0.016029351939707535
+    },
+    {
+      "task": "03",
+      "arm": "skill",
+      "word_count_sd": 13.435028842544403,
+      "decider_sd": 0.1324285390627277
+    },
+    {
+      "task": "03",
+      "arm": "genre",
+      "word_count_sd": 9.899494936611665,
+      "decider_sd": 0.051910355975457845
+    },
+    {
+      "task": "04",
+      "arm": "stock",
+      "word_count_sd": 16.97056274847714,
+      "decider_sd": 0.00181691350447731
+    },
+    {
+      "task": "04",
+      "arm": "skill",
+      "word_count_sd": 19.091883092036785,
+      "decider_sd": 0.02129399028732526
+    },
+    {
+      "task": "04",
+      "arm": "genre",
+      "word_count_sd": 14.142135623730951,
+      "decider_sd": 0.14335447419685907
+    },
+    {
+      "task": "05",
+      "arm": "stock",
+      "word_count_sd": 41.012193308819754,
+      "decider_sd": 0.07979962297119196
+    },
+    {
+      "task": "05",
+      "arm": "skill",
+      "word_count_sd": 116.67261889578035,
+      "decider_sd": 0.03985698969259702
+    },
+    {
+      "task": "05",
+      "arm": "genre",
+      "word_count_sd": 89.80256121069154,
+      "decider_sd": 0.09036639377172576
+    },
+    {
+      "task": "06",
+      "arm": "stock",
+      "word_count_sd": 4.949747468305833,
+      "decider_sd": 0.05240082808070992
+    },
+    {
+      "task": "06",
+      "arm": "skill",
+      "word_count_sd": 9.192388155425117,
+      "decider_sd": 0.07975273750382665
+    },
+    {
+      "task": "06",
+      "arm": "genre",
+      "word_count_sd": 12.020815280171307,
+      "decider_sd": 0.06301789312056415
+    },
+    {
+      "task": "07",
+      "arm": "stock",
+      "word_count_sd": 130.10764773832474,
+      "decider_sd": 0.0461596253362691
+    },
+    {
+      "task": "07",
+      "arm": "skill",
+      "word_count_sd": 78.48885271170677,
+      "decider_sd": 0.12096716089908159
+    },
+    {
+      "task": "07",
+      "arm": "genre",
+      "word_count_sd": 27.577164466275352,
+      "decider_sd": 0.03055827108043618
+    },
+    {
+      "task": "08",
+      "arm": "stock",
+      "word_count_sd": 22.627416997969522,
+      "decider_sd": 0.05562420886121138
+    },
+    {
+      "task": "08",
+      "arm": "skill",
+      "word_count_sd": 38.890872965260115,
+      "decider_sd": 0.13652553869882783
+    },
+    {
+      "task": "08",
+      "arm": "genre",
+      "word_count_sd": 0.7071067811865476,
+      "decider_sd": 0.15704297444895682
+    }
+  ]
+}

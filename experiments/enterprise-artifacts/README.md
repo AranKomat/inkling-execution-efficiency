@@ -100,3 +100,32 @@ within a batch, and the absence of OpenCode background requests are harness
 differences. New outputs must be reported as a separate condition.
 The `--seed` freezes a randomized dispatch order, and `--budget` reserves for
 calls before submitting them. Review the historical report separately.
+
+## Genre-aware adapter ablation
+
+`AGENT-ADAPTER-genre.md` contains the supplied complete adapter. The stock
+arm has no writing appendix. The original and genre-aware arms each append
+the pinned skill, tells file, and one complete adapter. All three arms use
+the synchronous runner and the same captured native OpenCode messages and
+tool schemas.
+
+Start with one matched approvals PRD triplet, inspect the saved
+`request-01/provider.json` files and artifacts, and save `order.json` as
+`smoke-order.json` before launching the full staged run.
+
+```sh
+python3 serial_agent.py serial-template.json "$GENRE_ROOT" \
+  --genre-ablation --smoke --task 05 --workers 3 --seed 32051 --budget 0.45
+cp "$GENRE_ROOT/order.json" "$GENRE_ROOT/smoke-order.json"
+python3 serial_agent.py serial-template.json "$GENRE_ROOT" \
+  --genre-ablation --task 01 --task 02 --task 03 --task 04 \
+  --task 05 --task 06 --task 07 --task 08 --workers 8 --seed 32051 --budget 2.7
+uv run --no-project --with markdown-it-py==4.3.0 python genre_eval.py "$GENRE_ROOT" --live
+```
+
+The full launcher retains the smoke results, dispatches two draws for each
+precision task, then one draw for each landing page. `genre_eval.py` keeps
+the original fidelity rubric and Decider scores alongside a separate
+source-grounded genre rubric. `review-index.html` links to the two draw
+pages for each blind comparison and the separate unblinded views. Raw
+captures, grader responses, artifacts and blind keys stay in the run root.

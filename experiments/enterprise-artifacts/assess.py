@@ -202,7 +202,7 @@ def load_checker():
     return module.check
 
 
-def assess(root, key):
+def assess(root, key, arms=("stock", "skill")):
     checker = load_checker()
     result = {}
     pending = []
@@ -221,7 +221,7 @@ def assess(root, key):
             scores[label] = json.loads(path.read_text())
 
     for task in TASKS:
-        for arm in ("stock", "skill"):
+        for arm in arms:
             record = root / task["id"] / arm
             if not (record / "run.json").is_file():
                 continue
@@ -269,32 +269,36 @@ h1,h2{font-family:Georgia,serif}article{background:white;border:1px solid #d4dbc
 .column{min-width:0;border:1px solid #d4dbcf;border-radius:5px;padding:14px}pre{white-space:pre-wrap;overflow-wrap:anywhere}
 iframe{width:100%;height:610px;border:0}textarea{width:95%;min-height:70px}table{border-collapse:collapse}
 td,th{border:1px solid #d4dbcf;padding:.3em .6em}
+@media(min-width:1200px){.columns.three{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:760px){.columns{grid-template-columns:1fr}}
 """
 
 
-def render(root, entries, blind):
+def render(root, entries, blind, *, comparison=("stock", "skill"), title_override=None, filename=None, seed=1208, task_ids=None):
     title = "Blind enterprise artifact review" if blind else "Enterprise artifact analysis"
     if entries and all(entry.get("harness") == "serial-artifact-agent" for entry in entries.values()):
         title += " · Replication"
+    title = title_override or title
     page = [f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" '
             f'content="width=device-width,initial-scale=1"><title>{title}</title><style>{STYLE}</style>'
             f'<main><h1>{title}</h1>']
     mapping = {}
-    order = random.Random(1208)
+    order = random.Random(seed)
     for task in TASKS:
         i = task["id"]
+        if task_ids is not None and i not in task_ids:
+            continue
         page.append(f'<article data-id="{i}"><h2>{html.escape(task["name"])}</h2><p>{html.escape(task["brief"])}</p>')
         page.append("<details><summary>Source materials</summary><pre>" +
                     html.escape(json.dumps(task["sources"], ensure_ascii=False, indent=2)) + "</pre></details>")
-        arms = ["stock", "skill"]
+        arms = list(comparison)
         if blind:
             order.shuffle(arms)
         mapping[i] = dict(zip(("left", "right"), arms))
-        page.append('<div class="columns">')
-        for side, arm in zip(("Left", "Right"), arms):
+        page.append('<div class="columns three">' if len(arms) == 3 else '<div class="columns">')
+        for side, arm in zip(("Left", "Right", "Third"), arms):
             entry = entries.get((i, arm), {})
-            name = side if blind else ("Stock OpenCode" if arm == "stock" else "OpenCode + Work-humanizer")
+            name = side if blind else {"stock": "Stock", "skill": "Original Work-humanizer", "genre": "Genre-aware Work-humanizer"}[arm]
             page.append(f'<section class="column"><h3>{name}</h3>')
             if entry.get("recovery") and not blind:
                 page.append("<p>Recovered from the model’s unexecuted patch after a runtime stall.</p>")
@@ -330,8 +334,10 @@ def render(root, entries, blind):
                         '</select></label></p><label>Notes <textarea></textarea></label>')
         page.append("</article>")
     if blind:
-        write_json(root / "blind-key.json", mapping)
-        page.append('''<button id="export">Download preferences</button>
+        write_json(root / (Path(filename).stem + "-key.json" if filename else "blind-key.json"), mapping)
+        export_name = f"{root.name}-{Path(filename).stem}-preferences.json" if filename else "enterprise-preferences.json"
+        page.append(f'<button id="export" data-filename="{html.escape(export_name, quote=True)}">Download preferences</button>')
+        page.append('''
 <script>
 const cards = [...document.querySelectorAll('article')];
 const storageKey = 'enterprise-review:' + location.pathname;
@@ -343,11 +349,11 @@ try {
 document.addEventListener('input',()=>{try{localStorage.setItem(storageKey,JSON.stringify(ratings()));}catch{}});
 document.querySelector('#export').onclick=()=>{
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(ratings(),null,2)],{type:'application/json'}));
-  a.download='enterprise-preferences.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+  a.download=document.querySelector('#export').dataset.filename;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
 };
 </script>''')
     page.append("</main></html>")
-    (root / ("blind-review.html" if blind else "analysis.html")).write_text("\n".join(page), encoding="utf-8")
+    (root / (filename or ("blind-review.html" if blind else "analysis.html"))).write_text("\n".join(page), encoding="utf-8")
 
 
 def main():

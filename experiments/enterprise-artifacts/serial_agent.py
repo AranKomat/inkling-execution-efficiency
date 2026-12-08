@@ -116,8 +116,8 @@ def load_template(path):
     return {"messages": [*system, user], "tools": payload["tools"]}
 
 
-def perform(output, task, arm, template, key, budget, cap):
-    record = output / task["id"] / arm
+def perform(output, task, arm, template, key, budget, cap, draw=None):
+    record = (output / f"draw-{draw}" if draw is not None else output) / task["id"] / arm
     record.mkdir(parents=True)
     workspace = record / "workspace"
     materialize(task, workspace)
@@ -191,7 +191,7 @@ def perform(output, task, arm, template, key, budget, cap):
                 events.write(json.dumps({"type":"tool_use","tool":name,"status":outcome,"output":result}) + "\n")
     result = {"wall_seconds": time.monotonic() - start, "exit_code": 0 if status == "stop" else 1,
               "task_id": task["id"], "arm": arm, "status": status, "fixture_only": False,
-              "harness": "serial-artifact-agent", "generation_cost": cost}
+              "harness": "serial-artifact-agent", "generation_cost": cost, "draw": draw}
     write_json(record / "run.json", result)
     print(json.dumps(result), flush=True)
     return cost
@@ -203,6 +203,8 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("--seed", type=int, default=1208)
     parser.add_argument("--budget", type=float, required=True)
+    parser.add_argument("--genre-ablation", action="store_true")
+    parser.add_argument("--smoke", action="store_true")
     parser.add_argument("--workers", type=int, default=1)
     parser.add_argument("--cap", type=int, default=8192)
     parser.add_argument("--task", action="append", required=True)
@@ -213,6 +215,27 @@ def main():
     args.output.mkdir(parents=True, exist_ok=True)
     pairs = [(task, arm) for task in TASKS if task["id"] in args.task for arm in ("stock", "skill")]
     random.Random(args.seed).shuffle(pairs)
+    if args.genre_ablation:
+        plan = [(task, arm, draw) for task in TASKS if task["id"] in args.task
+                for arm in ("stock", "skill", "genre")
+                for draw in range(1, (1 if args.smoke or task["id"] in ("01", "02") else 2) + 1)]
+        rng = random.Random(args.seed)
+        precision = [item for item in plan if item[0]["id"] not in ("01", "02")]
+        marketing = [item for item in plan if item[0]["id"] in ("01", "02")]
+        rng.shuffle(precision)
+        rng.shuffle(marketing)
+        plan = precision + marketing
+        write_json(args.output / "order.json", [[t["id"], arm, draw] for t, arm, draw in plan])
+        budget = Budget(args.budget)
+        with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
+            for group in (precision, marketing):
+                pending = [pool.submit(perform, args.output, t, arm, template, os.environ["OPENROUTER_API_KEY"],
+                                       budget, args.cap, draw)
+                           for t, arm, draw in group
+                           if not (args.output / f"draw-{draw}" / t["id"] / arm / "run.json").exists()]
+                for future in pending:
+                    future.result()
+        return
     write_json(args.output / "order.json", [[t["id"], arm] for t, arm in pairs])
     budget = Budget(args.budget)
     key = os.environ["OPENROUTER_API_KEY"]

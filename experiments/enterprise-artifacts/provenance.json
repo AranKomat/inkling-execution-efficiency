@@ -7,7 +7,8 @@
     "upstream/check.py": "d8d19e486c5fe69c1c3541ba427eb7067eeae822cff2c2b81395b6364f890d1c",
     "AGENT-ADAPTER.md": "dc02e6d5971b9065c4eb128f3863896b18b2531a6214672dad5aae0fa129a811",
     "fixtures/landing.html": "795941c0ddc6b3e40df9ea037107f2982c844d443b24b66f272c3067ac3506c6",
-    "fixtures/tasks.json": "8796d12e230ca8b3d5808508945ca6e7d316ab7519e5b7e202557829be7005cf"
+    "fixtures/tasks.json": "8796d12e230ca8b3d5808508945ca6e7d316ab7519e5b7e202557829be7005cf",
+    "AGENT-ADAPTER-genre.md": "108f41325a47da76d12e647ebd00d1bdf5ab799c6a1f8ed8730f1ab1f6ff9f30"
   },
   "opencode": "1.19.6",
   "model": "openai/gpt-6.2-sol",
