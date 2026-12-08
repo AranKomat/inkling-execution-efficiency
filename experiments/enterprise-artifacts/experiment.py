@@ -7,6 +7,7 @@ from hashlib import sha256
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 import os
+import random
 from pathlib import Path
 import shutil
 import subprocess
@@ -102,7 +103,7 @@ def chat_events(completion):
 
 
 @contextmanager
-def gateway(record, arm, key):
+def gateway(record, arm, key, streaming=False):
     lock = Lock()
     count = 0
 
@@ -133,7 +134,7 @@ def gateway(record, arm, key):
                 (folder / "error.txt").write_text(str(error))
                 self.send_error(400, str(error))
                 return
-            outbound = {**outgoing, "model": CONFIG["model"], "stream": False,
+            outbound = {**outgoing, "model": CONFIG["model"], "stream": streaming,
                         "max_tokens": CONFIG["output_cap"],
                         "provider": {"order": ["OpenAI"], "allow_fallbacks": False,
                                      "require_parameters": True}}
@@ -158,6 +159,15 @@ def gateway(record, arm, key):
                     response = error
                 with response:
                     status = response.code
+                    if streaming and status == 200 and "text/event-stream" in response.headers.get("Content-Type", ""):
+                        self.send_response(status)
+                        self.send_header("Content-Type", "text/event-stream")
+                        self.end_headers()
+                        with (folder / "response.raw").open("wb") as capture:
+                            for line in response:
+                                capture.write(line)
+                                self.wfile.write(line)
+                        return
                     body = response.read()
                     (folder / "response.raw").write_bytes(body)
                 if status == 200 and json.loads(body).get("choices"):
@@ -185,7 +195,7 @@ def gateway(record, arm, key):
             thread.join()
 
 
-def trial(binary, root, task, arm, key):
+def trial(binary, root, task, arm, key, streaming=False):
     record = root / task["id"] / arm
     record.mkdir(parents=True)
     workspace = record / "workspace"
@@ -201,7 +211,7 @@ def trial(binary, root, task, arm, key):
                OPENCODE_DISABLE_DEFAULT_PLUGINS="true", OPENCODE_DISABLE_LSP_DOWNLOAD="true",
                OPENCODE_DISABLE_CLAUDE_CODE="true", OPENCODE_DISABLE_EXTERNAL_SKILLS="true",
                BUN_JSC_useJIT="false", OPENCODE_DISABLE_FFF="true", OPENCODE_EXPERIMENTAL_DISABLE_FILEWATCHER="true")
-    with gateway(record, arm, key) as endpoint:
+    with gateway(record, arm, key, streaming) as endpoint:
         config = {
             "$schema": "https://opencode.ai/config.json",
             "autoupdate": False, "share": "disabled", "enabled_providers": ["openrouter"],
@@ -224,7 +234,8 @@ def trial(binary, root, task, arm, key):
             except subprocess.TimeoutExpired:
                 exitcode = None
         result = {"wall_seconds": time.monotonic() - started, "exit_code": exitcode, "arm": arm,
-                  "task_id": task["id"], "fixture_only": key is None}
+                  "task_id": task["id"], "fixture_only": key is None,
+                  "streaming": streaming}
     shutil.copytree(home, record / "home", ignore=shutil.ignore_patterns("cache", ".npm", "node_modules"))
     temporary_home.cleanup()
     write_json(record / "run.json", result)
@@ -236,7 +247,9 @@ def main():
     parser.add_argument("binary", type=lambda p: str(Path(p).resolve()))
     parser.add_argument("output", type=lambda p: Path(p).resolve())
     parser.add_argument("--live", action="store_true")
-    parser.add_argument("--workers", type=int, default=2)
+    parser.add_argument("--workers", type=int, default=1)
+    parser.add_argument("--streaming", action="store_true")
+    parser.add_argument("--seed", type=int)
     parser.add_argument("--task", action="append", required=True, choices=[t["id"] for t in TASKS])
     args = parser.parse_args()
     if args.workers < 1:
@@ -251,8 +264,13 @@ def main():
     selected = [(task, arm) for task in TASKS if task["id"] in args.task for arm in ("stock", "skill")]
     if any((args.output / t["id"] / a).exists() for t, a in selected):
         parser.error("Output already exists. Use a separate directory for retries.")
+    if args.seed is not None:
+        random.Random(args.seed).shuffle(selected)
+    args.output.mkdir(parents=True, exist_ok=True)
+    if args.seed is not None:
+        write_json(args.output / "order.json", [[task["id"], arm] for task, arm in selected])
     with ThreadPoolExecutor(max_workers=min(len(selected), args.workers)) as pool:
-        futures = [pool.submit(trial, args.binary, args.output, task, arm, key) for task, arm in selected]
+        futures = [pool.submit(trial, args.binary, args.output, task, arm, key, args.streaming) for task, arm in selected]
         for result in futures:
             print(json.dumps(result.result()), flush=True)
 

@@ -80,3 +80,23 @@ The exact adapter and upstream files are hash-verified and included
 with the upstream MIT notice. Decider and factual judgments remain
 separate from human preference. The mechanical checker runs
 externally on extracted prose.
+
+## Reliability replication
+
+`audit.py` classifies archived run boundaries from provider replies, OpenCode
+events and saved files. `replay.py` serves archived replies to a single OpenCode
+process without provider credentials. Replay preserves captured responses and
+can relocate fixture paths. It checks whether the captured operation can be
+parsed and executed, rather than claiming a deterministic model rerun.
+`experiment.py --streaming --workers 1` passes through the provider's
+native Chat Completions stream for comparison with the buffered path.
+
+`serial_agent.py` is a separate harness. It takes the initial stock OpenCode
+capture, with its workspace path replaced by `WORKSPACE_PATH`. It reuses the
+system and user messages, the five tool schemas, and the treatment appendix.
+It makes synchronous nonstreaming provider calls and executes file tools
+directly. Tool responses, exact patch matching, sequential execution of calls
+within a batch, and the absence of OpenCode background requests are harness
+differences. New outputs must be reported as a separate condition.
+The `--seed` freezes a randomized dispatch order, and `--budget` reserves for
+calls before submitting them. Review the historical report separately.
