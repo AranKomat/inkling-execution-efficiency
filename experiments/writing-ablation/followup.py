@@ -78,6 +78,7 @@ def main():
     parser.add_argument("--live", action="store_true")
     parser.add_argument("--neon", action="store_true", help="Run the two Gemini 4 Neon arms")
     parser.add_argument("--recover-capped", action="store_true", help="Retry only capped Neon drafts at 8,192 tokens")
+    parser.add_argument("--evaluator", choices=("decider", "fidelity"))
     parser.add_argument("--limit", type=int)
     parser.add_argument("--workers", type=int, default=12)
     args = parser.parse_args()
@@ -119,7 +120,10 @@ def main():
         output = data / "neon-recovery"
         capped = {}
         for identifier, payload in extra.items():
-            record = load(initial_output / "generation" / f"{identifier}.json")
+            path = initial_output / "generation" / f"{identifier}.json"
+            if not path.exists():
+                continue
+            record = load(path)
             choices = record.get("response", {}).get("choices") or [{}]
             if choices[0].get("finish_reason") == "length":
                 capped[identifier] = {**payload, "max_tokens": 8192}
@@ -136,7 +140,9 @@ def main():
         plan, _ = evaluation_plan(tasks, new_rows, frozen["config"])
         dump(output / "local-metrics.json", {**load(base / "local-metrics.json"), **new_rows})
         dump(output / "evaluator-plan.json", plan)
-        score_missing(output, dict(list(plan.items())[:args.limit]), args.workers)
+        selected = {key: item for key, item in plan.items()
+                    if args.evaluator is None or key.endswith(f"--{args.evaluator}")}
+        score_missing(output, dict(list(selected.items())[:args.limit]), args.workers)
         print(f"{len(new_rows)} generation records; {len(plan)} evaluator calls planned")
     else:
         print(f"{len(extra)} requests ready")
