@@ -9,6 +9,7 @@ import os
 from pathlib import Path
 import random
 import re
+from tempfile import NamedTemporaryFile
 import time
 import urllib.error
 import urllib.request
@@ -26,9 +27,15 @@ def load(path):
 
 def dump(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_suffix(".tmp")
-    tmp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    tmp.replace(path)
+    with NamedTemporaryFile(mode="w", encoding="utf-8", dir=path.parent, delete=False) as file:
+        tmp = Path(file.name)
+        try:
+            json.dump(value, file, ensure_ascii=False, indent=2)
+            file.write("\n")
+            file.close()
+            tmp.replace(path)
+        finally:
+            tmp.unlink(missing_ok=True)
 
 
 def read_skill(root, config):
