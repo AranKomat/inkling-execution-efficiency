@@ -73,8 +73,8 @@ run. Live generation uses `OPENROUTER_API_KEY`.
 `evaluate` without `--live` runs the upstream checker and available
 single-output SlopBench metrics locally. It prepares a separate answer key
 and up to 64 blind preference pairs. It also prepares Decider and fidelity
-requests for completed outputs and references. The live evaluator reads
-`PERPLEXITY_API_KEY` and `OPENROUTER_API_KEY` for pending requests. Use
+requests for completed outputs and references. The live evaluator uses
+`OPENROUTER_API_KEY` for fidelity and the free Decider v1.3 route. Use
 `evaluate --pangram` to prepare the optional eight-task detector comparison.
 Adding `--live` submits the pending requests and requires `PANGRAM_API_KEY`
 if Pangram requests are pending. Use `--evaluator fidelity` or `--evaluator decider` to execute one scorer

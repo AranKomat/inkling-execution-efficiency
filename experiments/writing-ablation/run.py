@@ -14,7 +14,8 @@ import urllib.error
 import urllib.request
 
 OPENROUTER = "https://openrouter.ai/api/v1"
-DECIDER_URL = "https://api.perplexity.ai/v1/decisions"
+DECIDER_URL = OPENROUTER + "/systemone"
+DECIDER_MODEL = "perplexity/pplx-decider-v1.3:free"
 PANGRAM_URL = "https://text.api.pangramlabs.com"
 FINAL = re.compile(r"<final>\s*(.*?)\s*</final>", re.DOTALL)
 
@@ -205,8 +206,8 @@ def evaluation_plan(tasks, rows, config, include_pangram=False):
             continue
         task = tasks[key.split("--")[0]]
         text = row["text"]
-        plan[key + "--decider"] = {"url": DECIDER_URL, "credential": "PERPLEXITY_API_KEY",
-            "payload": {"model": "pplx-decider-v1-27b", "state": {"text": text},
+        plan[key + "--decider"] = {"url": DECIDER_URL, "credential": "OPENROUTER_API_KEY",
+            "payload": {"model": DECIDER_MODEL, "state": {"text": text},
                         "questions": {"human": {"type": "noul", "instructions":
                             "Was this text written by a person, rather than generated or rewritten by an AI model?"}}}}
         plan[key + "--fidelity"] = {"url": OPENROUTER + "/chat/completions",
@@ -303,9 +304,13 @@ def main():
                 identifier, item = pair
                 path = args.output / "evaluation" / f"{identifier}.json"
                 if not path.exists():
-                    result = post(item["url"], item["payload"], credentials[item["credential"]],
-                                  pangram=item["url"] == PANGRAM_URL)
-                    dump(path, result)
+                    for attempt in range(5):
+                        result = post(item["url"], item["payload"], credentials[item["credential"]],
+                                      pangram=item["url"] == PANGRAM_URL)
+                        if result.get("error") not in (429, 502, 503, 504) or attempt == 4:
+                            break
+                        time.sleep(2 ** (attempt + 1))
+                    dump(path, dict(request=item["payload"], **result))
 
             with ThreadPoolExecutor(max_workers=args.workers) as pool:
                 for _ in pool.map(score, selected):
