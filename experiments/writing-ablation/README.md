@@ -77,7 +77,8 @@ requests for completed outputs and references. The live evaluator reads
 `PERPLEXITY_API_KEY` and `OPENROUTER_API_KEY` for pending requests. Use
 `evaluate --pangram` to prepare the optional eight-task detector comparison.
 Adding `--live` submits the pending requests and requires `PANGRAM_API_KEY`
-if Pangram requests are pending. Completed evaluations are reused.
+if Pangram requests are pending. Use `--evaluator fidelity` or `--evaluator decider` to execute one scorer
+independently. Completed evaluations are reused.
 Use the returned Decider `answers.human.noul` probability for authorship,
 and keep it separate from fidelity and reviewer preference.
 

@@ -259,11 +259,13 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("--live", action="store_true")
     parser.add_argument("--pangram", action="store_true", help="Include the optional Pangram subset in evaluation")
+    parser.add_argument("--evaluator", choices=("decider", "fidelity", "pangram"),
+                        help="Run only the selected evaluator")
     parser.add_argument("--limit", type=int)
     parser.add_argument("--workers", type=int, default=4)
     args = parser.parse_args()
-    if args.pangram and args.mode != "evaluate":
-        parser.error("--pangram is only available in evaluate mode")
+    if (args.pangram or args.evaluator) and args.mode != "evaluate":
+        parser.error("--pangram and --evaluator are only available in evaluate mode")
     if args.workers < 1 or (args.limit is not None and args.limit < 1):
         parser.error("workers and limit must be positive")
     frozen = load(args.frozen)
@@ -282,7 +284,8 @@ def main():
         generation(args.output, jobs, args.workers)
     else:
         tasks, rows = evaluate_input(args.output, frozen, jobs, args.sources)
-        plan, pangram_tasks = evaluation_plan(tasks, rows, config, include_pangram=args.pangram)
+        plan, pangram_tasks = evaluation_plan(
+            tasks, rows, config, include_pangram=args.pangram or args.evaluator == "pangram")
         review, key = blind_pairs(tasks, rows, config)
         dump(args.output / "local-metrics.json", rows)
         dump(args.output / "blind-review.json", review)
@@ -291,7 +294,8 @@ def main():
         dump(args.output / "pangram-tasks.json", pangram_tasks)
         if args.live:
             pending = [(identifier, item) for identifier, item in plan.items()
-                       if not (args.output / "evaluation" / f"{identifier}.json").exists()]
+                       if (args.evaluator is None or identifier.endswith(f"--{args.evaluator}"))
+                       and not (args.output / "evaluation" / f"{identifier}.json").exists()]
             selected = pending[:args.limit]
             credentials = {item["credential"]: os.environ[item["credential"]] for _, item in selected}
 
