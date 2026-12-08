@@ -196,7 +196,7 @@ def trial(binary, root, task, arm, key):
                 exitcode = None
         result = {"wall_seconds": time.monotonic() - started, "exit_code": exitcode, "arm": arm,
                   "task_id": task["id"], "fixture_only": key is None}
-    shutil.copytree(home, record / "home")
+    shutil.copytree(home, record / "home", ignore=shutil.ignore_patterns("cache"))
     temporary_home.cleanup()
     write_json(record / "run.json", result)
     return result
@@ -207,8 +207,11 @@ def main():
     parser.add_argument("binary", type=lambda p: str(Path(p).resolve()))
     parser.add_argument("output", type=lambda p: Path(p).resolve())
     parser.add_argument("--live", action="store_true")
+    parser.add_argument("--workers", type=int, default=2)
     parser.add_argument("--task", action="append", required=True, choices=[t["id"] for t in TASKS])
     args = parser.parse_args()
+    if args.workers < 1:
+        parser.error("--workers must be positive")
     verify_sources()
     version = subprocess.check_output([args.binary, "--version"], text=True).strip()
     if version != CONFIG["opencode"]:
@@ -219,7 +222,7 @@ def main():
     selected = [(task, arm) for task in TASKS if task["id"] in args.task for arm in ("stock", "skill")]
     if any((args.output / t["id"] / a).exists() for t, a in selected):
         parser.error("Output already exists. Use a separate directory for retries.")
-    with ThreadPoolExecutor(max_workers=min(len(selected), 8)) as pool:
+    with ThreadPoolExecutor(max_workers=min(len(selected), args.workers)) as pool:
         futures = [pool.submit(trial, args.binary, args.output, task, arm, key) for task, arm in selected]
         for result in futures:
             print(json.dumps(result.result()), flush=True)

@@ -6,12 +6,27 @@ from pathlib import Path
 from experiment import CONFIG, PROMPTS, HERE, append_system, verify_sources
 
 
-def inspect(run):
-    requests = [json.loads(path.read_text()) for path in sorted(run.glob("request-*/opencode.json"))]
-    agents = [request for request in requests if request.get("tools")]
-    if len(agents) != 1:
-        raise AssertionError(f"Expected one primary agent request in preflight, got {len(agents)}")
-    return agents[0]
+def inspect(run, arm):
+    appendix = "\n\n" + "\n\n".join((HERE / f).read_bytes().decode() for f in PROMPTS)
+    agents = []
+    for path in sorted(run.glob("request-*/provider.json")):
+        sent = json.loads(path.read_text())
+        native = json.loads(path.with_name("opencode.json").read_text())
+        expected = append_system(native, arm)
+        for key in ("input", "reasoning", "tools"):
+            assert sent.get(key) == expected.get(key), (path, key)
+        assert sent["model"] == CONFIG["model"], path
+        if not native.get("tools"):
+            continue
+        assert sent["reasoning"]["effort"] == CONFIG["reasoning"], path
+        text = next(item["content"] for item in sent["input"] if item["role"] == "developer")
+        original = next(item["content"] for item in native["input"] if item["role"] == "developer")
+        assert text.count(appendix) == (arm == "skill"), path
+        assert text == original + (appendix if arm == "skill" else ""), path
+        agents.append(sent["tools"])
+    if not agents:
+        raise AssertionError(f"No captured primary agent request in {run}")
+    return agents, len(appendix.encode())
 
 
 def main():
@@ -19,27 +34,16 @@ def main():
     parser.add_argument("capture", type=Path)
     args = parser.parse_args()
     verify_sources()
-    pair = args.capture / "01"
-    stock, skill = [inspect(pair / arm) for arm in ("stock", "skill")]
-    for key in ("tools", "tool_choice", "reasoning", "include", "model"):
-        assert stock[key] == skill[key], key
-    assert stock["reasoning"]["effort"] == CONFIG["reasoning"]
-    appendix = "\n\n" + "\n\n".join((HERE / f).read_bytes().decode() for f in PROMPTS)
-    for arm, native in (("stock", stock), ("skill", skill)):
-        for path in (pair / arm).glob("request-*/provider.json"):
-            sent = json.loads(path.read_text())
-            if not sent.get("tools"):
-                continue
-            expected = append_system(native, arm)
-            for key in ("input", "tools", "reasoning"):
-                assert sent[key] == expected[key], key
-            text = next(item["content"] for item in sent["input"] if item["role"] == "developer")
-            assert text.count(appendix) == (arm == "skill")
-            original = next(item["content"] for item in native["input"] if item["role"] == "developer")
-            assert text == original + (appendix if arm == "skill" else "")
-    print(json.dumps({"model": CONFIG["model"], "reasoning": stock["reasoning"],
-                      "tools": [tool["name"] for tool in stock["tools"]],
-                      "appendix_bytes": len(appendix.encode()), "verified": True}, indent=2))
+    result = {}
+    for pair in sorted(args.capture.glob("[0-9][0-9]")):
+        stock, _ = inspect(pair / "stock", "stock")
+        skill, appendix_bytes = inspect(pair / "skill", "skill")
+        assert all(schema == stock[0] for schema in stock + skill), pair
+        result[pair.name] = {"stock": len(stock), "skill": len(skill)}
+    assert result, "No task directories"
+    print(json.dumps({"model": CONFIG["model"], "reasoning": {"effort": CONFIG["reasoning"]},
+                      "tools": [tool["name"] for tool in stock[0]], "appendix_bytes": appendix_bytes,
+                      "verified": True, "primary_requests": result}, indent=2))
 
 
 if __name__ == "__main__":
