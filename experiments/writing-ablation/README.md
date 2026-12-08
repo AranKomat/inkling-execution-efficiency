@@ -108,3 +108,22 @@ The follow-up uses the same Decider and fidelity evaluators as the pilot.
 The report includes completed-output means, matched-task means and
 completion counts. The HTML comparison includes all 16 SlopBench cases
 with released Prose drafts and links to the full writing briefs.
+
+## Gemini 4 Neon and Decider examples
+
+Add stock and Work-humanizer on the same 32 tasks with:
+
+```sh
+python3 followup.py plan "$WRITING_DATA" --neon
+python3 followup.py generate "$WRITING_DATA" --live --neon
+python3 followup.py evaluate "$WRITING_DATA" --live --neon
+python3 neon_report.py "$WRITING_DATA"
+```
+
+The two arms use the original stock and Work-humanizer prompts with
+Medium reasoning and the original token cap. Scoring uses the same
+Decider and GPT fidelity judge. The HTML pages show the four Neon
+comparators on the 16 shared SlopBench tasks and the two highest and two
+lowest tasks by mean Decider score across Prose and the three GPT arms.
+The extremes page can also be rendered separately using
+`neon_report.py "$WRITING_DATA" --extremes-only`.

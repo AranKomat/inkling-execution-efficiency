@@ -16,12 +16,19 @@ LABELS = {
     "sol--blader4": "GPT-6.2 Sol · Blader v4.0.0",
     "small--stock": "Inkling 2 Small · Stock",
     "small--skill": "Inkling 2 Small · Work-humanizer",
+    "neon--stock": "Gemini 4 Neon · Stock",
+    "neon--skill": "Gemini 4 Neon · Work-humanizer",
 }
 FORMATS = {"email": "Email", "social": "Social", "essay": "Essays", "slack": "Slack"}
 
 
 def load_record(data, kind, key):
-    root = "followup" if "--small--" in key or "--blader4" in key else "run"
+    if "--neon--" in key:
+        root = "neon"
+    elif "--small--" in key or "--blader4" in key:
+        root = "followup"
+    else:
+        root = "run"
     path = data / root / kind / f"{key}.json"
     return load(path) if path.exists() else {}
 
@@ -78,7 +85,7 @@ def summarize(data, tasks, rows, variants):
     return result
 
 
-def render(path, tasks, rows, variants, heading):
+def render(path, tasks, rows, variants, heading, *, description=None, decider=None, format_labels=None):
     columns = len(variants)
     page = ['''<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -104,24 +111,30 @@ h4{margin:0 0 10px;font-size:14px;color:var(--accent);border-bottom:1px solid va
 @media(max-width:1050px){.columns{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:610px){.columns{grid-template-columns:1fr}}
 </style>''']
+    description = description or f"{len(tasks)} tasks. Expand a writing brief to see the original request."
     page.extend([f"<title>{escape(heading)}</title></head><body><main id='top'>",
-                 f"<header><h1>{escape(heading)}</h1><p>{len(tasks)} tasks. Expand a writing brief to see the original request.</p>",
+                 f"<header><h1>{escape(heading)}</h1><p>{escape(description)}</p>",
                  '<nav aria-label="Jump to format">'])
-    for key, label in FORMATS.items():
+    labels = FORMATS if format_labels is None else format_labels
+    groups = {key: label for key, label in labels.items() if any(t["format"] == key for t in tasks)}
+    for key, label in groups.items():
         page.append(f'<a href="#{key}">{label} ({sum(t["format"] == key for t in tasks)})</a>')
     page.append("</nav></header>")
-    for key, label in FORMATS.items():
+    for key, label in groups.items():
         page.append(f'<h2 id="{key}">{label}</h2>')
         for task in tasks:
             if task["format"] != key:
                 continue
             identifier = task["id"]
-            page.append(f'<article><h3>{escape(identifier)}</h3><details><summary>Writing brief</summary>'
+            title = task.get("display_title", identifier)
+            page.append(f'<article><h3>{escape(title)}</h3><details><summary>Writing brief</summary>'
                         f'<p class="brief">{escape(task["user"])}</p></details>'
                         f'<div class="columns" style="--columns:{columns}">')
             for variant in variants:
                 row = rows.get(f"{identifier}--{variant}", {})
-                page.append(f'<section class="draft"><h4>{escape(LABELS[variant])}</h4>')
+                probability = decider.get((identifier, variant)) if decider is not None else None
+                annotation = f" · {probability * 100:.1f}" if probability is not None else ""
+                page.append(f'<section class="draft"><h4>{escape(LABELS[variant] + annotation)}</h4>')
                 if not complete(row):
                     status = row.get("finish_reason") or row.get("error") or "missing output"
                     page.append(f'<p class="status">Incomplete draft ({escape(str(status))})</p>')
@@ -143,10 +156,10 @@ def main():
     slopbench = [t for t in tasks if t.get("reference_type") == "Prose sample 0"]
     rows = load(directory / "local-metrics.json")
     four = list(LABELS)[:4]
-    model_arms = list(LABELS)[1:]
+    model_arms = list(LABELS)[1:6]
     dump(directory / "summary.json", {
         "all_32": summarize(data, tasks, rows, model_arms),
-        "slopbench_16": summarize(data, slopbench, rows, list(LABELS)),
+        "slopbench_16": summarize(data, slopbench, rows, list(LABELS)[:6]),
         "realistic_16": summarize(data, [t for t in tasks if t["dataset"] == "realistic"], rows, model_arms),
     })
     render(data / "run/prose-gpt-comparison.html", slopbench, rows, four, "Prose and GPT writing comparison")

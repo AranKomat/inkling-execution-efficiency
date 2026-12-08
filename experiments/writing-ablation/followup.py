@@ -1,4 +1,4 @@
-"""Run the three extra writing arms on the frozen pilot tasks."""
+"""Run additional writing arms on the frozen pilot tasks."""
 
 import argparse
 import subprocess
@@ -14,6 +14,18 @@ from run import (compose, dump, evaluate_input, evaluation_plan, generation,
 
 BLADER_SHA = "b48c832f0f809c1b5658edbb838c2521b72f2413"
 SMALL = "thinkingmachines/inkling-2-small"
+NEON = "google/gemini-4-neon"
+
+
+def neon_jobs(jobs, tasks):
+    extension = {}
+    for task in tasks:
+        identifier = task["id"]
+        for arm in ("stock", "skill"):
+            payload = deepcopy(jobs[f"{identifier}--sol--{arm}"])
+            payload["model"] = NEON
+            extension[f"{identifier}--neon--{arm}"] = payload
+    return extension
 
 
 def new_jobs(jobs, tasks, blader_skill):
@@ -64,6 +76,7 @@ def main():
     parser.add_argument("mode", choices=("plan", "generate", "evaluate"))
     parser.add_argument("data", type=Path)
     parser.add_argument("--live", action="store_true")
+    parser.add_argument("--neon", action="store_true", help="Run the two Gemini 4 Neon arms")
     parser.add_argument("--limit", type=int)
     parser.add_argument("--workers", type=int, default=12)
     args = parser.parse_args()
@@ -75,23 +88,30 @@ def main():
     data = args.data
     sources = data / "sources"
     base = data / "run"
-    output = data / "followup"
+    output = data / ("neon" if args.neon else "followup")
     frozen = load(data / "frozen.json")
     skill = read_skill(sources / "work-humanizer/skills/work-humanizer", frozen["config"])
     original = compose(frozen, skill)
-    blader = sources / "blader-v4/SKILL.md"
-    content = blader.read_bytes()
-    revision = subprocess.check_output(["git", "-C", str(blader.parent), "rev-parse", "HEAD"],
-                                       text=True).strip()
-    if revision != BLADER_SHA or subprocess.check_output(
-            ["git", "-C", str(blader.parent), "show", f"{BLADER_SHA}:SKILL.md"]) != content:
-        raise ValueError("Blader SKILL.md differs from the pinned v4.0.0")
-    extra = new_jobs(original, frozen["tasks"], content.decode("utf-8"))
-    if len(extra) != 96 or extra.keys() & original.keys():
+    if args.neon:
+        extra = neon_jobs(original, frozen["tasks"])
+        expected_count = 64
+        provenance = {"model": NEON}
+    else:
+        blader = sources / "blader-v4/SKILL.md"
+        content = blader.read_bytes()
+        revision = subprocess.check_output(["git", "-C", str(blader.parent), "rev-parse", "HEAD"],
+                                           text=True).strip()
+        if revision != BLADER_SHA or subprocess.check_output(
+                ["git", "-C", str(blader.parent), "show", f"{BLADER_SHA}:SKILL.md"]) != content:
+            raise ValueError("Blader SKILL.md differs from the pinned v4.0.0")
+        extra = new_jobs(original, frozen["tasks"], content.decode("utf-8"))
+        expected_count = 96
+        provenance = dict(blader_tag="v4.0.0", commit=BLADER_SHA,
+                          skill_sha256=hashlib.sha256(content).hexdigest())
+    if len(extra) != expected_count or extra.keys() & original.keys():
         raise ValueError("Unexpected follow-up matrix")
     dump(output / "requests.json", extra)
-    dump(output / "source.json", dict(blader_tag="v4.0.0", commit=BLADER_SHA,
-                                      skill_sha256=hashlib.sha256(content).hexdigest()))
+    dump(output / "source.json", provenance)
 
     if args.mode == "generate":
         generation(output, dict(list(extra.items())[:args.limit]), args.workers)
