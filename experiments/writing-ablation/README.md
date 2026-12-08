@@ -86,3 +86,25 @@ Report results by dataset, format and treatment. Short inputs and tweets
 have their own interpretation for detector scores. A one-sample pilot
 cannot estimate SlopBench's repeated-output templating metric and does
 not reproduce the leaderboard composite.
+
+## Blader v4 and Inkling 2 Small follow-up
+
+Clone [Blader's Humanizer v4.0.0](https://github.com/blader/humanizer/tree/v4.0.0)
+into `$WRITING_DATA/sources/blader-v4`. The follow-up verifies the tag's
+commit and uses its complete `SKILL.md` in a single direct-generation call.
+It preserves the original user messages, Medium reasoning request and
+2,048-token cap. It adds GPT-6.2 Sol with Blader and Inkling 2 Small with
+stock and Work-humanizer prompts, each on all 32 frozen tasks. Existing
+drafts and scores are reused. New results are kept under `followup/`.
+
+```sh
+python3 followup.py plan "$WRITING_DATA"
+python3 followup.py generate "$WRITING_DATA" --live
+python3 followup.py evaluate "$WRITING_DATA" --live
+python3 followup_report.py "$WRITING_DATA"
+```
+
+The follow-up uses the same Decider and fidelity evaluators as the pilot.
+The report includes completed-output means, matched-task means and
+completion counts. The HTML comparison includes all 16 SlopBench cases
+with released Prose drafts and links to the full writing briefs.
