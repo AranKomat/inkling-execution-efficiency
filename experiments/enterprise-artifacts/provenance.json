@@ -1,0 +1,18 @@
+{
+  "work_humanizer": "https://github.com/phuryn/work-humanizer",
+  "revision": "0a9065791d021f3dda695f3887cb2ae4c0eacbcf",
+  "sha256": {
+    "upstream/SKILL.md": "9ad38da86922e17d523e8a02aed352bcea617bbf5333e3d800df22f178a9559d",
+    "upstream/tells.md": "073c69670ac8710da552d39d190a5c026ec329e062b30c45e34546a8c6d8db09",
+    "upstream/check.py": "d8d19e486c5fe69c1c3541ba427eb7067eeae822cff2c2b81395b6364f890d1c",
+    "AGENT-ADAPTER.md": "dc02e6d5971b9065c4eb128f3863896b18b2531a6214672dad5aae0fa129a811",
+    "fixtures/landing.html": "795941c0ddc6b3e40df9ea037107f2982c844d443b24b66f272c3067ac3506c6",
+    "fixtures/tasks.json": "8796d12e230ca8b3d5808508945ca6e7d316ab7519e5b7e202557829be7005cf"
+  },
+  "opencode": "1.19.6",
+  "model": "openai/gpt-6.2-sol",
+  "reasoning": "medium",
+  "output_cap": 8192,
+  "request_cap": 20,
+  "run_timeout_seconds": 600
+}

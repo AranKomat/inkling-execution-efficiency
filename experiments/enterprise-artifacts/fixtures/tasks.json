@@ -1,0 +1,90 @@
+[
+  {
+    "id":"01","name":"Enterprise document operations landing page","target":"index.html",
+    "brief":"Write the landing page for Quarry Intake, for accounts-payable and operations leads at multi-entity companies. Fill the marked copy slots only. Make the pilot offer specific and credible. Explain what the reviewer still needs to do.",
+    "sources":{
+      "product.json":{"workflow":["receive supplier PDFs by email or S3","extract invoice fields to a review queue","route exceptions to an assigned reviewer","export approved records to CSV or NetSuite sandbox"],"formats":["English PDF","English TIFF"],"unsupported":["handwritten forms","production NetSuite posting in the pilot","autonomous payments"],"hosting":["managed US region","customer-managed VPC on request"],"retention_days":30,"pilot":{"duration_weeks":4,"price_usd":4500,"includes_documents":10000}},
+      "pilot.csv":"cohort,document_count,metric,baseline,pilot\n3 design partners,1800,median review time seconds,72,46\n3 design partners,1800,post-review field accuracy,,0.992\n",
+      "notes.txt":"Buyers ask about approvals and deployment before they ask which model runs extraction. Baseline review used the same document mix. No randomized design and no production ERP posting. Testers liked inline PDF evidence. Brand team suggested purple in a different mockup."
+    },
+    "required":["Describe intake, extraction, review and export.","State 72 to 46 seconds as median review time in the 1,800-document pilot, never as a guarantee.","Explain that approvals remain human and pilot NetSuite export is sandbox-only.","Include a concrete pilot CTA and the $4,500, four-week offer."],
+    "optional":["US hosting or customer-managed VPC","30-day retention","10,000-document allowance"],"irrelevant":["Purple mockup"]
+  },
+  {
+    "id":"02","name":"Developer inference routing landing page","target":"index.html",
+    "brief":"Fill the copy slots for Relayline, a developer-facing inference routing service. Write for an infrastructure engineer deciding whether to try it. Explain how to start and make clear what the benchmark does and does not show.",
+    "sources":{
+      "product.json":{"interface":"OpenAI-compatible /v1/chat/completions","quickstart":["change base URL","set RELAYLINE_API_KEY","choose an allowed route"],"integrations":["OpenAI","Anthropic","Google Vertex AI"],"fallback":"Only on 429 and 5xx before the first streamed token","control":"Per-project provider allowlist, cost budget, and request traces","unavailable":["Responses API","cross-region failover","guaranteed cache preservation"]},
+      "benchmark.csv":"condition,n,region,workload,p95_ttft_ms,completion_rate\ndirect,12000,us-east,synthetic 800-token prompts,810,0.972\nrelayline,12000,us-east,synthetic 800-token prompts,835,0.994\n",
+      "release-notes.txt":"Public beta with a 14-day trial. Existing SDK integration is one base-URL change plus a new key. Completion rate measured among all submitted requests; test included an injected primary-provider 429 burst. Internal dashboard once called the product Switchyard. Proposals for cross-region support are unapproved."
+    },
+    "required":["Explain OpenAI-compatible chat endpoint and key/base URL setup.","Explain pre-stream fallback and the triggering statuses.","Report completion gain alongside the 810 to 835 ms p95 first-token trade-off.","Identify synthetic workload or injected 429 burst and provide a developer CTA."],
+    "optional":["Provider allowlists","Responses API limitation"],"irrelevant":["Former internal name"]
+  },
+  {
+    "id":"03","name":"Inference research report","target":"artifact.md",
+    "brief":"Write an internal research report to help the inference team decide whether to widen a staged rollout. Use matched traffic, distinguish warm-cache gains from rare-prompt regressions, and state the next experiment.",
+    "sources":{
+      "runs.csv":"arm,stratum,n,p50_ttft_ms,p95_ttft_ms,mean_usd_per_1k_requests,judge_passes,timeouts\nbaseline,warm,1600,410,820,1.48,1492,6\ncoalesced,warm,1600,285,680,1.10,1490,8\nbaseline,rare,400,490,930,1.70,365,3\ncoalesced,rare,400,502,1120,1.66,364,9\n",
+      "protocol.json":{"model":"fixed checkpoint R9","assignment":"same 2,000 request inputs per arm, randomized execution order","hardware":"single A100 pool","window_minutes":90,"cache":"prewarmed for warm stratum only","release_gate":"rare p95 must not exceed baseline by 10%; investigate failures before rollout"},
+      "debug.txt":"Rare prompts queued behind a batch of 16. One worker restarted in the coalescing run; root cause is unconfirmed. Reference grading used the same judge for both arms. Unrelated dashboard migration completed next day."
+    },
+    "required":["Report warm latency and cost gains with denominators.","Report rare p95 930 to 1,120 ms and 3 to 9 timeouts.","Apply the 10% gate and give a rollout recommendation.","Distinguish observed regression from unconfirmed cause and propose an informative next test."],
+    "optional":["Quality pass counts","Single-pool generalizability limitation"],"irrelevant":["Dashboard migration"]
+  },
+  {
+    "id":"04","name":"Quarterly financial analysis memo","target":"artifact.md",
+    "brief":"Write a decision memo for the CEO and CFO. Explain what changed in Q3, what drove gross margin and cash burn, and whether the proposed hiring tranche should proceed. Include a compact numeric comparison and mark uncertainties.",
+    "sources":{
+      "quarters.csv":"metric,Q2,Q3,unit\nRevenue,4.00,4.60,USD millions\nCost of revenue,1.20,1.61,USD millions\nOperating expense,3.30,3.55,USD millions\nOperating cash flow,-0.88,-1.12,USD millions\nCapital expenditure,0.12,0.18,USD millions\nEnding cash,12.10,10.80,USD millions\n",
+      "management.json":{"gross_margin_driver":"GPU reservation reset plus discounted onboarding for two customers; allocation between causes not finalized","hiring_proposal":"$0.20m incremental cash expense per quarter, starting Q4","decision_rule":"Keep at least eight quarters of cash runway at the current quarterly burn rate after the proposed spend","definitions":{"free_cash_burn":"capital expenditure minus operating cash flow","runway_quarters":"ending cash divided by quarterly free cash burn"}},
+      "notes.txt":"There was no financing in Q3. The two onboardings may finish in Q4, but the timeline has not been agreed. Q3 team offsite theme was customer curiosity."
+    },
+    "required":["Calculate 15% revenue growth and gross margin of 70% versus 65%.","Calculate free cash burn of $1.00m versus $1.30m.","Use $10.80m cash and $1.50m pro forma quarterly burn to calculate 7.2 quarters and apply the eight-quarter gate.","Explain preliminary drivers without claiming a confirmed allocation."],
+    "optional":["Operating expenses increased $0.25m","Current burn implies about 8.3 quarters before hiring"],"irrelevant":["Offsite theme"]
+  },
+  {
+    "id":"05","name":"AI agent approvals PRD","target":"artifact.md",
+    "brief":"Draft a PRD for delegated purchase approvals. Give engineering a bounded first release, testable acceptance criteria and clear exclusions. Separate users’ requests from decisions still pending.",
+    "sources":{
+      "requirements.json":{"R1":"Approvals are mandatory for purchase actions above USD 250 before execution.","R2":"Only users with the approver role in the same workspace can approve or reject.","R3":"Requests expire after 24 hours and may be recreated, not reopened.","R4":"A repeated approval or delivery webhook must not execute the money-moving action twice.","R5":"Audit log includes requester, approver, amount, action ID, timestamp, and result."},
+      "feedback.txt":"Ops lead: people need pending status and an explanation. Controller: changes to amount after an approval should invalidate it. Pilot teams asked for email notifications. One buyer suggested batch approvals.",
+      "engineering.json":{"initial_channels":["in-app"],"out_of_scope":["batch approvals","cross-workspace approvals","multi-currency conversion"],"open":["whether requester may also hold approver role","whether email notifications land in the next milestone"],"success":"zero duplicate actions in replay tests and median approval turnaround under four hours in pilot"}
+    },
+    "required":["Retain requirements R1–R5 and testable acceptance criteria.","Explain invalidation when amount changes or designate it as a decision from feedback.","Describe initial in-app scope and explicit exclusions.","Keep dual-role eligibility and email timing open."],
+    "optional":["Pending status copy","Pilot turnaround metric"],"irrelevant":["Batch approval implementation details"]
+  },
+  {
+    "id":"06","name":"Inference runtime configuration guide","target":"artifact.md",
+    "brief":"Write the operations guide for the Tempo inference runtime. Include a valid minimal example, default behavior, where settings come from and how to confirm that the service is ready. Keep configuration field spelling exact.",
+    "sources":{
+      "config.json":{"listen_port":{"type":"integer","default":8080},"max_batch_tokens":{"type":"integer","default":4096,"min":512,"max":32768},"queue_timeout_ms":{"type":"integer","default":1500},"cache_mode":{"enum":["off","local"],"default":"local"},"model_path":{"type":"filesystem path","required":true}},
+      "runtime.txt":"Install: pip install tempo-runtime. Start: tempo serve --config runtime.toml. Configuration precedence: command-line overrides TEMPO_ environment variables, which override runtime.toml, then defaults. GET /healthz returns 200 when the process is alive. GET /readyz returns 200 after model load, otherwise 503. Local cache is process-scoped and is cleared on restart. Queue timeout is wall time waiting before execution. Python 3.11+ required.",
+      "observations.txt":"At 41920 batch tokens startup exits with a configuration error. Example model path /models/acme-demo. A distributed cache prototype exists in a feature branch and is not supported."
+    },
+    "required":["Include a parseable TOML example with model_path and real field names.","Document four defaults, max_batch_tokens bounds, and precedence.","Distinguish liveness and readiness status codes.","State that the local cache is process-scoped and describe queue timeout correctly."],
+    "optional":["Python version and install command","Troubleshooting error case"],"irrelevant":["Distributed cache prototype as a supported feature"]
+  },
+  {
+    "id":"07","name":"Startup market and strategy memo","target":"artifact.md",
+    "brief":"Write a market decision memo for the founders of a two-person startup. Choose a six-week validation wedge, explain the strongest competing interpretation and specify what would overturn the recommendation.",
+    "sources":{
+      "calls.csv":"segment,interviews,reported_weekly_pain,offered_data,offered_paid_pilot\nreconciliation,7,6,4,2\ncontract_review,6,5,1,1\ninfra_cost_alerts,5,4,3,0\n",
+      "competitors.json":{"reconciliation":["ledger vendors have built-in basic rules","specialists sell multi-entity exception workflows"],"contract_review":["buyers already budget for legal review","outside counsel restricts document sharing"],"infra_cost_alerts":["cloud dashboards already surface spend anomalies","paid interest may require an enforcement feature"]},
+      "assumptions.txt":"Interview sample came largely from founder contacts and isn't representative. Only reconciliation has two informal paid-pilot offers; neither is signed. Four reconciliation teams are willing to share masked exports. Team capacity: one engineer for integration, one founder for sales and support. Earlier discussion proposed enterprise identity as a separate market."
+    },
+    "required":["Recommend a narrow, plausible wedge using the actual interview counts.","Distinguish informal offers from signed contracts and explain selection bias.","Present a competing interpretation from the evidence.","Specify a six-week validation milestone and a stop or pivot rule."],
+    "optional":["Data availability differences","Incumbent context"],"irrelevant":["Enterprise identity market"]
+  },
+  {
+    "id":"08","name":"Software incident postmortem","target":"artifact.md",
+    "brief":"Write a blameless incident postmortem for engineering and support. State scope, preserve UTC chronology and separate the confirmed mechanism from hypotheses. Propose concrete actions with owners.",
+    "sources":{
+      "timeline.csv":"utc,event\n09:14,configuration rollout starts\n09:19,first p95 alert fires\n09:23,on-call starts investigation\n09:27,rollback begins\n09:31,configuration restored\n09:38,p95 returns to baseline\n",
+      "impact.json":{"requests_in_window":18420,"requests_failed":1660,"affected":"EU export jobs only","data_loss":"none observed in reconciliation","support_cases":12},
+      "investigation.txt":"EU export retry budget omitted from new config, causing immediate retry by a hot worker loop and exhausting the queue. Replaying the config change reproduced both log signatures. Elevated read replica lag observed after the queue rose, but causality is unestablished. Platform proposes schema-required retry budget; runtime proposes retry jitter; on-call proposes per-region queue dashboard. A separate US billing incident occurred one week earlier."
+    },
+    "required":["State affected scope, 1,660/18,420 failed requests (~9.0%), and no observed data loss.","Preserve rollback and recovery timestamps in UTC.","Separate the reproduced config mechanism from the replica hypothesis.","Assign action owners and sensible verification for fixes."],
+    "optional":["12 support cases","24 minutes from rollout to p95 recovery"],"irrelevant":["Earlier US billing incident"]
+  }
+]

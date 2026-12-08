@@ -1,0 +1,229 @@
+"""Run isolated OpenCode sessions through a credential-free capture boundary."""
+
+import argparse
+from concurrent.futures import ThreadPoolExecutor
+from contextlib import contextmanager
+from hashlib import sha256
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+import json
+import os
+from pathlib import Path
+import shutil
+import subprocess
+from tempfile import TemporaryDirectory
+from threading import Lock, Thread
+import time
+from urllib.error import HTTPError
+from urllib.request import Request, urlopen
+
+HERE = Path(__file__).resolve().parent
+OR = "https://openrouter.ai/api/v1"
+CONFIG = json.loads((HERE / "provenance.json").read_text())
+TASKS = json.loads((HERE / "fixtures/tasks.json").read_text())
+PROMPTS = ("upstream/SKILL.md", "upstream/tells.md", "AGENT-ADAPTER.md")
+
+
+def write_json(path, value):
+    path.write_text(json.dumps(value, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def verify_sources():
+    for name, expected in CONFIG["sha256"].items():
+        actual = sha256((HERE / name).read_bytes()).hexdigest()
+        if actual != expected:
+            raise ValueError(f"Pinned file changed: {name}")
+
+
+def credit_status(key):
+    req = Request(OR + "/credits", headers={"Authorization": f"Bearer {key}"})
+    with urlopen(req, timeout=15) as response:
+        data = json.load(response)["data"]
+    return float(data["total_credits"]) - float(data["total_usage"])
+
+
+def materialize(task, workspace):
+    workspace.mkdir(parents=True)
+    sources = workspace / "sources"
+    sources.mkdir()
+    (workspace / "TASK.md").write_text(
+        f"# {task['name']}\n\n{task['brief']}\n\nRead the files in sources/. "
+        f"Save the finished deliverable to {task['target']} at the workspace root. "
+        "Leave source files and TASK.md unchanged.\n", encoding="utf-8")
+    for name, data in task["sources"].items():
+        path = sources / name
+        if isinstance(data, str):
+            path.write_text(data, encoding="utf-8")
+        else:
+            write_json(path, data)
+    if task["target"] == "index.html":
+        shutil.copyfile(HERE / "fixtures/landing.html", workspace / "index.html")
+
+
+def append_system(payload, arm):
+    if arm == "stock" or not payload.get("tools"):
+        return payload
+    appendix = "\n\n" + "\n\n".join((HERE / name).read_bytes().decode("utf-8") for name in PROMPTS)
+    instructions = payload.get("instructions")
+    if isinstance(instructions, str) and instructions:
+        return {**payload, "instructions": instructions + appendix}
+    items = [dict(item) for item in payload.get("input", [])]
+    candidates = [item for item in items if item.get("role") in ("system", "developer")]
+    if not candidates:
+        raise ValueError("No native OpenCode system instructions in the outgoing request")
+    last = candidates[-1]
+    content = last["content"]
+    if isinstance(content, str):
+        last["content"] = content + appendix
+    elif isinstance(content, list) and content and isinstance(content[-1].get("text"), str):
+        last["content"] = [*content[:-1], {**content[-1], "text": content[-1]["text"] + appendix}]
+    else:
+        raise ValueError("No appendable OpenCode system text")
+    return {**payload, "input": items}
+
+
+@contextmanager
+def gateway(record, arm, key):
+    lock = Lock()
+    count = 0
+
+    class Handler(BaseHTTPRequestHandler):
+        protocol_version = "HTTP/1.0"
+
+        def log_message(self, *_):
+            pass
+
+        def do_POST(self):
+            nonlocal count
+            if self.path != "/v1/responses":
+                self.send_error(404)
+                return
+            with lock:
+                count += 1
+                turn = count
+            if turn > CONFIG["request_cap"]:
+                self.send_error(429, "Experiment request limit")
+                return
+            payload = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
+            folder = record / f"request-{turn:02}"
+            folder.mkdir()
+            write_json(folder / "opencode.json", payload)
+            try:
+                outgoing = append_system(payload, arm)
+            except ValueError as error:
+                (folder / "error.txt").write_text(str(error))
+                self.send_error(400, str(error))
+                return
+            outbound = {**outgoing, "model": CONFIG["model"],
+                        "max_output_tokens": CONFIG["output_cap"],
+                        "provider": {"order": ["OpenAI"], "allow_fallbacks": False,
+                                     "require_parameters": True}}
+            write_json(folder / "provider.json", outbound)
+            if not key:
+                body = json.dumps({"error": {"message": "Local prompt capture complete"}}).encode()
+                self.send_response(400)
+                self.send_header("Content-Type", "application/json")
+                self.end_headers()
+                self.wfile.write(body)
+                return
+            request = Request(OR + "/responses", json.dumps(outbound).encode(),
+                              {"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
+            started = time.monotonic()
+            status = 0
+            try:
+                try:
+                    response = urlopen(request, timeout=150)
+                except HTTPError as error:
+                    response = error
+                with response, (folder / "response.raw").open("wb") as capture:
+                    status = response.code
+                    self.send_response(status)
+                    self.send_header("Content-Type", response.headers.get("Content-Type", "application/json"))
+                    self.end_headers()
+                    while line := response.readline():
+                        capture.write(line)
+                        self.wfile.write(line)
+            except (BrokenPipeError, ConnectionResetError, TimeoutError) as error:
+                (folder / "transport-error.txt").write_text(str(error), encoding="utf-8")
+            finally:
+                write_json(folder / "timing.json", {"seconds": time.monotonic() - started, "http_status": status})
+
+    with ThreadingHTTPServer(("127.0.0.1", 0), Handler) as server:
+        thread = Thread(target=server.serve_forever, daemon=True)
+        thread.start()
+        try:
+            yield f"http://127.0.0.1:{server.server_port}/v1"
+        finally:
+            server.shutdown()
+            thread.join()
+
+
+def trial(binary, root, task, arm, key):
+    record = root / task["id"] / arm
+    record.mkdir(parents=True)
+    workspace = record / "workspace"
+    materialize(task, workspace)
+    temporary_home = TemporaryDirectory(prefix="enterprise-opencode-", dir="/tmp")
+    home = Path(temporary_home.name)
+    write_json(record / "task.json", task)
+    env = {k: os.environ[k] for k in ("PATH", "LANG", "TMPDIR") if k in os.environ}
+    env.update(HOME=str(home), XDG_CONFIG_HOME=str(home / "config"), XDG_DATA_HOME=str(home / "data"),
+               XDG_CACHE_HOME=str(home / "cache"), XDG_STATE_HOME=str(home / "state"),
+               OPENAI_API_KEY="loopback-only", OPENCODE_DISABLE_AUTOUPDATE="true",
+               OPENCODE_DISABLE_DEFAULT_PLUGINS="true", OPENCODE_DISABLE_LSP_DOWNLOAD="true",
+               OPENCODE_DISABLE_CLAUDE_CODE="true", OPENCODE_DISABLE_EXTERNAL_SKILLS="true")
+    with gateway(record, arm, key) as endpoint:
+        config = {
+            "$schema": "https://opencode.ai/config.json",
+            "autoupdate": False, "share": "disabled", "enabled_providers": ["openai"],
+            "provider": {"openai": {"options": {"baseURL": endpoint}, "models": {
+                "gpt-6.2-sol": {"name": "GPT-6.2 Sol", "limit": {"context": 128000, "output": CONFIG["output_cap"]},
+                                "variants": {"medium": {"reasoningEffort": "medium"}}}}}},
+            "permission": {"bash": "deny", "external_directory": "deny", "webfetch": "deny",
+                           "websearch": "deny", "task": "deny", "skill": "deny", "question": "deny"},
+            "lsp": False,
+        }
+        write_json(record / "opencode.json", config)
+        env["OPENCODE_CONFIG"] = str(record / "opencode.json")
+        started = time.monotonic()
+        with (record / "events.jsonl").open("wb") as stdout, (record / "stderr.log").open("wb") as stderr:
+            command = [binary, "run", "--format", "json", "--model", "openai/gpt-6.2-sol",
+                       "--variant", "medium", "Read TASK.md and complete the requested artifact."]
+            try:
+                process = subprocess.run(command, env=env, cwd=workspace, stdout=stdout, stderr=stderr,
+                                         timeout=CONFIG["run_timeout_seconds"])
+                exitcode = process.returncode
+            except subprocess.TimeoutExpired:
+                exitcode = None
+        result = {"wall_seconds": time.monotonic() - started, "exit_code": exitcode, "arm": arm,
+                  "task_id": task["id"], "fixture_only": key is None}
+    shutil.copytree(home, record / "home")
+    temporary_home.cleanup()
+    write_json(record / "run.json", result)
+    return result
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("binary", type=lambda p: str(Path(p).resolve()))
+    parser.add_argument("output", type=lambda p: Path(p).resolve())
+    parser.add_argument("--live", action="store_true")
+    parser.add_argument("--task", action="append", required=True, choices=[t["id"] for t in TASKS])
+    args = parser.parse_args()
+    verify_sources()
+    version = subprocess.check_output([args.binary, "--version"], text=True).strip()
+    if version != CONFIG["opencode"]:
+        parser.error(f"Expected OpenCode {CONFIG['opencode']}, got {version}")
+    key = os.environ["OPENROUTER_API_KEY"] if args.live else None
+    if key and credit_status(key) <= 0:
+        parser.error("OpenRouter account has no available credits")
+    selected = [(task, arm) for task in TASKS if task["id"] in args.task for arm in ("stock", "skill")]
+    if any((args.output / t["id"] / a).exists() for t, a in selected):
+        parser.error("Output already exists. Use a separate directory for retries.")
+    with ThreadPoolExecutor(max_workers=min(len(selected), 8)) as pool:
+        futures = [pool.submit(trial, args.binary, args.output, task, arm, key) for task, arm in selected]
+        for result in futures:
+            print(json.dumps(result.result()), flush=True)
+
+
+if __name__ == "__main__":
+    main()

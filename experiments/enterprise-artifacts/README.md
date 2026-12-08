@@ -1,0 +1,74 @@
+# Work-humanizer in OpenCode
+
+This enterprise pilot pairs stock OpenCode with the complete pinned
+Work-humanizer skill, tells file, and supplied adapter. Both arms use
+GPT-6.2 Sol at Medium. The eight frozen synthetic fixtures cover two
+landing pages, an inference report, a finance memo, a PRD, a runtime
+guide, a strategy memo, and an incident postmortem. The rubric is
+held out from both agents, and only the writing brief and source files
+are staged in each workspace.
+
+OpenCode 1.19.6 uses its built-in OpenAI provider and native OpenAI
+Responses messages. The loopback gateway records the original and
+transmitted JSON for each request. It lengthens the existing developer
+message only for skill-arm agent requests, preserving the whole
+original developer message. OpenCode's auxiliary title-generation
+request is captured and treated the same in both conditions. OpenCode
+gets a disposable credential-free home. Read, search, patch and task
+planning tools are available to both arms. Shell and external files,
+network retrieval and delegation are denied. GPT's provider route
+is restricted to OpenAI through OpenRouter without fallback.
+
+The output limit is 8,192 tokens per response. Each trial has at most
+20 requests and 10 minutes. Captures and run files are local. A failed
+trial keeps its original logs. Use a new output directory for a retry so
+that prior evidence remains intact.
+
+## Reproduction
+
+Install OpenCode in a local toolchain directory using
+`npm install --prefix "$TOOLCHAIN" opencode-ai@1.19.6`. Set `OPENCODE_BIN`
+to its executable and use distinct absolute run directories.
+
+```sh
+python3 experiment.py "$OPENCODE_BIN" "$LOCAL_PREFLIGHT" --task 01
+python3 verify.py "$LOCAL_PREFLIGHT"
+```
+
+The local capture returns a deliberately synthetic HTTP 400 after recording
+the request. Its event log is evidence for serialization, not for artifact
+generation or live provider acceptance.
+
+With a funded OpenRouter key in `OPENROUTER_API_KEY`, start with task 01
+only. Inspect the complete artifacts, extraction, tool calls, provider
+usage and billing before setting a budget for the remaining seven pairs.
+
+```sh
+python3 experiment.py "$OPENCODE_BIN" "$PAID_SMOKE" --task 01 --live
+uv run --no-project --with markdown-it-py==4.3.0 python assess.py "$PAID_SMOKE" --live
+```
+
+Then launch the remaining pairs into the same output root using
+`--task 02 --task 03 --task 04 --task 05 --task 06 --task 07 --task 08 --live`.
+Keep the two smoke artifacts as the primary task-01 pair if the smoke
+passes. Repeat assessment using the same command. The assessor saves
+detector inputs, agent metrics, checker outputs, factual judgments, a
+blind preference form with a separate key, and an unblinded view.
+GPT-6.2 Sol judges all artifacts and is also the generation model.
+
+Prepare the manual detector manifest with:
+
+```sh
+uv run --no-project --with markdown-it-py==4.3.0 python pangram.py "$WRITING_DATA" "$PAID_SMOKE"
+```
+
+Two long-form SlopBench cases and three enterprise documents are
+preselected independently of scores. The two human controls are
+public-domain passages from PEP 405 and PEP 387. The manifest has 12
+slots and reserves two daily evaluations. The script makes zero
+Pangram requests. Missing artifacts stay explicitly pending.
+
+The exact adapter and upstream files are hash-verified and included
+with the upstream MIT notice. Decider and factual judgments remain
+separate from human preference. The mechanical checker runs
+externally on extracted prose.
